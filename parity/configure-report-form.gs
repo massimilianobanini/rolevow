@@ -3,10 +3,21 @@
  * Replace the placeholder with the ID from the RoleVow copy's edit URL.
  * Review the resulting form and publish through the Google Forms responder UI.
  */
+const RV_REPORT_FORM_ID = 'REPLACE_WITH_ROLEVOW_COPY_ID';
+const RV_REPORT_SHEET_ID = 'REPLACE_WITH_ROLEVOW_RESPONSE_SHEET_ID';
+function rvReportForm_() {
+  if (RV_REPORT_FORM_ID.startsWith('REPLACE_') || RV_REPORT_SHEET_ID.startsWith('REPLACE_')) throw new Error('Set the two IDs from the separate RoleVow copy and response spreadsheet.');
+  const form = FormApp.openById(RV_REPORT_FORM_ID);
+  const driveFile = DriveApp.getFileById(RV_REPORT_FORM_ID);
+  if (!/^RoleVow\s*[—–-]/i.test(driveFile.getName())) throw new Error('Not the RoleVow copy.');
+  if (form.getDestinationId() !== RV_REPORT_SHEET_ID) throw new Error('Unexpected or missing response destination. No changes made.');
+  const sheetFile = DriveApp.getFileById(RV_REPORT_SHEET_ID);
+  if (!/^RoleVow\s*[—–-]/i.test(sheetFile.getName()) || sheetFile.getSharingAccess() !== DriveApp.Access.PRIVATE) throw new Error('Response spreadsheet does not match the private RoleVow destination.');
+  return form;
+}
 function configureRoleVowReportForm() {
-  const TARGET_ID = 'REPLACE_WITH_ROLEVOW_COPY_ID';
-  if (TARGET_ID === 'REPLACE_WITH_ROLEVOW_COPY_ID') throw new Error('Set the ID of the RoleVow copy first.');
-  const form = FormApp.openById(TARGET_ID);
+  const form = rvReportForm_();
+  const TARGET_ID = RV_REPORT_FORM_ID;
   const title = 'RoleVow — Reports and Complaints';
   const fields = [
   [
@@ -62,7 +73,7 @@ function configureRoleVowReportForm() {
     throw new Error('The target Drive file is not the RoleVow copy. No changes made.');
   }
   if (form.getResponses().length !== 0) throw new Error('The form already contains responses. Review before changing it.');
-  if (form.getDestinationId()) throw new Error('A response destination is linked. Review its privacy and separation before continuing.');
+  // The existing private response spreadsheet is preserved, never detached or overwritten.
   const items = form.getItems();
   if (items.length !== fields.length) throw new Error('Unexpected question count.');
   for (let i=0; i<items.length; i++) {
@@ -71,9 +82,13 @@ function configureRoleVowReportForm() {
       throw new Error('Unexpected question at position '+(i+1)+'. No changes made.');
     }
   }
-  // Keep the form closed while editing. Publication is a separate verified step.
-  if (form.supportsAdvancedResponderPermissions()) form.setPublished(false);
-  else form.setAcceptingResponses(false);
+  // Pause response intake temporarily without changing publishing permissions.
+  const wasAccepting = form.isAcceptingResponses();
+  if (wasAccepting) form.setAcceptingResponses(false);
+  if (form.getResponses().length !== 0) {
+    if (wasAccepting) form.setAcceptingResponses(true);
+    throw new Error('A response arrived before editing. Review manually.');
+  }
   form.setTitle(title).setDescription(description).setCollectEmail(false)
     .setPublishingSummary(false).setShuffleQuestions(false)
     .setLimitOneResponsePerUser(false).setAllowResponseEdits(false);
@@ -85,5 +100,42 @@ function configureRoleVowReportForm() {
       .setHelpText('Enter a valid email address.').build());
   }
   driveFile.setName(title);
-  console.log('English form prepared. Check response destination, notifications, confirmation message and privacy. Publish with general responder access: anyone with the link. Copy the responder link from the UI.');
+  if (wasAccepting) form.setAcceptingResponses(true);
+  console.log('English form prepared; existing linked sheet and publishing permissions preserved.');
+  auditRoleVowReportForm();
+}
+
+/** Read-only audit. No response contents, e-mail addresses or payment information are logged. */
+function auditRoleVowReportForm() {
+  const form = rvReportForm_();
+  const expected = [
+    ['Email address for correspondence','TEXT',true],
+    ['Reported item','PARAGRAPH_TEXT',true],
+    ['Description and reason for the report','PARAGRAPH_TEXT',true],
+    ['Sources or reference links (optional)','PARAGRAPH_TEXT',false],
+    ['Right, licence or term potentially involved (optional)','TEXT',false],
+    ['Additional useful information (optional)','PARAGRAPH_TEXT',false]
+  ];
+  const actual = form.getItems().map(item => {
+    const type = String(item.getType());
+    const q = type === 'TEXT' ? item.asTextItem() :
+      type === 'PARAGRAPH_TEXT' ? item.asParagraphTextItem() : null;
+    return [item.getTitle(), type, q ? q.isRequired() : null];
+  });
+  const result = {
+    title:form.getTitle(),
+    englishFieldsMatch:JSON.stringify(actual)===JSON.stringify(expected),
+    englishPrivacyPresent:form.getDescription().includes('PRIVACY NOTICE') &&
+      form.getDescription().includes('massimilianobanini/rolevow/blob/main/PRIVACY.md'),
+    acceptsResponses:form.isAcceptingResponses(),
+    published:form.supportsAdvancedResponderPermissions()?form.isPublished():null,
+    respondentUrl:form.getPublishedUrl(),
+    collectsAccountEmail:form.collectsEmail(),
+    publishesSummary:form.isPublishingSummary(),
+    linkedPrivateSpreadsheet:true,
+    responseCount:form.getResponses().length,
+    nativeEmailNotification:'VERIFY BY MANUAL RESPONDENT SUBMISSION',
+    actualFields:actual
+  };
+  console.log(JSON.stringify(result,null,2));
 }
