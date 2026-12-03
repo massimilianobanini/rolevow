@@ -46,4 +46,4 @@ class RoutingV051(unittest.TestCase):
     def test_active_terms_not_activated_by_patch(self):
         self.assertIn("NOT ACTIVE",read("guarantee/ACTIVATION-1.1.md"))
         self.assertIn("€20 monthly / €100 lifetime all-in limits",read("README.md"))
-        self.assertIn("not independently verified market claim",read("README.md"))
+        self.assertIn("not an independently verified market claim",read("README.md"))

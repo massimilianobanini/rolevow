@@ -60,6 +60,8 @@ def browser_checks():
             draft=page.locator("#draft").input_value()
             assert "do not execute movement yet" in draft
             page.locator("#actor-choice").select_option("")
+            assert page.locator("#draft").input_value()==""
+            assert page.locator("#from").input_value()==""
             page.locator("#clear-selection").click()
             assert page.locator("#draft").input_value()==""
             page.locator("#tool").select_option("spell")
@@ -99,6 +101,19 @@ def browser_checks():
             buttons.first.click()
             page.locator("#copy-and-open").click()
             page.wait_for_function("document.getElementById('copy-status').textContent.includes('Copying failed')")
+            page.keyboard.press("Escape")
+            # Closing the dialog while copying cancels the pending blank tab.
+            page.evaluate("""window.__cancelledTabs=0;window.__navigations=0;
+                Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>new Promise(resolve=>window.__resolveCopy=resolve)}});
+                window.open=()=>({closed:false,opener:null,close(){if(!this.closed){window.__cancelledTabs++;this.closed=true;}},location:{replace(){window.__navigations++;}}});""")
+            buttons.first.click()
+            page.locator("#copy-and-open").click()
+            page.keyboard.press("Escape")
+            assert not page.locator("#prompt-modal").is_visible()
+            assert page.evaluate("window.__cancelledTabs")==1
+            page.evaluate("window.__resolveCopy()")
+            page.wait_for_function("document.getElementById('copy-and-open').disabled===false")
+            assert page.evaluate("window.__navigations")==0
             assert not errors,errors
             page.close()
             print(f"PASS browser viewport {width}: map selection, draft, reset, modal, clipboard and popup fallback",flush=True)
