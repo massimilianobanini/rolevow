@@ -224,7 +224,7 @@
       "source": "UX-INTERAZIONI.md",
       "source_blob": "c944f6ba77ae98702dff3bb57cd53b15fc4573cc",
       "target": "UX-INTERAZIONI.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "V0.4-CANDIDATE.md",
@@ -896,25 +896,25 @@
       "source": "adapters/family-mixed-age/ADAPTER.md",
       "source_blob": "8dd364485fa4ddd926c17580b0ff400f6fa91eed",
       "target": "adapters/family-mixed-age/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/family-mixed-age/CULTURAL-REFERENCES.md",
       "source_blob": "26153de0c24b89863051e7e7246e8136bbdea705",
       "target": "adapters/family-mixed-age/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/family-mixed-age/SCENE-DIRECTION.md",
       "source_blob": "b334e725797b18852dbfedca2ab7de000a780846",
       "target": "adapters/family-mixed-age/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/family-mixed-age/SOURCES.md",
       "source_blob": "ae6eb98e54880a95ab2227d635f97b636047f3dd",
       "target": "adapters/family-mixed-age/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/fiasco-classic/ADAPTER.md",

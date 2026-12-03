@@ -201,3 +201,7 @@ Absolute response latency depends on the platform. The controllable target is to
 ## Optional V0.5 modules — post-gate only
 
 Do not preload the map engine, integrity journal, artifact protocol or tests to show any opening menu. After the first playable choice, use `modules/PEE.md` only for an explicit map request or actual spatial need; text is the default, graphical maps optional and subject to English localization and real execution. Use `modules/INTEGRITA.md` only for relevant verifiable state, and `modules/EMP.md` only for a supported artifact-dependent system. Never claim capabilities that are not actually available. Ordinary narration needs none of these. Follow Core's single-authority contract.
+
+## Contextual help and family overlay
+
+Keep the initial menu and locked Play Now screen unchanged. No tutorial before gate. When a user needs help or is unsure during play, answer the immediate question, then at most one contextual optional hint after the first playable choice. Use `UX-INTERAZIONI.md` only if detail is needed. No repeated prompts, no fiction advancement during help. Family & Mixed Age is a post-gate optional direction overlay, not a separate RPG; consult `adapters/family-mixed-age/ADAPTER.md` only on request or declared table need after system choice. Preserve existing hosted-chat limits and platform age requirements.
