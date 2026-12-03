@@ -38,7 +38,13 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 | [Symbaroum / Original core 1.1.0](adapters/symbaroum-original/QUICKSTART.md) | Dark fantasy and corruption | conditional |
 | [Four Against Darkness / Classic rev4](adapters/four-against-darkness/QUICKSTART.md) | Four-character dungeon exploration | conditional |
 
-The 12 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [Lex Arcana / Classic or V Quickstarter (explicit choice)](adapters/lex-arcana/QUICKSTART.md) | Fantastic Roman Empire investigations | conditional |
+| [Legend of the Five Rings / FFG 5e 2018](adapters/l5r-5e-2018/QUICKSTART.md) | Samurai duty and intrigue | conditional |
+| [Sine Requie / Anno XIII Gold 2011](adapters/sine-requie/QUICKSTART.md) | Survival and horror | conditional |
+| [Blades in the Dark / 2017 base / SRD](adapters/blades-in-the-dark/QUICKSTART.md) | Heists and consequences | play |
+| [MÖRK BORG / English 2019 core, classless](adapters/mork-borg/QUICKSTART.md) | Apocalyptic dark fantasy | play |
+
+The 7 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
 
 ## Startup precedence (P0)
 

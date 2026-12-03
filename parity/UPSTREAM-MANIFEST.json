@@ -428,37 +428,37 @@
       "source": "adapters/blades-in-the-dark/ADAPTER.md",
       "source_blob": "b3c238a057dd972b89c55b46366de9ae3ec6a6aa",
       "target": "adapters/blades-in-the-dark/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/blades-in-the-dark/CULTURAL-REFERENCES.md",
       "source_blob": "d4570a97ed86c1fd81d1a3ffd0d9f5ce093b9cf7",
       "target": "adapters/blades-in-the-dark/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/blades-in-the-dark/LICENSE-NOTICE.md",
       "source_blob": "81799b16cc31730744c7b9e007d77c61e60e5fb5",
       "target": "adapters/blades-in-the-dark/LICENSE-NOTICE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/blades-in-the-dark/QUICKSTART.md",
       "source_blob": "55a632a3882ee53a0e1ea1f01bc19218df3fb423",
       "target": "adapters/blades-in-the-dark/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/blades-in-the-dark/SCENE-DIRECTION.md",
       "source_blob": "80b42263774e0bf2e375f2aebe464578759dbee6",
       "target": "adapters/blades-in-the-dark/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/blades-in-the-dark/SOURCES.md",
       "source_blob": "b5cdf374ae3d37e3301f612c8b3e6ff28328ea1f",
       "target": "adapters/blades-in-the-dark/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/brancalonia-5e2014/ADAPTER.md",
@@ -1064,73 +1064,73 @@
       "source": "adapters/l5r-5e-2018/ADAPTER.md",
       "source_blob": "5e39265b0b7f262a780a25afda066a725b143da9",
       "target": "adapters/l5r-5e-2018/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/l5r-5e-2018/CULTURAL-REFERENCES.md",
       "source_blob": "2a6528a0192b5418dd248880989fd6fb087f24d0",
       "target": "adapters/l5r-5e-2018/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/l5r-5e-2018/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "246bb34b5e61d6871b466a29e296e65986aed2b2",
       "target": "adapters/l5r-5e-2018/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/l5r-5e-2018/QUICKSTART.md",
       "source_blob": "24ca19073bab1f0de0afbf3ae7ed06a24929cd31",
       "target": "adapters/l5r-5e-2018/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/l5r-5e-2018/SCENE-DIRECTION.md",
       "source_blob": "a5952cf7f4a65326dbc96f1a4690becb9a120b53",
       "target": "adapters/l5r-5e-2018/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/l5r-5e-2018/SOURCES.md",
       "source_blob": "a6424597221d2ebc2f8135db8fb4e4a05f5ab6af",
       "target": "adapters/l5r-5e-2018/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/lex-arcana/ADAPTER.md",
       "source_blob": "1831a5ba57baf850ebdc32026885bd24bfe3e452",
       "target": "adapters/lex-arcana/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/lex-arcana/CULTURAL-REFERENCES.md",
       "source_blob": "d2f41662f1794a43f2a719f56e811f1e9d1c9b5b",
       "target": "adapters/lex-arcana/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/lex-arcana/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "c20a380f5e2307e230d5a75c279cfb30e1e93ab3",
       "target": "adapters/lex-arcana/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/lex-arcana/QUICKSTART.md",
       "source_blob": "f0b24da9579473a7660bc5295d360025f0a99c0f",
       "target": "adapters/lex-arcana/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/lex-arcana/SCENE-DIRECTION.md",
       "source_blob": "401eeff1b5b7cbd8803d30bda146ceb9f64a43fa",
       "target": "adapters/lex-arcana/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/lex-arcana/SOURCES.md",
       "source_blob": "153e51a9f14c74e1d252bbf8b7d17eeafec0070a",
       "target": "adapters/lex-arcana/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/mausritter/ADAPTER.md",
@@ -1166,43 +1166,43 @@
       "source": "adapters/mork-borg/ADAPTER.md",
       "source_blob": "a2aab68f71c66793c8a86daec51b823cdd348792",
       "target": "adapters/mork-borg/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/mork-borg/CULTURAL-REFERENCES.md",
       "source_blob": "7b4c69ccc0e89b94e5f9b41a0fb8e0e755611165",
       "target": "adapters/mork-borg/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/mork-borg/NOTICE.md",
       "source_blob": "c9d027029a5e7ac8eca77abdff4a165660937f20",
       "target": "adapters/mork-borg/NOTICE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/mork-borg/QUICKSTART.md",
       "source_blob": "67e4c076c6b98b464845fada8c7d1e9c49ccde7b",
       "target": "adapters/mork-borg/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/mork-borg/RULES.md",
       "source_blob": "a536f0b523ab77bee5d32ce7d914abf43d93906d",
       "target": "adapters/mork-borg/RULES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/mork-borg/SCENE-DIRECTION.md",
       "source_blob": "d0e6884b647b2a6a710146406bcfc60028c8dafe",
       "target": "adapters/mork-borg/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/mork-borg/SOURCES.md",
       "source_blob": "652d01f308f0c5934c4e3c30970913d0d1da9a9b",
       "target": "adapters/mork-borg/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/not-the-end/ADAPTER.md",
@@ -1346,37 +1346,37 @@
       "source": "adapters/sine-requie/ADAPTER.md",
       "source_blob": "90d750550a293083596da0d6cf61074c3b03f499",
       "target": "adapters/sine-requie/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/sine-requie/CULTURAL-REFERENCES.md",
       "source_blob": "9c2d09d69ac8dedea35c89787b745907b5aadb24",
       "target": "adapters/sine-requie/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/sine-requie/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "5d38dde1c0f300c0ed49eb0c87f10c5259d5114c",
       "target": "adapters/sine-requie/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/sine-requie/QUICKSTART.md",
       "source_blob": "87b7b5d4cdb36c28c29bbc8248252de982ab80e1",
       "target": "adapters/sine-requie/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/sine-requie/SCENE-DIRECTION.md",
       "source_blob": "35481459b16736e33007a1d52607a727fc2d5f42",
       "target": "adapters/sine-requie/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/sine-requie/SOURCES.md",
       "source_blob": "2011056d2cf0c60917adefc823a87396039fa17e",
       "target": "adapters/sine-requie/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/swade/ADAPTER.md",

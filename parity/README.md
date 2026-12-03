@@ -39,3 +39,7 @@ At [44bc36f](https://github.com/massimilianobanini/rolevow/commit/44bc36f7005cac
 ## Follow-up — three exploration profiles
 
 At [41fa25e](https://github.com/massimilianobanini/rolevow/commit/41fa25e128cb56d56bd601b5a8bb5ede9986d30a), 18 further upstream documents staged in English: Numenera Discovery & Destiny 2018, original Symbaroum 1.1.0 and Four Against Darkness Classic rev4. 21/33 quickstarts staged; 12 remain. 117 manifest records pending. Preserve conditional mode, edition and source boundaries, resource accounting and original-versus-official map distinction. This port is not a new rights determination or actual-play validation. No change to active guarantee terms or main.
+
+## Follow-up — five edition-sensitive profiles and local attributions
+
+At [5e68c82](https://github.com/massimilianobanini/rolevow/commit/5e68c82df4678925227e87721328aef3874f9ed2), 31 further upstream documents staged in English: Lex Arcana Classic/V, L5R FFG 5e, Sine Requie Gold 2011, Blades in the Dark 2017 SRD and MÖRK BORG English 2019 classless core. 26/33 quickstarts staged; 7 remain. 86 manifest records pending. Blades attribution retained; MÖRK BORG rules and local/promotional notices staged, with RoleVow as the independent project's name. No new rights clearance, actual-play validation, or support percentage. No change to active guarantee terms or main.

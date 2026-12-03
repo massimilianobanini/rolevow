@@ -46,6 +46,22 @@ Modifications: relevant SRD mechanics have been selected, paraphrased, rearrange
 
 **Scope of third-party rights:** Public Game Content and derived Adaptive Content are subject to applicable DPCGL conditions, including permitted uses, attribution, trademarks and distribution formats. Project-originated procedures remain distinct from Critical Role/Darrington Press material. The project’s own CC BY 4.0 notice does not grant additional third-party rights. Daggerheart™ is a third-party trademark; RoleVow is not affiliated with, sponsored by or approved by its owner. No endorsement or legal certification is implied by this technical preview.
 
+## Blades in the Dark — 2017 SRD
+
+This work is based on Blades in the Dark (found at http://www.bladesinthedark.com/), product of One Seven Design, developed and authored by John Harper, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).
+
+See [local notice](adapters/blades-in-the-dark/LICENSE-NOTICE.md). Changes: translation and original compatibility procedures. No proprietary setting, logos or Deep Cuts material. Licence scope limited to licensed content. Current release review pending.
+
+## MÖRK BORG — English 2019 classless core
+
+RoleVow is an independent production by Massimiliano Banini and is not affiliated with Ockult Örtmästare Games or Stockholm Kartell. It is published under the MÖRK BORG Third Party License.
+
+MÖRK BORG is copyright Ockult Örtmästare Games and Stockholm Kartell.
+
+MÖRK BORG is ©2019 Ockult Örtmästare Games and Stockholm Kartell.
+
+See [local notice](adapters/mork-borg/NOTICE.md) and [official licence locator](https://morkborg.com/content/). Original procedural adaptation, without proprietary art, logos, narrative text, adventures or supplement content. Third-party terms prevail for affected material. No affiliation, endorsement or new rights clearance. Review before release.
+
 ## Original RoleVow and Divertoscopio materials
 
 The original project texts/prompts and original software have separate copyright notices and intended licences; see [LICENSE](LICENSE) and [LICENSE-DOCS.md](LICENSE-DOCS.md). Those licences do not override any third-party restrictions.

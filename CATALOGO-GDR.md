@@ -7,8 +7,8 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | D&D 2014 | SRD 5.1 | play | [English quickstart staged](adapters/5e-srd51/QUICKSTART.md) |
 | D&D 2024 | SRD 5.2.1 | play | [English quickstart staged](adapters/5e-srd521/QUICKSTART.md) |
 | Daggerheart | SRD 2.0 | play | [English quickstart staged](adapters/dh-srd20/QUICKSTART.md) |
-| Blades in the Dark | 2017 / SRD | play | Upstream only — English port pending |
-| MÖRK BORG | 2019 English core, classless | play | Upstream only — English port pending |
+| Blades in the Dark | 2017 / SRD | play | [English candidate profile staged](adapters/blades-in-the-dark/QUICKSTART.md) |
+| MÖRK BORG | 2019 English core, classless | play | [English candidate profile staged](adapters/mork-borg/QUICKSTART.md) |
 | Mausritter | SRD / base | play | Upstream only — English port pending |
 | Dungeonslayers 3.5 | EN 2009, local NC-SA | play | Upstream only — English port pending |
 | Dungeonslayers 4 | EN 2012, local NC-SA | play | Upstream only — English port pending |
@@ -17,9 +17,9 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Four Against Darkness | Classic rev4 | conditional | [English candidate profile staged](adapters/four-against-darkness/QUICKSTART.md) |
 | Dread | 2005 / physical tower | assist | [English assistance profile staged](adapters/dread-tower/QUICKSTART.md) |
 | Ten Candles | 1e 2015 | assist | [English assistance profile staged](adapters/ten-candles/QUICKSTART.md) |
-| Sine Requie | Anno XIII Gold 2011 | conditional | Upstream only — English port pending |
-| Lex Arcana | Classic or V Quickstarter (explicit choice) | conditional | Upstream only — English port pending |
-| Legend of the Five Rings | FFG 5e 2018 | conditional | Upstream only — English port pending |
+| Sine Requie | Anno XIII Gold 2011 | conditional | [English candidate profile staged](adapters/sine-requie/QUICKSTART.md) |
+| Lex Arcana | Classic or V Quickstarter (explicit choice) | conditional | [English candidate profile staged](adapters/lex-arcana/QUICKSTART.md) |
+| Legend of the Five Rings | FFG 5e 2018 | conditional | [English candidate profile staged](adapters/l5r-5e-2018/QUICKSTART.md) |
 | Fiasco Classic | Classic dice edition | assist | [English assistance profile staged](adapters/fiasco-classic/QUICKSTART.md) |
 | Kids on Bikes | Deluxe 2018 / 1e | conditional | [English candidate profile staged](adapters/kids-on-bikes-1e/QUICKSTART.md) |
 | Kids on Brooms | 2020 | conditional | [English candidate profile staged](adapters/kids-on-brooms-2020/QUICKSTART.md) |

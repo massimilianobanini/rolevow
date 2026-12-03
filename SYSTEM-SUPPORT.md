@@ -28,6 +28,11 @@
 | **Numenera (Discovery & Destiny 2018)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
 | **Symbaroum (Original core 1.1.0)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
 | **Four Against Darkness (Classic rev4)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Lex Arcana (Classic or V Quickstarter (explicit choice))** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Legend of the Five Rings (FFG 5e 2018)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Sine Requie (Anno XIII Gold 2011)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Blades in the Dark (2017 base / SRD)** | **Not evaluated** | **NOT EVALUATED** | Scoped experimental play; applicable source licence; no measured percentage |
+| **MÖRK BORG (English 2019 core, classless)** | **Not evaluated** | **NOT EVALUATED** | Scoped experimental play; applicable source licence; no measured percentage |
 | **Other tabletop RPG systems** | **NOT EVALUATED** | **NOT EVALUATED** | Upstream catalog migration in progress; no dedicated English adapter unless actually integrated |
 
 The percentages are internal, provisional reference estimates from the Italian project (adapters, stress tests and actual play); they have not been independently established for RoleVow. They are not measured English rules coverage, a probability of fun, a probability of a correct ruling, or guarantee eligibility.
@@ -79,3 +84,5 @@ For new candidates, preserve the declared mode in the catalog and selected quick
 Kids on Bikes (Deluxe 2018 / 1e), Kids on Brooms (2020) and Teens in Space (2019) are separate editions and conditional profiles; do not import each other's dice bonuses, currencies or shared character authority. Verify the Teens in Space errata before using corrected difficulty values. A young fictional character or school setting does not determine the real user's age or suitability.
 
 Numenera Discovery & Destiny 2018, original Symbaroum 1.1.0, and Four Against Darkness Classic rev4 remain conditional profiles. Do not mix editions, reconstruct protected catalogs, or treat original PEE geometry as official tables. The permitted source, minimum character state and actual resolution procedure govern readiness.
+
+Lex Arcana requires explicit Classic/V selection before character creation and dice; Legend of the Five Rings uses the FFG fifth-edition symbolic dice, not d20; Sine Requie uses Gold 2011 and agreed Arcana source. Blades in the Dark is 2017 SRD only, not Deep Cuts or proprietary setting; MÖRK BORG is 2019 English classless core only. No declared support for other Borg games or solo variants. Preserve the local notices and check rights before release.
