@@ -41,9 +41,16 @@ jobs:
           test -s landing.js
           test -s assets/brand/rolevow-visual-hammer-transparent.png
           node --check landing.js
-          if grep -Eq 'docs\.google\.com/forms/|drive\.google\.com/file/d/' index.html landing.js; then
-            echo 'Unexpected direct form or private file link' >&2; exit 1
-          fi
+          python3 - <<'PY'
+          from pathlib import Path
+          report = 'https://docs.google.com/forms/d/e/1FAIpQLSe_IjjoMdkJhVyXAFBuD7g5Kn69WiAX2LRiKpVYRXy61KkseA/viewform'
+          html = Path('index.html').read_text(encoding='utf-8')
+          js = Path('landing.js').read_text(encoding='utf-8')
+          assert html.count(report) == 1 and report not in js
+          rest = html.replace(report, '') + js
+          for token in ('docs.google.com/forms', 'docs.google.com/document/d/', 'docs.google.com/spreadsheets/', 'drive.google.com/file/d/', '1FAIpQL', 'forms.gle/'):
+              assert token not in rest, 'Unexpected direct form or private file link: ' + token
+          PY
   deploy:
     if: github.event_name != 'pull_request'
     needs: check

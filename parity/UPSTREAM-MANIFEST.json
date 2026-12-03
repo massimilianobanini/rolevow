@@ -1,0 +1,2195 @@
+{
+  "source_repository": "massimilianobanini/divertoscopio",
+  "source_commit": "6e99a0c1b1680f2e65de934dc3cdc237a27ada51",
+  "roleVow_baseline": "920858c70b6084b0d5cf31743012e34a90861455",
+  "scope": "All 361 pinned public upstream blobs now have an existing candidate target; reference-only and condensed ports, legacy files and activation gates are not proof of semantic, licensing or production parity.",
+  "files": [
+    {
+      "source": ".github/workflows/landing-pages.yml",
+      "source_blob": "676da53ee523f3dfe556894a21499275db8ced64",
+      "target": ".github/workflows/landing-pages.yml",
+      "status": "existing-review-required"
+    },
+    {
+      "source": ".github/workflows/repository-stress.yml",
+      "source_blob": "4381d3bccb5864ae3082ce2712ffe11df419afbe",
+      "target": ".github/workflows/repository-stress.yml",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "ADAPTER-NOTICES.md",
+      "source_blob": "c2db7d74ee6fba7e455653e0f223d4aa835e4f6c",
+      "target": "ADAPTER-NOTICES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "AFFIDABILITA-E-MIGLIORAMENTO.md",
+      "source_blob": "3db0694f7b5b77581d69793964b642128fcff907",
+      "target": "AFFIDABILITA-E-MIGLIORAMENTO.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "BOOTSTRAP.md",
+      "source_blob": "d084a65fc0094d30626a944a762fd29278f1fc34",
+      "target": "BOOTSTRAP.md",
+      "status": "partial-optional-module-routing-staged"
+    },
+    {
+      "source": "BRAND-POSITIONING.md",
+      "source_blob": "656807bc5dd32eafeb63073d8cd6ac89305ec4a5",
+      "target": "BRAND-POSITIONING.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "CATALOGO-GDR.md",
+      "source_blob": "21273137bdbbd95bb0ab2d5576a259ab62c0c8fc",
+      "target": "CATALOGO-GDR.md",
+      "status": "partial-catalog-and-quickstart-english-port"
+    },
+    {
+      "source": "COME-OTTENERE-IL-MASSIMO.md",
+      "source_blob": "5ddcb5346a519b6dccbe048a5a77cc091654be2b",
+      "target": "COME-OTTENERE-IL-MASSIMO.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "CREDITS-AND-INSPIRATIONS.md",
+      "source_blob": "553d88bf51f35fcbbde8c54518a587789859b5e9",
+      "target": "CREDITS-AND-INSPIRATIONS.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "GEMINI-START.md",
+      "source_blob": "b9a153caaadf20c11b1ce39265ba36532a71c654",
+      "target": "GEMINI-START.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "KNOWN-LIMITATIONS.md",
+      "source_blob": "4a7828b26f5917f7b65d44f775edbdf9383aa21c",
+      "target": "KNOWN-LIMITATIONS.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "LEGAL-CLAIMS.md",
+      "source_blob": "797bc4ba0f07253876250671f6657b33f7991fb2",
+      "target": "LEGAL-CLAIMS.md",
+      "status": "english-draft-staged-review-required"
+    },
+    {
+      "source": "LICENSE",
+      "source_blob": "f652c8c9d355b7f2401255075c798e855dffec0f",
+      "target": "LICENSE",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "LICENSE-DOCS.md",
+      "source_blob": "ad1dc2d65c05d979a587b3ba350639db418ee065",
+      "target": "LICENSE-DOCS.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "MANIFESTO.md",
+      "source_blob": "adba03ce6eb02c0e99f85294d65b59e6391cfc7e",
+      "target": "MANIFESTO.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "PERCHE-USARE-IL-DIVERTOSCOPIO.md",
+      "source_blob": "30db74d4571d578ab74124a8d468ccc476bbfb55",
+      "target": "WHY-ROLEVOW.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "POLITICA-MODULI-NC.md",
+      "source_blob": "a97b1af21ed3ab38403347dec9ce8f23deed4a23",
+      "target": "NON-COMMERCIAL-MODULES.md",
+      "status": "english-draft-staged-review-required"
+    },
+    {
+      "source": "PRIVACY.md",
+      "source_blob": "52af12420bc1d1ea64d55fa64af4c28c070cdf86",
+      "target": "PRIVACY.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "QUALE-GDR-SCEGLIERE.md",
+      "source_blob": "9aaafd50cf7a12b1b7699c4cd9b50c880fd673f1",
+      "target": "QUALE-GDR-SCEGLIERE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "README.md",
+      "source_blob": "a5dfcdd31f14591e1768acb1c399e841a4f7427f",
+      "target": "README.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "RUNTIME-HOTFIX-V0.3.1.md",
+      "source_blob": "e3f2977fe580889b10217de393acc3c35fe9d4da",
+      "target": "RUNTIME-HOTFIX-V0.3.1.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "RUNTIME-HOTFIX-V0.3.2-BASE.md",
+      "source_blob": "b19cdea34c2a50f33fee00c4cef317e26a55594a",
+      "target": "RUNTIME-HOTFIX-V0.3.2-BASE.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "RUNTIME-HOTFIX-V0.3.2.md",
+      "source_blob": "6df2dd9818a47d397fba51a0433c159267be9b5c",
+      "target": "RUNTIME-HOTFIX-V0.3.2.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "RUNTIME-HOTFIX-V0.3.3.md",
+      "source_blob": "75ca26de7a5c2d004f84b2f91db48d1566b5c4ce",
+      "target": "RUNTIME-HOTFIX-V0.3.3.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "RUNTIME-HOTFIX-V0.3.4.md",
+      "source_blob": "d67b147d6286fae044a5cab0627ac1e9f48bbe43",
+      "target": "RUNTIME-HOTFIX-V0.3.4.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "RUNTIME-HOTFIX-V0.3.5.md",
+      "source_blob": "7fa4ad1ea1391e611458235695557ed356de389f",
+      "target": "RUNTIME-HOTFIX-V0.3.5.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "RUNTIME-HOTFIX-V0.3.6.md",
+      "source_blob": "6ed15440cb923014bb06ffdb995768bc2893b3fb",
+      "target": "RUNTIME-HOTFIX-V0.3.6.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "RUNTIME-V0.4-CANDIDATE.md",
+      "source_blob": "20f89ba70f7a4341d003a2060376dd5aa89b46ba",
+      "target": "RUNTIME-V0.4-CANDIDATE.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "SEGNALAZIONI-E-RECLAMI.md",
+      "source_blob": "2a7c8c7ef39e5df02c5ccc52075c23713387205e",
+      "target": "REPORTING-AND-COMPLAINTS.md",
+      "status": "english-draft-staged-review-required"
+    },
+    {
+      "source": "START-HERE.md",
+      "source_blob": "7f060226636d61282d56c36b4861772461d9a05b",
+      "target": "START-HERE.md",
+      "status": "partial-quickstart-routing-staged"
+    },
+    {
+      "source": "SYSTEM-QUICKSTARTS.md",
+      "source_blob": "ebef0236ffd44b4506c66f716d9f3e0889b848ba",
+      "target": "SYSTEM-QUICKSTARTS.md",
+      "status": "partial-catalog-and-quickstart-english-port"
+    },
+    {
+      "source": "SYSTEM-SUPPORT.md",
+      "source_blob": "790a0f86bc52e28299678f82207bb5607bbfe6db",
+      "target": "SYSTEM-SUPPORT.md",
+      "status": "partial-catalog-and-quickstart-english-port"
+    },
+    {
+      "source": "THIRD-PARTY-NOTICES.md",
+      "source_blob": "008c64917460e6df5b9214886ddea8bb4e9c3383",
+      "target": "THIRD-PARTY-NOTICES.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "ULTRA-GARANZIA-1.1.md",
+      "source_blob": "37e1a365f1c8889de7c0da52772934abb65916cd",
+      "target": "ULTRA-GARANZIA-1.1.md",
+      "status": "policy-candidate-operational-activation-blocked"
+    },
+    {
+      "source": "ULTRA-GARANZIA-REGISTRO.md",
+      "source_blob": "9aa6341f0c2cb96678e71d0afd06cf30adf65198",
+      "target": "guarantee/STATUS.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "ULTRA-GARANZIA.md",
+      "source_blob": "37e1a365f1c8889de7c0da52772934abb65916cd",
+      "target": "guarantee/TERMS.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "UX-INTERAZIONI.md",
+      "source_blob": "c944f6ba77ae98702dff3bb57cd53b15fc4573cc",
+      "target": "UX-INTERAZIONI.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "V0.4-CANDIDATE.md",
+      "source_blob": "a7bd14a8898f8e540d906303fab12c456c4b49ac",
+      "target": "V0.4-CANDIDATE.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/5e-srd51/ADAPTER.md",
+      "source_blob": "b62290567b6aec4851112b9f92d306f1f107f180",
+      "target": "adapters/5e-srd51/ADAPTER.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/5e-srd51/ADVANCEMENT-EQUIPMENT-ENVIRONMENT.md",
+      "source_blob": "342278a24a2d22c3a74fa15a1cab67ee373498c4",
+      "target": "adapters/5e-srd51/ADVANCEMENT-EQUIPMENT-ENVIRONMENT.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/5e-srd51/COMBAT-CLASSES.md",
+      "source_blob": "de755d9b67c376f169857e1d67f987d927c35251",
+      "target": "adapters/5e-srd51/COMBAT-CLASSES.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/5e-srd51/CULTURAL-REFERENCES.md",
+      "source_blob": "45fe333fd6d80dc9e4df650303b5955b1fa68dd7",
+      "target": "adapters/5e-srd51/CULTURAL-REFERENCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/5e-srd51/QUICKSTART.md",
+      "source_blob": "7d33726031173e472a50b0a8256f062772d9476a",
+      "target": "adapters/5e-srd51/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/5e-srd51/SCENE-DIRECTION.md",
+      "source_blob": "650ed6d2053bef8ca17687a641007292c64b9b66",
+      "target": "adapters/5e-srd51/SCENE-DIRECTION.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/5e-srd51/SOURCES.md",
+      "source_blob": "918ae0e409e4af732237c5cde13069a81e4575ac",
+      "target": "adapters/5e-srd51/SOURCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/5e-srd521/ADAPTER.md",
+      "source_blob": "91c16a67ab6d2ab8fa117be5e222d7174a93c271",
+      "target": "adapters/5e-srd521/ADAPTER.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/5e-srd521/ADVANCEMENT-EQUIPMENT-ENVIRONMENT.md",
+      "source_blob": "5587fa3fd6bb993665006981c9acae50e0bb51c3",
+      "target": "adapters/5e-srd521/ADVANCEMENT-EQUIPMENT-ENVIRONMENT.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/5e-srd521/COMBAT-CLASSES.md",
+      "source_blob": "12e9c79b5bf1a122380e1aecbf4edcbc5e2ccd87",
+      "target": "adapters/5e-srd521/COMBAT-CLASSES.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/5e-srd521/CULTURAL-REFERENCES.md",
+      "source_blob": "f1e9dcdc76e6ea6fe7e0fe8dc4c229c0aa183a36",
+      "target": "adapters/5e-srd521/CULTURAL-REFERENCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/5e-srd521/QUICKSTART.md",
+      "source_blob": "141144b308a53957003784ddc5512db7c06159e0",
+      "target": "adapters/5e-srd521/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/5e-srd521/SCENE-DIRECTION.md",
+      "source_blob": "3ae611b8b01d3edb9a51ca05db5fa7257c4ac293",
+      "target": "adapters/5e-srd521/SCENE-DIRECTION.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/5e-srd521/SOURCES.md",
+      "source_blob": "73b34f76a332c2c35da0597d36cd9d1066973f9f",
+      "target": "adapters/5e-srd521/SOURCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/7th-sea-2e/ADAPTER.md",
+      "source_blob": "bc35267ee54c256ccd8d48227479569390776b89",
+      "target": "adapters/7th-sea-2e/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/7th-sea-2e/CULTURAL-REFERENCES.md",
+      "source_blob": "8b051c6d4f15ce01b204f51e76fce5d6c0172d4b",
+      "target": "adapters/7th-sea-2e/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/7th-sea-2e/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "a58e02c25e54eb7a8080e1f8286306dcf08d836a",
+      "target": "adapters/7th-sea-2e/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/7th-sea-2e/PROCEDURE.md",
+      "source_blob": "ba30e7bf64bbac669e029803a714d08815759bcc",
+      "target": "adapters/7th-sea-2e/PROCEDURE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/7th-sea-2e/QUICKSTART.md",
+      "source_blob": "f377fe86ab763fe884fb304ac30313dfc0c7d89d",
+      "target": "adapters/7th-sea-2e/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/7th-sea-2e/SCENE-DIRECTION.md",
+      "source_blob": "decb7d9a16088ddde483c5fa331b76d0bac2aa7e",
+      "target": "adapters/7th-sea-2e/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/7th-sea-2e/SOURCES.md",
+      "source_blob": "e32bc58a5ff38f5b289051376cb387a99016280e",
+      "target": "adapters/7th-sea-2e/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/alice-is-missing-2020/ADAPTER.md",
+      "source_blob": "dbcc2416a14b31dde9b44786e721997e95f840e9",
+      "target": "adapters/alice-is-missing-2020/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/alice-is-missing-2020/CULTURAL-REFERENCES.md",
+      "source_blob": "0862b0905ff758bffdefe1eccfa746f26061c134",
+      "target": "adapters/alice-is-missing-2020/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/alice-is-missing-2020/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "47f6286797fd6633af5149a1c266753eedb0bd71",
+      "target": "adapters/alice-is-missing-2020/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/alice-is-missing-2020/QUICKSTART.md",
+      "source_blob": "067e523f84e156c442006f022bfc636133fa6c6c",
+      "target": "adapters/alice-is-missing-2020/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/alice-is-missing-2020/SCENE-DIRECTION.md",
+      "source_blob": "e5db3510e126669f0f6b21d887aec3d4d6b016fd",
+      "target": "adapters/alice-is-missing-2020/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/alice-is-missing-2020/SOURCES.md",
+      "source_blob": "621562459f620e0816f42934e4bbdcb8c91f8e34",
+      "target": "adapters/alice-is-missing-2020/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/avventura-pulp-esplosiva/ADAPTER.md",
+      "source_blob": "106845fa15e3274420ebb37bf8e8398a8046f14d",
+      "target": "adapters/avventura-pulp-esplosiva/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/avventura-pulp-esplosiva/CULTURAL-REFERENCES.md",
+      "source_blob": "38cb1a41530b735d17605a0ce2e1331720c1fa20",
+      "target": "adapters/avventura-pulp-esplosiva/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/avventura-pulp-esplosiva/QUICKSTART.md",
+      "source_blob": "91ab269e97e3b5bf69c77314c5875149cacf5d1f",
+      "target": "adapters/avventura-pulp-esplosiva/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/avventura-pulp-esplosiva/SCENE-DIRECTION.md",
+      "source_blob": "8b8c1a1e06cfc4c43acc6455c78ac8552e421afe",
+      "target": "adapters/avventura-pulp-esplosiva/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/avventura-pulp-esplosiva/SOURCES.md",
+      "source_blob": "fac253f774efbf8d793250dde94dc24eed2b9e55",
+      "target": "adapters/avventura-pulp-esplosiva/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/blades-in-the-dark/ADAPTER.md",
+      "source_blob": "b3c238a057dd972b89c55b46366de9ae3ec6a6aa",
+      "target": "adapters/blades-in-the-dark/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/blades-in-the-dark/CULTURAL-REFERENCES.md",
+      "source_blob": "d4570a97ed86c1fd81d1a3ffd0d9f5ce093b9cf7",
+      "target": "adapters/blades-in-the-dark/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/blades-in-the-dark/LICENSE-NOTICE.md",
+      "source_blob": "81799b16cc31730744c7b9e007d77c61e60e5fb5",
+      "target": "adapters/blades-in-the-dark/LICENSE-NOTICE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/blades-in-the-dark/QUICKSTART.md",
+      "source_blob": "55a632a3882ee53a0e1ea1f01bc19218df3fb423",
+      "target": "adapters/blades-in-the-dark/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/blades-in-the-dark/SCENE-DIRECTION.md",
+      "source_blob": "80b42263774e0bf2e375f2aebe464578759dbee6",
+      "target": "adapters/blades-in-the-dark/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/blades-in-the-dark/SOURCES.md",
+      "source_blob": "b5cdf374ae3d37e3301f612c8b3e6ff28328ea1f",
+      "target": "adapters/blades-in-the-dark/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/ADAPTER.md",
+      "source_blob": "dc9e49af104afa0d8a0fa458a8be4970bdec0d25",
+      "target": "adapters/brancalonia-5e2014/ADAPTER.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/BETTOLE-AND-BRAWLS.md",
+      "source_blob": "f5579d3bf8698dabba31da63816f14813b336bf0",
+      "target": "adapters/brancalonia-5e2014/BETTOLE-AND-BRAWLS.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/CULTURAL-REFERENCES.md",
+      "source_blob": "d25fd2319f133b711d21048503e7af95c915397e",
+      "target": "adapters/brancalonia-5e2014/CULTURAL-REFERENCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "b945a5482fa5b54eb6f3e9545bb1ce88a5a4b800",
+      "target": "adapters/brancalonia-5e2014/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/GUIDA-CAMPAGNA-V063.md",
+      "source_blob": "3c78b8b837ef1cdb0cea9d9093eec22677f7ec53",
+      "target": "adapters/brancalonia-5e2014/GUIDA-CAMPAGNA-V063.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/ITALY-BRIDGE.md",
+      "source_blob": "c1447f651e07c45a7a4b364ef53346b1a8177583",
+      "target": "adapters/brancalonia-5e2014/ITALY-BRIDGE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/LOCAL-CULTURE.md",
+      "source_blob": "9d54f4b61a7f72150e679bfc116d364006abfba3",
+      "target": "adapters/brancalonia-5e2014/LOCAL-CULTURE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/MAP-AUDIT.md",
+      "source_blob": "2d23a77ccf341d133731858d7472e09bbafbcbf5",
+      "target": "adapters/brancalonia-5e2014/MAP-AUDIT.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/QUICKSTART.md",
+      "source_blob": "f2b67557221f17b71bac905b9a98193f7804edd7",
+      "target": "adapters/brancalonia-5e2014/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/REGIA-CULTURA.md",
+      "source_blob": "ddd83697e7ff86b0e11fdb32e95966c1bc9ac879",
+      "target": "adapters/brancalonia-5e2014/REGIA-CULTURA.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/REGIONAL-SCENES.md",
+      "source_blob": "3825b2cb57084a1b866d2fdf05f30fffbdd75253",
+      "target": "adapters/brancalonia-5e2014/REGIONAL-SCENES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/SCENE-DIRECTION.md",
+      "source_blob": "64a3efc9ed03fe00b605bf3145f7f48f6e8f2c93",
+      "target": "adapters/brancalonia-5e2014/SCENE-DIRECTION.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/SECTION-INDEX-V063.json",
+      "source_blob": "27bebe3a3a76b6c4a26f88dc3063904baf24c1d3",
+      "target": "adapters/brancalonia-5e2014/SECTION-INDEX-V063.json",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/SINTESI-CULTURA-V063.md",
+      "source_blob": "2118bec6c91613938bc3643694fca0f87cdee3d6",
+      "target": "adapters/brancalonia-5e2014/SINTESI-CULTURA-V063.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/SOURCE-AUDIT.md",
+      "source_blob": "ff7fa3887404ca3fc2c3977ea6e6932dcb7b8076",
+      "target": "adapters/brancalonia-5e2014/SOURCE-AUDIT.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/SOURCES.md",
+      "source_blob": "5d6fee5d7568fd294f86f366b0440fb777bb2830",
+      "target": "adapters/brancalonia-5e2014/SOURCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/SPECIAL-MECHANICS.md",
+      "source_blob": "2a61b1c9ad6832f983ca64e8ef781b04ae7fdf8a",
+      "target": "adapters/brancalonia-5e2014/SPECIAL-MECHANICS.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/TONE-GUARD.md",
+      "source_blob": "5fa07f960ea01a48d42af90c668b35800ea346f0",
+      "target": "adapters/brancalonia-5e2014/TONE-GUARD.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/WORLD-AND-TONE.md",
+      "source_blob": "d6860fc406499df9e702d62660f76be79cf95d7f",
+      "target": "adapters/brancalonia-5e2014/WORLD-AND-TONE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/BORGHI.md",
+      "source_blob": "39d68b3c9831504304eaca6861f109ee069872b4",
+      "target": "adapters/brancalonia-5e2014/culture/BORGHI.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/BOTTEGHE.md",
+      "source_blob": "8df8cf67da236b94b28111fafc741613a257617d",
+      "target": "adapters/brancalonia-5e2014/culture/BOTTEGHE.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/COMMEDIA.md",
+      "source_blob": "cd37210c6e6e5f25f66404d96187bc65ff2f2685",
+      "target": "adapters/brancalonia-5e2014/culture/COMMEDIA.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/FOLKLORE.md",
+      "source_blob": "6472d88b4c4741ca1072b7d41e800e84f79f0021",
+      "target": "adapters/brancalonia-5e2014/culture/FOLKLORE.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/GIUSTIZIA.md",
+      "source_blob": "5e521bffdfb660ea903c0d336ad3db75e14ffe43",
+      "target": "adapters/brancalonia-5e2014/culture/GIUSTIZIA.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/MARE-E-CANTI.md",
+      "source_blob": "e77c817223011e28f119b572f87f77a8c48747d4",
+      "target": "adapters/brancalonia-5e2014/culture/MARE-E-CANTI.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/PESAURO.md",
+      "source_blob": "2f0921e1e9f7355d0dac06dcbafd3c44f4db9ac7",
+      "target": "adapters/brancalonia-5e2014/culture/PESAURO.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/TERRITORI.md",
+      "source_blob": "aedc216b7621b17bd66b716e51dfd721eb0e2900",
+      "target": "adapters/brancalonia-5e2014/culture/TERRITORI.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/VIAGGI.md",
+      "source_blob": "036641e254c7a8e0bb1e640c0580e453cb41e249",
+      "target": "adapters/brancalonia-5e2014/culture/VIAGGI.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/culture/VOCI.md",
+      "source_blob": "b190d99f6d2bb05df62325442efe6e493f8e89de",
+      "target": "adapters/brancalonia-5e2014/culture/VOCI.md",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "adapters/brancalonia-5e2014/tools/section_reader.py",
+      "source_blob": "59fe4ea48759048139d7ce518a640d6887e49518",
+      "target": "adapters/brancalonia-5e2014/tools/section_reader.py",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/call-of-cthulhu-7e/ADAPTER.md",
+      "source_blob": "315471f77c099cdad889b0dcd72e4375166da945",
+      "target": "adapters/call-of-cthulhu-7e/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/call-of-cthulhu-7e/CULTURAL-REFERENCES.md",
+      "source_blob": "29b968d92f3b27e86088ee8496c83f11be7104e9",
+      "target": "adapters/call-of-cthulhu-7e/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/call-of-cthulhu-7e/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "7fa1a0ba7b291983b25c276801f8c22ee58cf7ca",
+      "target": "adapters/call-of-cthulhu-7e/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/call-of-cthulhu-7e/QUICKSTART.md",
+      "source_blob": "fb1aba39eed275ef79d887779e80af37205ded63",
+      "target": "adapters/call-of-cthulhu-7e/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/call-of-cthulhu-7e/SCENE-DIRECTION.md",
+      "source_blob": "edd2ea2624cfb4e92b7b71d6a13190133a80da86",
+      "target": "adapters/call-of-cthulhu-7e/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/call-of-cthulhu-7e/SOURCES.md",
+      "source_blob": "a0a822f394f5358964a0019dee5cb2f5ba0f1f1f",
+      "target": "adapters/call-of-cthulhu-7e/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/cyberpunk-red/ADAPTER.md",
+      "source_blob": "1582d3e7c7ee8cbbec08e05559d8f00d92847205",
+      "target": "adapters/cyberpunk-red/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/cyberpunk-red/CULTURAL-REFERENCES.md",
+      "source_blob": "cbc96f7a245affb04d1cbcd8eb5956c83f4df9ae",
+      "target": "adapters/cyberpunk-red/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/cyberpunk-red/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "baffad4881f1dec4a949f214f2e25746ee4bde01",
+      "target": "adapters/cyberpunk-red/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/cyberpunk-red/QUICKSTART.md",
+      "source_blob": "d310832ae55accc86cb62f85704a5b96689b6209",
+      "target": "adapters/cyberpunk-red/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/cyberpunk-red/SCENE-DIRECTION.md",
+      "source_blob": "11007b9ac16c17c6e02ca3799a1f1222d185f5b1",
+      "target": "adapters/cyberpunk-red/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/cyberpunk-red/SOURCES.md",
+      "source_blob": "38bb749fc501cce30a8cfdc645fd08ae2286d154",
+      "target": "adapters/cyberpunk-red/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dh-srd20/ADAPTER.md",
+      "source_blob": "7c6fc5f8f55fd4800c864313aa74a3461ab844fb",
+      "target": "adapters/dh-srd20/ADAPTER.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "adapters/dh-srd20/CULTURAL-REFERENCES.md",
+      "source_blob": "56291a130c667c55b6d65adabad8214a310a84fb",
+      "target": "adapters/dh-srd20/CULTURAL-REFERENCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/dh-srd20/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "8c21ddb9abe11988919c6cd7ab7969796479f86b",
+      "target": "adapters/dh-srd20/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/dh-srd20/QUICKSTART.md",
+      "source_blob": "77400696053148aaae52a40cf4fc55d92d1bdca2",
+      "target": "adapters/dh-srd20/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dh-srd20/SCENE-DIRECTION.md",
+      "source_blob": "3fc21bad45634ba36281474d8c72a38e5e0d64ba",
+      "target": "adapters/dh-srd20/SCENE-DIRECTION.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/dh-srd20/SOURCES.md",
+      "source_blob": "9bafcac8ea4bba5154314888aab3fbeb504db49f",
+      "target": "adapters/dh-srd20/SOURCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/draw-steel/ADAPTER.md",
+      "source_blob": "01348c67d2732d0fa005d7e6b1a7941fa45e9ea9",
+      "target": "adapters/draw-steel/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/draw-steel/CULTURAL-REFERENCES.md",
+      "source_blob": "98e530b7e47ddae905c485caa95387979539fb97",
+      "target": "adapters/draw-steel/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/draw-steel/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "4af4f8da1a5340d925cb2f56820e58f3ecb26c9f",
+      "target": "adapters/draw-steel/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/draw-steel/QUICKSTART.md",
+      "source_blob": "859895e315d9bff4ac1af0702d2830ccb13864b1",
+      "target": "adapters/draw-steel/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/draw-steel/SCENE-DIRECTION.md",
+      "source_blob": "d3945f8e27781b7e466f77d9553d49b68afa0ed4",
+      "target": "adapters/draw-steel/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/draw-steel/SOURCES.md",
+      "source_blob": "394dff43b54dc9beafb19032d998fe07437ad954",
+      "target": "adapters/draw-steel/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dread-tower/ADAPTER.md",
+      "source_blob": "905c60ff35b2e4111054e5060356439b573fbbdf",
+      "target": "adapters/dread-tower/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dread-tower/CULTURAL-REFERENCES.md",
+      "source_blob": "22860426b57387468e83c7f2ece002792ffc8714",
+      "target": "adapters/dread-tower/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dread-tower/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "37631a98df4d1389fb8022c49290c840abd9af28",
+      "target": "adapters/dread-tower/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dread-tower/QUICKSTART.md",
+      "source_blob": "b77abe46347d74e635a900e9d02ba5ee63ead1bc",
+      "target": "adapters/dread-tower/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dread-tower/SCENE-DIRECTION.md",
+      "source_blob": "16051efb91e596eebe5ba07112899d697d0f9b67",
+      "target": "adapters/dread-tower/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dread-tower/SOURCES.md",
+      "source_blob": "1f16557552f57fcf787f6a84de215ecf5b4eae77",
+      "target": "adapters/dread-tower/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-35/ADAPTER.md",
+      "source_blob": "6ed31780ddc9666c99bf9e93d7f0e23cd6bc20f5",
+      "target": "adapters/dungeonslayers-35/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-35/CULTURAL-REFERENCES.md",
+      "source_blob": "872d045b27dccdc97d8afac5dad61d4a27d731ff",
+      "target": "adapters/dungeonslayers-35/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-35/LICENSE-NOTICE.md",
+      "source_blob": "ccd1ef4d0b2eb24db15acf3028b4fb6fc9f010d3",
+      "target": "adapters/dungeonslayers-35/LICENSE-NOTICE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-35/QUICKSTART.md",
+      "source_blob": "0c3cdfffd9799cdf3fd8d98f607fdca081529770",
+      "target": "adapters/dungeonslayers-35/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-35/SCENE-DIRECTION.md",
+      "source_blob": "f80afd1228dab4f5da6fd1d806b4df0675ca8cf9",
+      "target": "adapters/dungeonslayers-35/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-35/SOURCES.md",
+      "source_blob": "05ad1bb8ab3ca6425b23f924f97e01ab9b73fc08",
+      "target": "adapters/dungeonslayers-35/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-4/ADAPTER.md",
+      "source_blob": "b83ea416b4761efbc887dd4fb04f45b29a39833b",
+      "target": "adapters/dungeonslayers-4/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-4/CULTURAL-REFERENCES.md",
+      "source_blob": "cff50ba6458f7ecf7c3706a0a8033542478990b3",
+      "target": "adapters/dungeonslayers-4/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-4/LICENSE-NOTICE.md",
+      "source_blob": "c87dd48b0e4306e1af2e4e253f71a18f73cbe543",
+      "target": "adapters/dungeonslayers-4/LICENSE-NOTICE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-4/QUICKSTART.md",
+      "source_blob": "7cf29a3ec5d0aaf4484c861598a5827ff119e517",
+      "target": "adapters/dungeonslayers-4/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-4/SCENE-DIRECTION.md",
+      "source_blob": "59752639ca15ffb5462d2b05fc9a4293555b6d54",
+      "target": "adapters/dungeonslayers-4/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/dungeonslayers-4/SOURCES.md",
+      "source_blob": "5b2e8a94ec8b3533fbd04ef4832588ef702b12b8",
+      "target": "adapters/dungeonslayers-4/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/family-mixed-age/ADAPTER.md",
+      "source_blob": "8dd364485fa4ddd926c17580b0ff400f6fa91eed",
+      "target": "adapters/family-mixed-age/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/family-mixed-age/CULTURAL-REFERENCES.md",
+      "source_blob": "26153de0c24b89863051e7e7246e8136bbdea705",
+      "target": "adapters/family-mixed-age/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/family-mixed-age/SCENE-DIRECTION.md",
+      "source_blob": "b334e725797b18852dbfedca2ab7de000a780846",
+      "target": "adapters/family-mixed-age/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/family-mixed-age/SOURCES.md",
+      "source_blob": "ae6eb98e54880a95ab2227d635f97b636047f3dd",
+      "target": "adapters/family-mixed-age/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/fiasco-classic/ADAPTER.md",
+      "source_blob": "76402a87d307a6c7dc7e164c3d140deb63b47c3e",
+      "target": "adapters/fiasco-classic/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/fiasco-classic/CULTURAL-REFERENCES.md",
+      "source_blob": "0cc62661a0cb66f91e479716e9b74d03dc1f04c2",
+      "target": "adapters/fiasco-classic/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/fiasco-classic/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "23ee26a3d06dcd5aed34aa8437850f783d6ef27f",
+      "target": "adapters/fiasco-classic/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/fiasco-classic/QUICKSTART.md",
+      "source_blob": "cdfd06a27a6d423cdec1feafa6b1c551d60233a9",
+      "target": "adapters/fiasco-classic/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/fiasco-classic/SCENE-DIRECTION.md",
+      "source_blob": "0a266833f3dcc5405fb924550b5c70b2328fbc2b",
+      "target": "adapters/fiasco-classic/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/fiasco-classic/SOURCES.md",
+      "source_blob": "b07c310094c3540745f00672c7c1eee5bcea9492",
+      "target": "adapters/fiasco-classic/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/four-against-darkness/ADAPTER.md",
+      "source_blob": "d4df38fb4c6aa81540c5762bc3a8fac9ba3658e2",
+      "target": "adapters/four-against-darkness/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/four-against-darkness/CULTURAL-REFERENCES.md",
+      "source_blob": "41e04656d33bc203613452edc304e822c0e18c46",
+      "target": "adapters/four-against-darkness/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/four-against-darkness/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "7f641dc98d67da6d429b985006430207803a57db",
+      "target": "adapters/four-against-darkness/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/four-against-darkness/QUICKSTART.md",
+      "source_blob": "b23b9341845afffffc7b9c8f65fa8ef52d468910",
+      "target": "adapters/four-against-darkness/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/four-against-darkness/SCENE-DIRECTION.md",
+      "source_blob": "68f531bda868c6fc5549c8d301e724d9b8e4f05f",
+      "target": "adapters/four-against-darkness/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/four-against-darkness/SOURCES.md",
+      "source_blob": "ef7e1b31c443e6d75c2a11c05ffc5e6841638376",
+      "target": "adapters/four-against-darkness/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-bikes-1e/ADAPTER.md",
+      "source_blob": "cd945b67061819e2abddbf6361080187107033a4",
+      "target": "adapters/kids-on-bikes-1e/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-bikes-1e/CULTURAL-REFERENCES.md",
+      "source_blob": "65c30ee51333b116c45134e079149e9a933d825a",
+      "target": "adapters/kids-on-bikes-1e/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-bikes-1e/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "284eb8db4f68d8310ebe2ddbc794458f17c75931",
+      "target": "adapters/kids-on-bikes-1e/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-bikes-1e/QUICKSTART.md",
+      "source_blob": "db78bb1b1fbc23b0db92dcbc098a9cc6b968ee2a",
+      "target": "adapters/kids-on-bikes-1e/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-bikes-1e/SCENE-DIRECTION.md",
+      "source_blob": "0cacb5dab1654f18da998c48dc87c1f4716c0685",
+      "target": "adapters/kids-on-bikes-1e/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-bikes-1e/SOURCES.md",
+      "source_blob": "705b7ab163fdcb64cc5a88e648776052fca60b82",
+      "target": "adapters/kids-on-bikes-1e/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-brooms-2020/ADAPTER.md",
+      "source_blob": "778743863dfb967fc392fe8f7e61fcc4c9cd3060",
+      "target": "adapters/kids-on-brooms-2020/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-brooms-2020/CULTURAL-REFERENCES.md",
+      "source_blob": "a255cb5ef2043161d1eb45392f3b3af8b8ea3b78",
+      "target": "adapters/kids-on-brooms-2020/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-brooms-2020/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "b12359563a61039a669a3a74291027851e3a5132",
+      "target": "adapters/kids-on-brooms-2020/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-brooms-2020/QUICKSTART.md",
+      "source_blob": "990db28a23d2c59981459ba0bd75d373d171cf94",
+      "target": "adapters/kids-on-brooms-2020/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-brooms-2020/SCENE-DIRECTION.md",
+      "source_blob": "a25f3d8a0ee5ab5b8a8c309c1f7aa5f2d5adc0a4",
+      "target": "adapters/kids-on-brooms-2020/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/kids-on-brooms-2020/SOURCES.md",
+      "source_blob": "3e3d8422ad07b8b84e05cc0527b7b93ca1cc6c6f",
+      "target": "adapters/kids-on-brooms-2020/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/l5r-5e-2018/ADAPTER.md",
+      "source_blob": "5e39265b0b7f262a780a25afda066a725b143da9",
+      "target": "adapters/l5r-5e-2018/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/l5r-5e-2018/CULTURAL-REFERENCES.md",
+      "source_blob": "2a6528a0192b5418dd248880989fd6fb087f24d0",
+      "target": "adapters/l5r-5e-2018/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/l5r-5e-2018/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "246bb34b5e61d6871b466a29e296e65986aed2b2",
+      "target": "adapters/l5r-5e-2018/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/l5r-5e-2018/QUICKSTART.md",
+      "source_blob": "24ca19073bab1f0de0afbf3ae7ed06a24929cd31",
+      "target": "adapters/l5r-5e-2018/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/l5r-5e-2018/SCENE-DIRECTION.md",
+      "source_blob": "a5952cf7f4a65326dbc96f1a4690becb9a120b53",
+      "target": "adapters/l5r-5e-2018/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/l5r-5e-2018/SOURCES.md",
+      "source_blob": "a6424597221d2ebc2f8135db8fb4e4a05f5ab6af",
+      "target": "adapters/l5r-5e-2018/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/lex-arcana/ADAPTER.md",
+      "source_blob": "1831a5ba57baf850ebdc32026885bd24bfe3e452",
+      "target": "adapters/lex-arcana/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/lex-arcana/CULTURAL-REFERENCES.md",
+      "source_blob": "d2f41662f1794a43f2a719f56e811f1e9d1c9b5b",
+      "target": "adapters/lex-arcana/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/lex-arcana/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "c20a380f5e2307e230d5a75c279cfb30e1e93ab3",
+      "target": "adapters/lex-arcana/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/lex-arcana/QUICKSTART.md",
+      "source_blob": "f0b24da9579473a7660bc5295d360025f0a99c0f",
+      "target": "adapters/lex-arcana/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/lex-arcana/SCENE-DIRECTION.md",
+      "source_blob": "401eeff1b5b7cbd8803d30bda146ceb9f64a43fa",
+      "target": "adapters/lex-arcana/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/lex-arcana/SOURCES.md",
+      "source_blob": "153e51a9f14c74e1d252bbf8b7d17eeafec0070a",
+      "target": "adapters/lex-arcana/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mausritter/ADAPTER.md",
+      "source_blob": "4e9fb22c52dbe7b11d7a2e3ed5d4294f7f54e88c",
+      "target": "adapters/mausritter/ADAPTER.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/mausritter/CULTURAL-REFERENCES.md",
+      "source_blob": "aa5ad5fdf61a1d04766b64f9b806d34e7ba766d6",
+      "target": "adapters/mausritter/CULTURAL-REFERENCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/mausritter/QUICKSTART.md",
+      "source_blob": "f4c386c09d7f4d9e98ac79b648b414df65c8902a",
+      "target": "adapters/mausritter/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mausritter/SCENE-DIRECTION.md",
+      "source_blob": "732603e0e37f4ce2e6d14e02f4377e67ec104351",
+      "target": "adapters/mausritter/SCENE-DIRECTION.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/mausritter/SOURCES.md",
+      "source_blob": "5d33307d3e832c22166d98514a84b2944894685c",
+      "target": "adapters/mausritter/SOURCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/mork-borg/ADAPTER.md",
+      "source_blob": "a2aab68f71c66793c8a86daec51b823cdd348792",
+      "target": "adapters/mork-borg/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mork-borg/CULTURAL-REFERENCES.md",
+      "source_blob": "7b4c69ccc0e89b94e5f9b41a0fb8e0e755611165",
+      "target": "adapters/mork-borg/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mork-borg/NOTICE.md",
+      "source_blob": "c9d027029a5e7ac8eca77abdff4a165660937f20",
+      "target": "adapters/mork-borg/NOTICE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mork-borg/QUICKSTART.md",
+      "source_blob": "67e4c076c6b98b464845fada8c7d1e9c49ccde7b",
+      "target": "adapters/mork-borg/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mork-borg/RULES.md",
+      "source_blob": "a536f0b523ab77bee5d32ce7d914abf43d93906d",
+      "target": "adapters/mork-borg/RULES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mork-borg/SCENE-DIRECTION.md",
+      "source_blob": "d0e6884b647b2a6a710146406bcfc60028c8dafe",
+      "target": "adapters/mork-borg/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/mork-borg/SOURCES.md",
+      "source_blob": "652d01f308f0c5934c4e3c30970913d0d1da9a9b",
+      "target": "adapters/mork-borg/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/not-the-end/ADAPTER.md",
+      "source_blob": "fcb65d2548fe53ff7cde8a1c2cb988e1f621a698",
+      "target": "adapters/not-the-end/ADAPTER.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/not-the-end/CULTURAL-REFERENCES.md",
+      "source_blob": "dbbc4f16fe602ab7b66a4cdc3149a23fc53d50c6",
+      "target": "adapters/not-the-end/CULTURAL-REFERENCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/not-the-end/LICENSE-NOTICE.md",
+      "source_blob": "954d861490942b5b8b2c629d3bca5105530247ad",
+      "target": "adapters/not-the-end/LICENSE-NOTICE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/not-the-end/QUICKSTART.md",
+      "source_blob": "465140ca7e5da0377a7a0b863299b1ec12c1fff2",
+      "target": "adapters/not-the-end/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/not-the-end/SCENE-DIRECTION.md",
+      "source_blob": "980a126f4eed42e926f1e6f72a54df584056689c",
+      "target": "adapters/not-the-end/SCENE-DIRECTION.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/not-the-end/SOURCES.md",
+      "source_blob": "4a8724808c9eaa47f3a8052ae2d8359d10d0938c",
+      "target": "adapters/not-the-end/SOURCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/numenera/ADAPTER.md",
+      "source_blob": "df0d32ea966651b235598c34492d0d274eb1520f",
+      "target": "adapters/numenera/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/numenera/CULTURAL-REFERENCES.md",
+      "source_blob": "499f517b120515a82d97c75eda3639cd18670e74",
+      "target": "adapters/numenera/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/numenera/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "134e3ed04c6ef873968b741af14d6a751dc242f3",
+      "target": "adapters/numenera/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/numenera/QUICKSTART.md",
+      "source_blob": "2883d2e334f524f6c8732e5a245fae8181cfac1b",
+      "target": "adapters/numenera/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/numenera/SCENE-DIRECTION.md",
+      "source_blob": "c4c50c13ecc09d0455fa44aadbddf6fc71d86e09",
+      "target": "adapters/numenera/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/numenera/SOURCES.md",
+      "source_blob": "276873a03593d8a1f2c810d2c5c1e853c44a6b5b",
+      "target": "adapters/numenera/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md",
+      "source_blob": "34791372305b274364cf5624adc0ce26fea9b0a8",
+      "target": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/pasion-de-las-pasiones-quickstart/CULTURAL-REFERENCES.md",
+      "source_blob": "2c69715c19f931198575c75b2394ec64e888c1ad",
+      "target": "adapters/pasion-de-las-pasiones-quickstart/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/pasion-de-las-pasiones-quickstart/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "b1d5bf8feaa292e755d9261037f5e4e9160b0f73",
+      "target": "adapters/pasion-de-las-pasiones-quickstart/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md",
+      "source_blob": "44909f1222d262450a97f2532b91297767fb461a",
+      "target": "adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/pasion-de-las-pasiones-quickstart/SCENE-DIRECTION.md",
+      "source_blob": "f7bdeeaed840f260a75bcbc8f3687a8456149bcb",
+      "target": "adapters/pasion-de-las-pasiones-quickstart/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/pasion-de-las-pasiones-quickstart/SOURCES.md",
+      "source_blob": "d41b900cd5f80366042525a1596cd3f33e0af66a",
+      "target": "adapters/pasion-de-las-pasiones-quickstart/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/passione-e-tradimenti/ADAPTER.md",
+      "source_blob": "9d246c993c8798c130d6cf75106dcbe739aa5ff3",
+      "target": "adapters/passione-e-tradimenti/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/passione-e-tradimenti/CULTURAL-REFERENCES.md",
+      "source_blob": "f687591cfd3f6a226b3c2bdac789d0230db5d869",
+      "target": "adapters/passione-e-tradimenti/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/passione-e-tradimenti/QUICKSTART.md",
+      "source_blob": "dcd9a92191b57e0eebacb362df5969d5df20c373",
+      "target": "adapters/passione-e-tradimenti/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/passione-e-tradimenti/SCENE-DIRECTION.md",
+      "source_blob": "88295cf11bb8f1d349d538ea99d0a985bcd78f24",
+      "target": "adapters/passione-e-tradimenti/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/passione-e-tradimenti/SOURCES.md",
+      "source_blob": "0a379fc7cf193c69e3037fd533807065ad8ed784",
+      "target": "adapters/passione-e-tradimenti/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/sine-requie/ADAPTER.md",
+      "source_blob": "90d750550a293083596da0d6cf61074c3b03f499",
+      "target": "adapters/sine-requie/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/sine-requie/CULTURAL-REFERENCES.md",
+      "source_blob": "9c2d09d69ac8dedea35c89787b745907b5aadb24",
+      "target": "adapters/sine-requie/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/sine-requie/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "5d38dde1c0f300c0ed49eb0c87f10c5259d5114c",
+      "target": "adapters/sine-requie/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/sine-requie/QUICKSTART.md",
+      "source_blob": "87b7b5d4cdb36c28c29bbc8248252de982ab80e1",
+      "target": "adapters/sine-requie/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/sine-requie/SCENE-DIRECTION.md",
+      "source_blob": "35481459b16736e33007a1d52607a727fc2d5f42",
+      "target": "adapters/sine-requie/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/sine-requie/SOURCES.md",
+      "source_blob": "2011056d2cf0c60917adefc823a87396039fa17e",
+      "target": "adapters/sine-requie/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/swade/ADAPTER.md",
+      "source_blob": "b1fa417eea01aeec8b347697a364fe402e60fda4",
+      "target": "adapters/swade/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/swade/CULTURAL-REFERENCES.md",
+      "source_blob": "156412776629e717a2fbb5a6abfaf01605664502",
+      "target": "adapters/swade/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/swade/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "9deee95547a1f81ba2c926f85d3270af093d5eee",
+      "target": "adapters/swade/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/swade/QUICKSTART.md",
+      "source_blob": "56ed4aacb549f93b195e60971bfadcedac532e52",
+      "target": "adapters/swade/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/swade/SCENE-DIRECTION.md",
+      "source_blob": "c3b2b351e38400419a3aa65123598678c2255648",
+      "target": "adapters/swade/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/swade/SOURCES.md",
+      "source_blob": "ba998dedcfa0eb458bc388652ef19ef2d553fe66",
+      "target": "adapters/swade/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/symbaroum-original/ADAPTER.md",
+      "source_blob": "c3781f8af1e88fc1104d7f8fc5b1c98850037c5e",
+      "target": "adapters/symbaroum-original/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/symbaroum-original/CULTURAL-REFERENCES.md",
+      "source_blob": "cf68a5a1ed28333d371310cd2480ca13af82226e",
+      "target": "adapters/symbaroum-original/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/symbaroum-original/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "802045bb8c8ebe2940a8a845700084667ae42da2",
+      "target": "adapters/symbaroum-original/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/symbaroum-original/QUICKSTART.md",
+      "source_blob": "a4238ddccae6b04d73b2ccc309fc0beb27374aef",
+      "target": "adapters/symbaroum-original/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/symbaroum-original/SCENE-DIRECTION.md",
+      "source_blob": "04a11450378bf51b061e56c4bec5b95992346bcc",
+      "target": "adapters/symbaroum-original/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/symbaroum-original/SOURCES.md",
+      "source_blob": "a200a38d711851ae4810e788cf0481039efd0dc0",
+      "target": "adapters/symbaroum-original/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/tattica-eroica/ADAPTER.md",
+      "source_blob": "0c86a6597bc47deb1c7887b1c50fe39546832ee4",
+      "target": "adapters/tattica-eroica/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/tattica-eroica/CULTURAL-REFERENCES.md",
+      "source_blob": "d2bff04c32a5d4d7437c95e06e25a578cf48d24c",
+      "target": "adapters/tattica-eroica/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/tattica-eroica/QUICKSTART.md",
+      "source_blob": "c7b99d43b7e106935ecc3e070106e47bbf0b3d36",
+      "target": "adapters/tattica-eroica/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/tattica-eroica/SCENE-DIRECTION.md",
+      "source_blob": "48cd18b19b4278d2386c21230e1b4a3685649651",
+      "target": "adapters/tattica-eroica/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/tattica-eroica/SOURCES.md",
+      "source_blob": "4ea4e567330cb07bcd7e09fd0a656d6244beeed9",
+      "target": "adapters/tattica-eroica/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/teens-in-space-2019/ADAPTER.md",
+      "source_blob": "62c6bdcfd0894c10c5d67cd7dd7d99cc7ba4e60e",
+      "target": "adapters/teens-in-space-2019/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/teens-in-space-2019/CULTURAL-REFERENCES.md",
+      "source_blob": "de9553150c620f468cd11a6cc9dd7011fe2558ae",
+      "target": "adapters/teens-in-space-2019/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/teens-in-space-2019/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "030f650e6ed052ab4e6d31189b6dab325aecc733",
+      "target": "adapters/teens-in-space-2019/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/teens-in-space-2019/QUICKSTART.md",
+      "source_blob": "596e1ec8fb7d098c60f129d688d688115d8dd2f7",
+      "target": "adapters/teens-in-space-2019/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/teens-in-space-2019/SCENE-DIRECTION.md",
+      "source_blob": "070579e2ce1ed578b2628b7160488776d9b4f7cb",
+      "target": "adapters/teens-in-space-2019/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/teens-in-space-2019/SOURCES.md",
+      "source_blob": "570d2eb0cfeae5e8280089e012e2a091f62933b4",
+      "target": "adapters/teens-in-space-2019/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/ten-candles/ADAPTER.md",
+      "source_blob": "251bf554a54eb4213e541bdcd6a9c761d98b8ab9",
+      "target": "adapters/ten-candles/ADAPTER.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/ten-candles/CULTURAL-REFERENCES.md",
+      "source_blob": "f6efc0b98133b3a1749d9f45ae7d65e46e28fd35",
+      "target": "adapters/ten-candles/CULTURAL-REFERENCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/ten-candles/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "e18e5005cc7410848eef08ea2d9541916a3871c7",
+      "target": "adapters/ten-candles/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/ten-candles/QUICKSTART.md",
+      "source_blob": "c0e3565f9404c2e0bfd131e2ddd3143bf48001bb",
+      "target": "adapters/ten-candles/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/ten-candles/SCENE-DIRECTION.md",
+      "source_blob": "7eff2084fba8c5a28eeced3e4f068e5e3259a04d",
+      "target": "adapters/ten-candles/SCENE-DIRECTION.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/ten-candles/SOURCES.md",
+      "source_blob": "0fba1ab88044077c3879b69b941ea617ba7fd4e2",
+      "target": "adapters/ten-candles/SOURCES.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/ADAPTER.md",
+      "source_blob": "1be970fc0ed289fa4c1cb7441070789cbe5a7511",
+      "target": "adapters/yellow-king-rpg/ADAPTER.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/CARD-WORKFLOW.md",
+      "source_blob": "c4983f1a0c340de8e661be2a8c4649c3d5534d72",
+      "target": "adapters/yellow-king-rpg/CARD-WORKFLOW.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/CULTURAL-REFERENCES.md",
+      "source_blob": "b1c737965ed244cd08244310d371469f6a347c29",
+      "target": "adapters/yellow-king-rpg/CULTURAL-REFERENCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/EVIDENZE-FONTI-PUBBLICHE.md",
+      "source_blob": "fbb9c9b0ef5ac22e3660f3057acea6ceaba67555",
+      "target": "adapters/yellow-king-rpg/EVIDENZE-FONTI-PUBBLICHE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/LICENSE-NOTICE.md",
+      "source_blob": "18a8577e9f9abc8cb8e33f75ee0cca8275f3d408",
+      "target": "adapters/yellow-king-rpg/LICENSE-NOTICE.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/QUICKSTART.md",
+      "source_blob": "20d2e3d6813e020678458bf6f25c2db77ae138a2",
+      "target": "adapters/yellow-king-rpg/QUICKSTART.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/SCENE-DIRECTION.md",
+      "source_blob": "84f56d52a496536eb718885401e55f340330fac2",
+      "target": "adapters/yellow-king-rpg/SCENE-DIRECTION.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "adapters/yellow-king-rpg/SOURCES.md",
+      "source_blob": "ce6a138ebdbf8fbab4be1cc750b1b79e141b994b",
+      "target": "adapters/yellow-king-rpg/SOURCES.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "assets/visual-hammer/DIVERTOSCOPIO-visual-hammer-lime.png",
+      "source_blob": "a46a2fdc87606b715ae465126ffdd7f2dcfe8d13",
+      "target": "assets/brand/rolevow-visual-hammer-transparent.png",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "assets/visual-hammer/README.md",
+      "source_blob": "6656347e9b91329ec73cc9bc75a1ebc93b515989",
+      "target": "assets/visual-hammer/README.md",
+      "status": "english-condensed-source-review-required"
+    },
+    {
+      "source": "core/CORE.md",
+      "source_blob": "06c51bd0e768daf4234dece7aa631137de9bbff8",
+      "target": "core/CORE.md",
+      "status": "partial-optional-module-routing-staged"
+    },
+    {
+      "source": "feedback/FEEDBACK-AND-METRICS.md",
+      "source_blob": "2fc3b67b8837e6cfc63a4123cbdad9ff4dc92a20",
+      "target": "feedback/FEEDBACK-AND-METRICS.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "index.html",
+      "source_blob": "99c9b786de67847233ea81fa2293c76b9d6d6b4b",
+      "target": "index.html",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "landing.css",
+      "source_blob": "9fd01260bc10739671971d1d191af1e9ee8a6039",
+      "target": "landing.css",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "landing.js",
+      "source_blob": "45dba8a77f98c81fbbfbbf9260beb69d6c4312a7",
+      "target": "landing.js",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "library/MASTER-CRAFT-TOOLBOX.md",
+      "source_blob": "461e06ce0f79ae4943c2c834978e9d72f0939532",
+      "target": "library/MASTER-CRAFT-TOOLBOX.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "library/PATTERN-INDEX.md",
+      "source_blob": "b306c4debcdc4f523119970db9fced89d38f48fd",
+      "target": "library/PATTERN-INDEX.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "master/KIT-DI-SOPRAVVIVENZA-MASTER.pdf",
+      "source_blob": "0190d25afdf63ff11c6336a72e1f989082882429",
+      "target": "master/KIT-DI-SOPRAVVIVENZA-MASTER.pdf",
+      "status": "original-reference-staged-english-localization-pending"
+    },
+    {
+      "source": "master/MASTER.md",
+      "source_blob": "ee9e7947439d3eb90a6a4ae293da1c86954205db",
+      "target": "master/MASTER.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "modules/EMP.md",
+      "source_blob": "acc26af014b251ad412f55e9adbf99b78634543d",
+      "target": "modules/EMP.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "modules/INTEGRITA.md",
+      "source_blob": "5969ba5541c59eee7bbbba9190cd507bc6c3db97",
+      "target": "modules/INTEGRITA.md",
+      "status": "english-staged-routing-and-tests-pending"
+    },
+    {
+      "source": "modules/PEE.md",
+      "source_blob": "bddc520e0ff8fbfbe64914f71b1582c5434cc1dd",
+      "target": "modules/PEE.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "modules/integrita/engine.py",
+      "source_blob": "0d281d80b9caec44f43f86f882e950199eadf3ba",
+      "target": "modules/integrita/engine.py",
+      "status": "english-staged-routing-and-tests-pending"
+    },
+    {
+      "source": "modules/pee/pee.py",
+      "source_blob": "159bd0f2362b5cef9830f25046f4db529693b18a",
+      "target": "modules/pee/pee.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/CONTRATTO.md",
+      "source_blob": "46828af6c7dc9af2385b91e0295fbbefe6d70c8e",
+      "target": "modules/pee_v04d/CONTRATTO.md",
+      "status": "english-staged-review-required"
+    },
+    {
+      "source": "modules/pee_v04d/pee/__init__.py",
+      "source_blob": "33b48ef98555f44850574e21ac3357be99efe4a3",
+      "target": "modules/pee_v04d/pee/__init__.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/action_budget.py",
+      "source_blob": "75a4601d31bd0524911f0961ca124d600421cf9e",
+      "target": "modules/pee_v04d/pee/action_budget.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/actors.py",
+      "source_blob": "a5526547f5277b1d9040d82f1186ab4f02c78756",
+      "target": "modules/pee_v04d/pee/actors.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/adapter_tactical_profiles.py",
+      "source_blob": "2b782783ff89a03cede26b642cb88dd3792afe38",
+      "target": "modules/pee_v04d/pee/adapter_tactical_profiles.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/altitude_engine.py",
+      "source_blob": "07840bb0135e4b6afc1d1d73e1f2bc1069be23c4",
+      "target": "modules/pee_v04d/pee/altitude_engine.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/altitude_renderer.py",
+      "source_blob": "64475d3e5bdc3565b40670de5e6442fb4555e00b",
+      "target": "modules/pee_v04d/pee/altitude_renderer.py",
+      "status": "english-renderer-staged-review-browser-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/area_effect.py",
+      "source_blob": "edeb50e8e72d3cbe82d3a9d784eeeadbbe52b90f",
+      "target": "modules/pee_v04d/pee/area_effect.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/attack_geometry.py",
+      "source_blob": "8b28c629175fb75b1d3f6d619deb2cd957495da9",
+      "target": "modules/pee_v04d/pee/attack_geometry.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/audit.py",
+      "source_blob": "7a60b6a889081d3193d9964c2a09bd7ba59d58a2",
+      "target": "modules/pee_v04d/pee/audit.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/collision.py",
+      "source_blob": "35f73360e4f8b3351b21b973abc2640280e7ee60",
+      "target": "modules/pee_v04d/pee/collision.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/combat_flow.py",
+      "source_blob": "4cfc7e9a433eb5d7632dacccbc1f6aa99d8f2666",
+      "target": "modules/pee_v04d/pee/combat_flow.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/combat_geometry.py",
+      "source_blob": "609906e41f15c73fad0c14320f13da5babbfbe10",
+      "target": "modules/pee_v04d/pee/combat_geometry.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/combat_session.py",
+      "source_blob": "91ba87cbf101081864e891387035c336aed790c5",
+      "target": "modules/pee_v04d/pee/combat_session.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/content.py",
+      "source_blob": "66503ad2bb00938051e21cd21304ac4174c8876e",
+      "target": "modules/pee_v04d/pee/content.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/coupled_movement.py",
+      "source_blob": "2ef10ac5acb4096dc1d71aac9814ada4fe4b1cab",
+      "target": "modules/pee_v04d/pee/coupled_movement.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/cover_preview.py",
+      "source_blob": "af89099b3404e05d6e9a5925aebd1f81096a6e30",
+      "target": "modules/pee_v04d/pee/cover_preview.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/creature_cover.py",
+      "source_blob": "d668181dff9f88e439c5a58b405b4c430b33be5a",
+      "target": "modules/pee_v04d/pee/creature_cover.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/cutover.py",
+      "source_blob": "72ce63ecec1b3ec108ae6f269224e5c1e5ba7bf7",
+      "target": "modules/pee_v04d/pee/cutover.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/distance_units.py",
+      "source_blob": "3fcd7b237edd78cb0565f1b4b83bccb72f6d0d65",
+      "target": "modules/pee_v04d/pee/distance_units.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/dynamic_lighting.py",
+      "source_blob": "e259d30e7c012869dc70f6fa108f9dd58f3ec2f3",
+      "target": "modules/pee_v04d/pee/dynamic_lighting.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/effect_geometry.py",
+      "source_blob": "967daa17ea1a021f190d074a3e141e460d5560f8",
+      "target": "modules/pee_v04d/pee/effect_geometry.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/effect_intersection.py",
+      "source_blob": "9bbe44052bfd99c69e319a770a64760a33cb5a0f",
+      "target": "modules/pee_v04d/pee/effect_intersection.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/effect_preview.py",
+      "source_blob": "fefcdba2aa38eebaf701450d43dd9438d1741279",
+      "target": "modules/pee_v04d/pee/effect_preview.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/effect_propagation.py",
+      "source_blob": "4909d50cd2fc20b197f7a02c7ffdbc8372ba1993",
+      "target": "modules/pee_v04d/pee/effect_propagation.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/effect_renderer.py",
+      "source_blob": "bf97d8a9fba6f59813db91f65d477f9a5c4f7c22",
+      "target": "modules/pee_v04d/pee/effect_renderer.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/effect_shapes.py",
+      "source_blob": "7c2ac16885d29538a90696f7521f0ed7fb2284ac",
+      "target": "modules/pee_v04d/pee/effect_shapes.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/elevation.py",
+      "source_blob": "8da963e460648358aad140545aa3af30ed57437a",
+      "target": "modules/pee_v04d/pee/elevation.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/engine.py",
+      "source_blob": "1eaaa7a2b1ab1c9c71724c43539677eb8afa98b8",
+      "target": "modules/pee_v04d/pee/engine.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/environment.py",
+      "source_blob": "8c5340afed35809f78a41627bc1aaf11cff06c5f",
+      "target": "modules/pee_v04d/pee/environment.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/environment_features.py",
+      "source_blob": "463153c07938fb34537d7ed1ee4c1b6dfdd82fc4",
+      "target": "modules/pee_v04d/pee/environment_features.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/environment_symbols.py",
+      "source_blob": "34159c08c0c56b0ab353d1c3a374b6b02aea8101",
+      "target": "modules/pee_v04d/pee/environment_symbols.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/feature_catalog.py",
+      "source_blob": "ef2a86bd0813d0ca7db9c76bb55ad9d19e77f774",
+      "target": "modules/pee_v04d/pee/feature_catalog.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/fog_of_war.py",
+      "source_blob": "f12e61faf7c2b6c855efc0ace7b6ae09b44f3c2e",
+      "target": "modules/pee_v04d/pee/fog_of_war.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/fog_renderer.py",
+      "source_blob": "f42c070dcd18cdda54ec709077628da9ad671a6c",
+      "target": "modules/pee_v04d/pee/fog_renderer.py",
+      "status": "english-renderer-staged-review-browser-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/geometry_math.py",
+      "source_blob": "3b544f0ce173207b5fff6f55b45f97cf396c4e3d",
+      "target": "modules/pee_v04d/pee/geometry_math.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/grid_profiles.py",
+      "source_blob": "335f5453a2d50befe2eff48b04ce5b41c432aa60",
+      "target": "modules/pee_v04d/pee/grid_profiles.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/keys.py",
+      "source_blob": "13b1ebc5f514e11a2cc30338b9d69bc94071d5e3",
+      "target": "modules/pee_v04d/pee/keys.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/known_combat_geometry.py",
+      "source_blob": "504bd49315c01dad6b0275a359d8e508929a1b66",
+      "target": "modules/pee_v04d/pee/known_combat_geometry.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/known_route.py",
+      "source_blob": "8b6643b1f1e61723a233ff69e786b875e153d8c1",
+      "target": "modules/pee_v04d/pee/known_route.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/layout_variations.py",
+      "source_blob": "a4d7b1f354ae76bec96bf45fce5e09db90927a8d",
+      "target": "modules/pee_v04d/pee/layout_variations.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/legacy.py",
+      "source_blob": "159bd0f2362b5cef9830f25046f4db529693b18a",
+      "target": "modules/pee_v04d/pee/legacy.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/line_of_sight.py",
+      "source_blob": "a47398c7e0a19939a404346e551823f58687b07a",
+      "target": "modules/pee_v04d/pee/line_of_sight.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/markers.py",
+      "source_blob": "665fbc194bd411f0cc25f8208a5198d5acb36923",
+      "target": "modules/pee_v04d/pee/markers.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/mechanisms.py",
+      "source_blob": "2876c6730e3bf2e270285fd14bc5cdb4c5b228c2",
+      "target": "modules/pee_v04d/pee/mechanisms.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/multi_floor.py",
+      "source_blob": "d74b6b1feac9b516164a73308ce96ba31ef7c867",
+      "target": "modules/pee_v04d/pee/multi_floor.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/neutral_export.py",
+      "source_blob": "3b257a6b7f8e3a6fa1c93091a81357858b850147",
+      "target": "modules/pee_v04d/pee/neutral_export.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/observation_cleanup.py",
+      "source_blob": "faf160eafba3178a2dd637dad494913e05f18d34",
+      "target": "modules/pee_v04d/pee/observation_cleanup.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/persistent_effects.py",
+      "source_blob": "9c4c10896bc4c67144332f5ab515d714bb9f6468",
+      "target": "modules/pee_v04d/pee/persistent_effects.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/player_engine.py",
+      "source_blob": "33ac26d23fcd32543d5fe0f930bd525a261e7521",
+      "target": "modules/pee_v04d/pee/player_engine.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/player_html.py",
+      "source_blob": "18738bf4d8cf5f5f995f0e07bf6267571a7e451c",
+      "target": "modules/pee_v04d/pee/player_html.py",
+      "status": "english-renderer-staged-review-browser-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/player_path.py",
+      "source_blob": "b5928c390768b2bab36d2ccaa701aa454dbe2ac5",
+      "target": "modules/pee_v04d/pee/player_path.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/player_renderer.py",
+      "source_blob": "a70714d71efb489487490eff77776e200113c9de",
+      "target": "modules/pee_v04d/pee/player_renderer.py",
+      "status": "english-renderer-staged-review-browser-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/player_view.py",
+      "source_blob": "e51be084a0bf787aeae787aba0589a90d49a9bbd",
+      "target": "modules/pee_v04d/pee/player_view.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/player_visibility.py",
+      "source_blob": "875ee68590dfc99e16e8d23acf080737f08a86c0",
+      "target": "modules/pee_v04d/pee/player_visibility.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/portals.py",
+      "source_blob": "d3962d73dbdb9c44fd6dcab19ff50333f9d05d91",
+      "target": "modules/pee_v04d/pee/portals.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/positions.py",
+      "source_blob": "9a442895a25100479b15ac8d8e7b5e3340e40f71",
+      "target": "modules/pee_v04d/pee/positions.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/ray_geometry.py",
+      "source_blob": "91eee20d2e7a44b49967f4dcbba03ae77e880c31",
+      "target": "modules/pee_v04d/pee/ray_geometry.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/renderer.py",
+      "source_blob": "28aec943d49987560d6551cb92987444a62c6740",
+      "target": "modules/pee_v04d/pee/renderer.py",
+      "status": "english-renderer-staged-review-browser-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/scene_combat.py",
+      "source_blob": "519797d3cbe7d17aee88f20ff46707b953818d10",
+      "target": "modules/pee_v04d/pee/scene_combat.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/scene_next.py",
+      "source_blob": "1b57d8b0a7e6fcf738391867826072722e51c957",
+      "target": "modules/pee_v04d/pee/scene_next.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/scene_regions.py",
+      "source_blob": "6660307a098df0437380f9960dbf7ca35b8d57b2",
+      "target": "modules/pee_v04d/pee/scene_regions.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/session_authority.py",
+      "source_blob": "719601c3f8cad4a3d8b659e76b0c660480dbadb4",
+      "target": "modules/pee_v04d/pee/session_authority.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/spatial.py",
+      "source_blob": "f1ebdaa3b09cae17c12894b1d884db1cbb5d4fa2",
+      "target": "modules/pee_v04d/pee/spatial.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/tactical_bridge.py",
+      "source_blob": "9cbcd4f9bd4e966a6542e8f3cf9534bf281f662e",
+      "target": "modules/pee_v04d/pee/tactical_bridge.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/tactical_grid.py",
+      "source_blob": "0a78ef7cb106622ec3ca8630b6a023816652bb00",
+      "target": "modules/pee_v04d/pee/tactical_grid.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/tactical_movement.py",
+      "source_blob": "6b3c77dc979b8ea3afec487072cf83077cc67888",
+      "target": "modules/pee_v04d/pee/tactical_movement.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/tactical_preview.py",
+      "source_blob": "473dfb73f1e2607a478e2bd9120f7a1e4260b341",
+      "target": "modules/pee_v04d/pee/tactical_preview.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/tactical_relationships.py",
+      "source_blob": "51842012b383e59d36f11979577d88a02ca45740",
+      "target": "modules/pee_v04d/pee/tactical_relationships.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/tactical_scene.py",
+      "source_blob": "7a6b6b8ba3d68a077e69832e3ca060b0fa361363",
+      "target": "modules/pee_v04d/pee/tactical_scene.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/terrain.py",
+      "source_blob": "8480b78c1e3ba8c27a0aa13e02f13e7fdb1fe5dd",
+      "target": "modules/pee_v04d/pee/terrain.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/ux_view.py",
+      "source_blob": "086a92114020a97c6048def4150eefee498da4b2",
+      "target": "modules/pee_v04d/pee/ux_view.py",
+      "status": "english-renderer-staged-review-browser-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/viewer_controls.py",
+      "source_blob": "9df61f39604cf16d4ed39c7c230cad95ffdc2229",
+      "target": "modules/pee_v04d/pee/viewer_controls.py",
+      "status": "english-renderer-staged-review-browser-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/vision3d.py",
+      "source_blob": "0ba395243f55af4cfdf007adcc7edcab3c028d17",
+      "target": "modules/pee_v04d/pee/vision3d.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "modules/pee_v04d/pee/vision_profiles.py",
+      "source_blob": "749405881c0bab451b5edd48cadcc11269d72e6d",
+      "target": "modules/pee_v04d/pee/vision_profiles.py",
+      "status": "upstream-code-staged-localization-pending"
+    },
+    {
+      "source": "player/PLAYER.md",
+      "source_blob": "7643e5f3c6c019f730101ac8662483a2ab811f96",
+      "target": "player/PLAYER.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "protocols/PROTOCOLS.md",
+      "source_blob": "ece885ebd96d4d390106ef540aab67abb4a7ec0e",
+      "target": "protocols/PROTOCOLS.md",
+      "status": "existing-review-required"
+    },
+    {
+      "source": "tests/public_smoke.py",
+      "source_blob": "8869d8ed3920b2077c71731daafb08ae39ff788e",
+      "target": "tests/test_pee_parity.py",
+      "status": "partial-english-synthetic-port-browser-pending"
+    },
+    {
+      "source": "tests/test_integrita.py",
+      "source_blob": "14ce4a7f53f5025974e9081b886cf66262501829",
+      "target": "tests/test_integrita.py",
+      "status": "english-staged-routing-and-tests-pending"
+    }
+  ],
+  "roleVow_only": [
+    "STRESS-TEST.md",
+    "assets/brand/rolevow-visual-hammer-white.png",
+    "docs/ADR-001-HOSTED-TRANSPORT.md",
+    "guarantee/PRIVACY.md",
+    "guarantee/README.md",
+    "guarantee/__init__.py",
+    "guarantee/manual_gate.py",
+    "multiplayer/HOSTED-PLAY.md",
+    "tests/__init__.py",
+    "tests/actual_play_evidence_gate.py",
+    "tests/reference_hosted_oracle.py",
+    "tests/test_adversarial_stress.py",
+    "tests/test_contracts.py",
+    "tests/test_evidence_gate.py",
+    "tests/test_guarantee_sandbox.py",
+    "tests/test_hosted_reference.py",
+    "tests/test_landing.py",
+    "tests/test_semantic_parity.py",
+    "tests/test_upstream_naming.py"
+  ]
+}

@@ -162,6 +162,7 @@ class TechnicalIntegrityTests(unittest.TestCase):
         self.assertIn('No payment is automatic',feedback)
 
     def test_31_only_authorized_english_form_no_italian_payment_urls(self):
+        report_form = "https://docs.google.com/forms/d/e/1FAIpQLSe_IjjoMdkJhVyXAFBuD7g5Kn69WiAX2LRiKpVYRXy61KkseA/viewform"
         italian_form_id = '1FAIpQLSc1JT6yfYhYokvZ2b1DKNeqKExl9PLGa2aMSMJGS_-XCs7ibg'
         for p in ROOT.rglob('*.md'):
             if 'PRIVATE_QA' in p.parts:
@@ -170,7 +171,7 @@ class TechnicalIntegrityTests(unittest.TestCase):
             self.assertNotIn(italian_form_id,content,p.name)
             links = re.findall(r'https?://docs\.google\.com/forms/[^\s\)\]<>\"]+',content)
             for link in links:
-                self.assertEqual(link.rstrip('.,;'), ROLEVOW_FORM, p.name)
+                self.assertIn(link.rstrip('.,;'), (ROLEVOW_FORM, report_form), p.name)
 
     def test_32_no_private_drive_links(self):
         for p in ROOT.rglob('*.md'):
@@ -197,7 +198,7 @@ class TechnicalIntegrityTests(unittest.TestCase):
     def test_35_provisional_upstream_confidence_not_english_validation(self):
         s=source('SYSTEM-SUPPORT.md')
         matrix=s.split('## Current English system matrix',1)[1].split('## Runtime routing',1)[0]
-        for name,value in [('D&D 5e 2014 (SRD 5.1)','85%'),('D&D 2024 (SRD 5.2.1)','75%'),('Daggerheart™ (unofficial experimental adapter, SRD 2.0)','70%')]:
+        for name,value in [('D&D 5e 2014 (SRD 5.1)','85%'),('D&D 2024 (SRD 5.2.1)','65%'),('Daggerheart™ (unofficial experimental adapter, SRD 2.0)','65%')]:
             self.assertIn(f'| **{name}** | **{value}** | **NOT EVALUATED** |',matrix)
         self.assertIn('not derived from English-language measurements',s)
         self.assertIn('provisional reference from Divertoscopio',s)

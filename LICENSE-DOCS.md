@@ -3,7 +3,7 @@
 > **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Derived and adapted from the public Divertoscopio `LICENSE-DOCS.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf`. The intended legal structure is subject to an owner review and a release-specific provenance check.
 
-RoleVow is the planned English-language edition of [Divertoscopio](https://github.com/massimilianobanini/divertoscopio). The two repositories are separate. **Publishing an English translation or adaptation does not erase the authorship and licence of the original work.** RoleVow is not yet released for public use. Its Negative Price Ultra-Guarantee is not active.
+RoleVow is the planned English-language edition of [Divertoscopio](https://github.com/massimilianobanini/divertoscopio). The two repositories are separate. **Publishing an English translation or adaptation does not erase the authorship and licence of the original work.** RoleVow is publicly available as a technical playtest. Its existing Negative Price Ultra-Guarantee terms remain applicable until a separately verified prospective change is activated; this licence document does not modify the guarantee.
 
 ## 1. Intended licence boundaries
 
@@ -14,6 +14,8 @@ RoleVow is the planned English-language edition of [Divertoscopio](https://githu
 | Material adapted or translated from Divertoscopio's original CC BY 4.0 documentation | Original authors and source retained, CC BY 4.0 attribution with a clear indication of the changes |
 | Mixed HTML or other mixed files | MIT for original software portions; CC BY 4.0 for eligible original prose; separate rules for third-party material |
 | SRD 5.1-derived rule content | Its own CC BY 4.0 provenance/mandatory attribution in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
+| Not the End module directory | CC BY-NC-SA 4.0; historical provenance in [local notice](adapters/not-the-end/LICENSE-NOTICE.md) |
+| Dungeonslayers 3.5 and 4 module directories | CC BY-NC-SA 3.0 DE, including local text; see the [NC module policy](NON-COMMERCIAL-MODULES.md) and edition-specific notices |
 | Assets and content of other owners | Their own permissions or licence, if any; none is automatically relicensed by this file |
 
 The standard MIT wording mentioning "associated documentation" does **not** override the express CC BY 4.0 choice for standalone prose and prompts. A licence applies only to rights the licensor controls; no repository-wide licence can give away someone else's intellectual property.
@@ -39,7 +41,7 @@ CC BY 4.0 permits reproduction, adaptations and commercial reuse, subject to att
 - Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 - Human-readable summary: https://creativecommons.org/licenses/by/4.0/
 
-The permission for third parties to reuse original CC BY/MIT material commercially does **not** mean that RoleVow itself is a paid service or has a live cash-back programme.
+The permission for third parties to reuse original CC BY/MIT material commercially does **not** mean that RoleVow itself is a paid service or changes the terms of its separately administered Ultra-Guarantee.
 
 ## 4. Exclusions and boundaries
 
@@ -54,3 +56,7 @@ The expanded test scope prepares independent adapters for D&D 2014/SRD 5.1, D&D 
 Before publishing, verify and record: (1) original vs derivative vs third-party inventory for every file; (2) correct MIT/CC BY boundaries and contributor rights; (3) exact SRD attribution; (4) no non-SRD proprietary material or restricted media; (5) trademark/non-endorsement review; (6) cross-file consistency; and (7) the owner's explicit release approval after the full A–H pre-publication gate.
 
 Original project materials are intentionally made available under the stated licences; third-party content remains governed by its own terms. This file is not legal advice.
+
+## Additional staged modules
+
+Blades in the Dark and MÖRK BORG have separate local notices and licence scope described in THIRD-PARTY-NOTICES.md. Dungeonslayers NC-SA module directories remain separately licensed and non-commercial; no general commercial permission for them. Not the End is staged under local CC BY-NC-SA 4.0 with historical 3.0 IT attribution retained; separate non-commercial policy applies. All staged additions require the release-specific rights review. No blanket legal approval is asserted.

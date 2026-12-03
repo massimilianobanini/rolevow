@@ -20,11 +20,15 @@ https://github.com/massimilianobanini/rolevow
 Let's begin.
 ```
 
-If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1, and the Daggerheart™ unofficial experimental adapter are included for evaluation. The latter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
+If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The parity candidate includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Create my own RPG for the Design Lab. The latter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
 
 ## Negative Price Ultra-Guarantee
 
 The Negative Price Ultra-Guarantee expresses the operator’s commitment to genuine user satisfaction through a symbolic €1 net reputational indemnity, subject to its conditions. **ACTIVE — launched 19 November 2026 (Europe/Rome).** If you have genuinely used RoleVow, [leave feedback or request the symbolic indemnity](https://docs.google.com/forms/d/e/1FAIpQLSdBBYqPZkuFF0t1OeLhqHa8k2UKefT0HbHWXGabX4KDjyJuGw/viewform). Eligible requests are manually reviewed under the [terms](guarantee/TERMS.md) and [privacy notice](guarantee/PRIVACY.md): €20 monthly / €100 lifetime all-in limits, one indemnity per person across both programmes. The private payout register is not published. Only fictional inputs belong in the [guarantee sandbox](guarantee/README.md); never post personal data to GitHub.
+
+## Reports and complaints
+
+[Submit a report or complaint](https://docs.google.com/forms/d/e/1FAIpQLSe_IjjoMdkJhVyXAFBuD7g5Kn69WiAX2LRiKpVYRXy61KkseA/viewform) about content, functionality, terms, copyright, licences, attribution, trademarks, privacy or the Ultra-Guarantee. This is separate from the feedback and indemnity form. Read [reporting guidance](REPORTING-AND-COMPLAINTS.md) and [privacy information](PRIVACY.md). Do not submit payment details or unnecessary personal data.
 
 See [STRESS-TEST.md](STRESS-TEST.md), [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md), [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [PRIVACY.md](PRIVACY.md). ChatGPT is a separate service with its own limits.
 

@@ -1,0 +1,4 @@
+# Procedure evidence — Daggerheart
+See SOURCES.md. https://darringtonpress.com/license/ — official version history, format, trademark and creator tool reference; earlier retrieval returned historical version. https://www.daggerheart.com/srd/ — official 2.0 reference. https://www.daggerheart.com/faq/ — licence, attribution and digital tools. https://daggerheartsrd.com/ and https://daggerhub.com/faq — independent examples, not binding legal precedent. No universal grant or proof every rule verified. Community advice not RAW. No new SRD-derived rule content.
+
+[Public upstream provenance](https://github.com/massimilianobanini/divertoscopio/blob/6e99a0c1b1680f2e65de934dc3cdc237a27ada51/adapters/dh-srd20/EVIDENZE-FONTI-PUBBLICHE.md). Condensed English operational localization; consult exact original section for omitted specifics when required.

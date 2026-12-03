@@ -1,0 +1,21 @@
+# Experience Mode Protocol — EMP V0.7 candidate
+
+Original consolidation of EMP V0.1–V0.6. Activate only for an RPG whose unusual artifact or sensory/social experience materially matters, after the gate and system choice. Not a universal menu. Function (risk, time, authority, information, ritual) precedes representation. Do not substitute rules without informed choice: distinguish original physical experience, verified official variant and experimental digital adaptation. A beautiful image is not the physical component.
+
+## Common contract
+
+- `system_id`, `session_id`, version, `presentation_id`, `resolver_id`, declared authority, artifact state, clock where relevant, accessibility, actor/owner, revision, pending, ledger and checkpoint. Presentation and resolution are independent; changing rendering does not change result, RNG, time or resources. No mid-session resolver change without agreement and verified mapping.
+- Before an external action, communicate intent, risk, cost and conditions under the system; save command with ID, state and revision. One authority and one pending action per session; order multiple contributions causally. Actual human observation or tool is authoritative. Never invent rolls, time events, private messages, extinguishing or collapse. Never pretend to execute a companion.
+- Accepted event: session/version/ID, revision, actor, cause/outcome and verifiable delta; idempotency, no duplicate commit. Reconcile before narrating further consequences. ACK the same transition only after applying fiction; mechanical authority is not necessarily narrative authority. Never undo real events for convenience. Real STOP is immediate. If uncertain, suspend and request the ledger; revoke only unexecuted commands if allowed. Multiple physical events during a pause: collect real order/observations and reconcile one at a time; don't ignore real events because software was not ready.
+- Export/import and resume preserve version, state, revisions and actual outcomes. Replay never rerolls. Divergent copies/unauthorized rollback: stop and reconcile, no silent merge, implicit synchronization or guaranteed authentication. Check companion capacity before commit, no truncation. Separate secrets and fiction in role-appropriate checkpoints. Replay is not authenticity proof.
+- Accessibility: equivalent text, readable contrast, keyboard, optional animation/audio. Never require real flames, darkness, motor precision or recording. Do not simulate real time by message count. Without real timer, agree on a declared alternative before play.
+
+## Specific contracts
+
+**Dread:** physical tower observed by table, experimental digital companion or text mode of the same declared resolver. Existing V0.7 companion uses its own D5C/D5E bridge; do not overwrite with this abstract schema. RNG is not equivalent to physical dexterity. Apply refusal, sacrifice and collapse per adapter. Do not activate unapproved dexterity lab. Use neutral name Digital Tower. Do not claim an unavailable companion exists.
+
+**Ten Candles:** ten candles, light loss, end of scenes and final scene per adapter. Physical: record actual observations; manual digital: represent only confirmed events, with agreed external time source if desired; text: equivalent count and phase. No relighting by rollback. Do not import Dread d1000 or mechanics. TC-VISUAL-0.1 companion tracks count, not conflict, pool, Hope, death, truths or ritual; table/adapter owns those. Before final scene, authorized event changes candle/scene; with one candle left, failure does not automatically extinguish another. Final closure only after authorized outcome. UI/candle reading does not mutate state; separate ACK. No autonomous timer in V0.1.
+
+**Alice Is Missing:** separate design integration needed. Actual timer, senders, clues, deliveries and genuine private channels when available. Never promise secret messages in shared chat or pretend real people acted. No autonomous background model. If components unavailable, explain and agree a variant. A solo/AI mode is not equivalent to original social experience.
+
+Candidate integration: load only after a supported relevant adapter and actual need; existing physical/digital components are not assumed shipped in RoleVow. Do not claim unavailable tools, official rules or independent validation.
