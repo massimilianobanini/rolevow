@@ -131,10 +131,14 @@ function createRoleVowReportForm() {
       const sheet=SpreadsheetApp.create(RV_REPORT_TITLE+' — Responses');
       sheetId=sheet.getId();
       p.setProperty(RV_REPORT_KEYS.sheet,sheetId);
-      sheet.setSpreadsheetLocale('en_US').setSpreadsheetTimeZone('Europe/Rome');
-      DriveApp.getFileById(sheetId).setSharing(DriveApp.Access.PRIVATE,DriveApp.Permission.NONE);
     }
+    // Both Sheets setters return void; do not chain them. Also finish a sheet
+    // whose ID was saved before an earlier run stopped.
+    const responseSheet=SpreadsheetApp.openById(sheetId);
+    if(responseSheet.getName()!==RV_REPORT_TITLE+' — Responses')throw new Error('Unexpected stored response spreadsheet title.');
     if(DriveApp.getFileById(sheetId).getSharingAccess()!==DriveApp.Access.PRIVATE)throw new Error('Response spreadsheet is not private. Stop.');
+    responseSheet.setSpreadsheetLocale('en_US');
+    responseSheet.setSpreadsheetTimeZone('Europe/Rome');
     const dest=rvReportDestinationId_(form);
     if(dest&&dest!==sheetId)throw new Error('Unexpected response destination.');
     if(!dest)form.setDestination(FormApp.DestinationType.SPREADSHEET,sheetId);
