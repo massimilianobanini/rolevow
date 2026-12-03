@@ -30,7 +30,11 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 | [Pulp Adventure with Exploding Dice / Original](adapters/avventura-pulp-esplosiva/QUICKSTART.md) | Original cinematic pulp | play |
 | [Passion and Betrayal / Original](adapters/passione-e-tradimenti/QUICKSTART.md) | Original relationship drama | play |
 
-The 18 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [Kids on Bikes / Deluxe 2018 / 1e](adapters/kids-on-bikes-1e/QUICKSTART.md) | Small-town mystery | conditional |
+| [Kids on Brooms / 2020](adapters/kids-on-brooms-2020/QUICKSTART.md) | Mystery and magic at school | conditional |
+| [Teens in Space / 2019](adapters/teens-in-space-2019/QUICKSTART.md) | Crew-based space adventure | conditional |
+
+The 15 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
 
 ## Startup precedence (P0)
 

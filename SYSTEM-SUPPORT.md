@@ -22,6 +22,9 @@
 | **Heroic Tactics (Original)** | **Not evaluated** | **NOT EVALUATED** | Original experimental ruleset; no measured percentage |
 | **Pulp Adventure with Exploding Dice (Original)** | **Not evaluated** | **NOT EVALUATED** | Original experimental ruleset; no measured percentage |
 | **Passion and Betrayal (Original)** | **Not evaluated** | **NOT EVALUATED** | Original experimental ruleset; no measured percentage |
+| **Kids on Bikes (Deluxe 2018 / 1e)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Kids on Brooms (2020)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Teens in Space (2019)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
 | **Other tabletop RPG systems** | **NOT EVALUATED** | **NOT EVALUATED** | Upstream catalog migration in progress; no dedicated English adapter unless actually integrated |
 
 The percentages are internal, provisional reference estimates from the Italian project (adapters, stress tests and actual play); they have not been independently established for RoleVow. They are not measured English rules coverage, a probability of fun, a probability of a correct ruling, or guarantee eligibility.
@@ -69,3 +72,5 @@ Family & Mixed Age is an optional post-system overlay, not a ruleset. See [catal
 For Dread, Ten Candles and Alice Is Missing, show the assistance/facilitation mode rather than a numeric support score. Require the actual group and relevant physical materials or external channels; never claim official solo play. Use only the selected adapter and quickstart, plus EMP if pertinent.
 
 For new candidates, preserve the declared mode in the catalog and selected quickstart. Table assistance is not solo play; Call of Cthulhu is conditional on actual permitted rules/data; the three original alternatives require explicit selection and are not conversions of commercial games. No new numeric estimate is authorized before the relevant release gates.
+
+Kids on Bikes (Deluxe 2018 / 1e), Kids on Brooms (2020) and Teens in Space (2019) are separate editions and conditional profiles; do not import each other's dice bonuses, currencies or shared character authority. Verify the Teens in Space errata before using corrected difficulty values. A young fictional character or school setting does not determine the real user's age or suitability.

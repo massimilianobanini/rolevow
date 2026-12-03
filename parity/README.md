@@ -31,3 +31,7 @@ This document is migration status, not a runtime dependency. Do not load it duri
 ## Follow-up — nine further English profiles
 
 At commit [6af0845](https://github.com/massimilianobanini/rolevow/commit/6af08450f2b27535aa3df553400c45461e5a61f2), 51 additional upstream documents are staged: Call of Cthulhu, Cyberpunk RED, Draw Steel, Savage Worlds, Pasión de las Pasiones, Fiasco Classic, and three explicitly selected original alternatives (Heroic Tactics, Pulp Adventure with Exploding Dice, Passion and Betrayal). This follow-up supersedes earlier file/quickstart counts, not earlier verified test results. Total 15 of 33 quickstarts staged; 18 remain. Manifest pending count: 153. The historic source evidence is translated but current publisher policy and legal scope have not been independently revalidated. Do not equate static tests with actual play or permission. No change to active guarantee terms, main, or pre-gate loading.
+
+## Follow-up — three Powered by Kids on Bikes profiles
+
+At [44bc36f](https://github.com/massimilianobanini/rolevow/commit/44bc36f7005cac34a59b6a327500b50b10e4e398), 18 further upstream documents staged in English: Kids on Bikes (Deluxe 2018 / 1e), Kids on Brooms (2020), Teens in Space (2019). 18/33 quickstarts staged; 15 remain. 135 manifest records pending. The conditional modes require actual permitted rules/data; no automatic standalone play, age suitability or numerical support claim. Preserve edition boundaries, source/errata checks and shared authority. No change to live terms or main.

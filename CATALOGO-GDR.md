@@ -21,9 +21,9 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Lex Arcana | Classic or V Quickstarter (explicit choice) | conditional | Upstream only — English port pending |
 | Legend of the Five Rings | FFG 5e 2018 | conditional | Upstream only — English port pending |
 | Fiasco Classic | Classic dice edition | assist | [English assistance profile staged](adapters/fiasco-classic/QUICKSTART.md) |
-| Kids on Bikes | Deluxe 2018 / 1e | conditional | Upstream only — English port pending |
-| Kids on Brooms | 2020 | conditional | Upstream only — English port pending |
-| Teens in Space | 2019 | conditional | Upstream only — English port pending |
+| Kids on Bikes | Deluxe 2018 / 1e | conditional | [English candidate profile staged](adapters/kids-on-bikes-1e/QUICKSTART.md) |
+| Kids on Brooms | 2020 | conditional | [English candidate profile staged](adapters/kids-on-brooms-2020/QUICKSTART.md) |
+| Teens in Space | 2019 | conditional | [English candidate profile staged](adapters/teens-in-space-2019/QUICKSTART.md) |
 | Alice Is Missing | 2020 base | assist | [English assistance profile staged](adapters/alice-is-missing-2020/QUICKSTART.md) |
 | Symbaroum | Original core 1.1.0 | conditional | Upstream only — English port pending |
 | Numenera | Discovery & Destiny 2018 | conditional | Upstream only — English port pending |
