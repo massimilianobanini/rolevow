@@ -20,15 +20,15 @@ def draw(v,o):
         q=tuple(at)
         if q not in cells:return
         groups.setdefault(q,[]).append((code,kind));rows.extend(wrap(f'{code} · x{q[0]}, y{q[1]} · {description}',max(32,int((w-64)/6))) or [code])
-    for i,x in enumerate(v.get('elevations',[]),1):entry(x['at'],f'Q{i}',f'Quota del suolo {x["tag"]}', 'height')
+    for i,x in enumerate(v.get('elevations',[]),1):entry(x['at'],f'Q{i}',f'Ground elevation {x["tag"]}', 'height')
     for i,x in enumerate(v.get('environment',[]),1):
         code=f'E{i}';coordinates=', '.join(f'({q[0]},{q[1]})' for q in x['cells']);q=x['cells'][0]
         # Show same marker on every observed cell; one index entry only.
         for p in x['cells']:
             if tuple(p) in cells:groups.setdefault(tuple(p),[]).append((code,'feature'))
-        rows.extend(wrap(f'{code} · {x["label"]} · {x["tag"]} · celle {coordinates} · ultima osservazione',max(32,int((w-64)/6))))
+        rows.extend(wrap(f'{code} · {x["label"]} · {x["tag"]} · cells {coordinates} · last observation',max(32,int((w-64)/6))))
     for i,x in enumerate(v.get('actors',[]),1):
-        if 'height_tag' in x:entry(x['at'],f'T{i}',f'{x["label"]}: quota {x["height_tag"]}', 'actor')
+        if 'height_tag' in x:entry(x['at'],f'T{i}',f'{x["label"]}: elevation {x["height_tag"]}', 'actor')
     # Preserve the room label without overwriting an altitude label.
     anchors={tuple(r['anchor']):r['label'] for r in v['rooms']} if o['labels'] else {}
     for p,rname in sorted(anchors.items()):
@@ -54,6 +54,6 @@ def draw(v,o):
         if new_h>24000:raise ValueError('indice troppo esteso: usa vista testuale')
         root.set('viewBox',f'0 0 {w:g} {new_h:g}');root[2].set('height',f'{new_h:g}')
         txt(32,h+18,'ALTIMETRIA E AMBIENTE · quote rispetto al livello zero',12)
-        txt(32,h+35,'Q quota del suolo · E elemento · T segnalino · + più riferimenti nella cella',10)
+        txt(32,h+35,'Q ground elevation · E element · T token · + multiple references in cell',10)
         for i,line in enumerate(rows):txt(32,h+53+16*i,line,11)
     return ET.tostring(root,encoding='unicode')

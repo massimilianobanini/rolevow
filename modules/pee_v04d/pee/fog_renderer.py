@@ -17,11 +17,11 @@ def draw(v,a,*,preview=None,show_effects=False):
         focus=point(a['focus']);radius=a.get('radius_cells',5)
         if type(radius) is not int or not 1<=radius<=50 or focus not in {tuple(c['at']) for c in cs}:raise ValueError('finestra non conosciuta')
         cs=[c for c in cs if max(abs(c['at'][0]-focus[0]),abs(c['at'][1]-focus[1]))<=radius]
-    if not cs:raise ValueError('piano senza osservazioni')
+    if not cs:raise ValueError('floor without observations')
     xy=[center(v['grid'],c['at']) for c in cs];ox=min(x for x,y in xy);oy=min(y for x,y in xy)
     w=(max(x for x,y in xy)-ox)*scale+2*(halfpx+32);h=(max(y for x,y in xy)-oy)*scale+2*(halfpx+32)
     if w>24000 or h>24000:raise ValueError('vista troppo estesa: usa un ritaglio di celle conosciute')
-    root=E.Element('svg',{'xmlns':'http://www.w3.org/2000/svg','viewBox':f'0 0 {w} {h}','role':'img','aria-label':f'Mappa delle celle conosciute, piano {floor}, revisione {visible_revision(v)}'})
+    root=E.Element('svg',{'xmlns':'http://www.w3.org/2000/svg','viewBox':f'0 0 {w} {h}','role':'img','aria-label':f'Map of known cells, floor {floor}, revision {visible_revision(v)}'})
     def add(parent,t,**kw):return E.SubElement(parent,t,{('class' if k=='class_' else k.replace('_','-')):str(value) for k,value in kw.items()})
     def pos(q):
         x,y=center(v['grid'],q);return (halfpx+32+(x-ox)*scale,halfpx+32+(y-oy)*scale)
@@ -39,7 +39,7 @@ def draw(v,a,*,preview=None,show_effects=False):
         if c['visibility']!='memory' and c.get('illumination')=='dim':fill='#b5ad99'
         if c['visibility']!='memory' and c.get('illumination')=='darkvision':fill='#a8a8b8'
         elem=(add(terrain,'rect',x=x-halfpx,y=y-halfpx,width=pixel,height=pixel,fill=fill,stroke='#475569',class_='grid-cell') if k=='square' else add(terrain,'polygon',points=points(q),fill=fill,stroke='#475569',class_='grid-cell'))
-        elem.set('data-cell',','.join(map(str,q)));title(elem,f"{c.get('label','terreno')} · {tuple(q)} · {c['z']/1000:+g} m")
+        elem.set('data-cell',','.join(map(str,q)));title(elem,f"{c.get('label','terrain')} · {tuple(q)} · {c['z']/1000:+g} m")
         if c['visibility']=='memory':add(terrain,'path',d=f'M{x-5} {y+5} L{x+5} {y-5}',stroke='#f1f5f9',stroke_width=1.5,stroke_dasharray='2 2')
     # Only authorised, explicitly observed volumes and connections. Appearance is not passability.
     objects=add(root,'g',class_='object-layer');legend=[]
@@ -62,7 +62,7 @@ def draw(v,a,*,preview=None,show_effects=False):
             shown=True;add(layer,'polygon',points=points(c['at']),fill=color,fill_opacity='.18' if c['inclusion']=='uncertain' else '.30',stroke=color,stroke_width=1.4,stroke_dasharray='4 3' if c['inclusion']=='uncertain' else 'none',class_='effect-cell')
         if shown:
             label='Anteprima geometrica (non esito)' if is_preview else area.get('label','Effetto noto')
-            if not is_preview and area.get('remaining_ticks_at_announcement') is not None:label+=f" · {area['remaining_ticks_at_announcement']} tick all’osservazione"
+            if not is_preview and area.get('remaining_ticks_at_announcement') is not None:label+=f" · {area['remaining_ticks_at_announcement']} ticks at observation"
             legend.append((color,label))
     barriers=add(root,'g',class_='barrier-layer')
     for wall in v['walls']:
@@ -71,7 +71,7 @@ def draw(v,a,*,preview=None,show_effects=False):
         x,y=pos(p);X,Y=pos(q);dx,dy=X-x,Y-y;n=(dx*dx+dy*dy)**.5
         if not n:continue
         cx,cy=(x+X)/2,(y+Y)/2;half=halfpx if k=='square' else pixel/(2*sqrt(3));ux,uy=-dy/n*half,dx/n*half
-        elem=add(barriers,'line',x1=cx-ux,y1=cy-uy,x2=cx+ux,y2=cy+uy,stroke='#16a34a' if wall['open'] else '#111827',stroke_width=3,stroke_dasharray='4 3' if wall['open'] else 'none',class_='observed-wall');title(elem,f"{wall['label']} · {'aperta' if wall['open'] else 'chiusa / piena'}")
+        elem=add(barriers,'line',x1=cx-ux,y1=cy-uy,x2=cx+ux,y2=cy+uy,stroke='#16a34a' if wall['open'] else '#111827',stroke_width=3,stroke_dasharray='4 3' if wall['open'] else 'none',class_='observed-wall');title(elem,f"{wall['label']} · {'open' if wall['open'] else 'closed / solid'}")
     for link in v.get('links',[]):
         p,q=tuple(link['a']),tuple(link['b'])
         # Link data is known at both ends; a crop may contain just one endpoint.
@@ -92,7 +92,7 @@ def draw(v,a,*,preview=None,show_effects=False):
         # but do not move the anchor to a different cell or pretend it is on screen.
         if len(footprint)>1:
             for q in visible:
-                outline=add(actors,'polygon',points=points(q),fill='none',stroke=color,stroke_width=2.2,stroke_dasharray='3 3' if memory else 'none',class_='actor-footprint',data_token=number);title(outline,f"Ingombro osservato: {number}. {t['label']}")
+                outline=add(actors,'polygon',points=points(q),fill='none',stroke=color,stroke_width=2.2,stroke_dasharray='3 3' if memory else 'none',class_='actor-footprint',data_token=number);title(outline,f"Observed footprint: {number}. {t['label']}")
         legend.append((color,f"{number}. {t['label']} · {t['z']/1000:+g} m"+(' · ultima posizione nota' if memory else '')))
         if p in known:anchors[p].append((number,t,color))
     for p,items in sorted(anchors.items()):
@@ -111,9 +111,9 @@ def draw(v,a,*,preview=None,show_effects=False):
             else:add(g,'polygon',points=f'{X},{Y-r} {X+r},{Y} {X},{Y+r} {X-r},{Y}',**attrs)
             add(g,'text',x=X,y=Y+max(2,r*.33),fill='#fff',font_size=max(5,min(9,r*1.35)),text_anchor='middle').text=str(number)
             if t['z'] and n==1:add(g,'text',x=X+r+2,y=Y-r,fill='#fff',font_size=10).text=f"{t['z']/1000:+g} m"
-    add(root,'text',x=12,y=16,fill='#fff',font_size=11).text='Ultima osservazione · tratteggio: memoria/incerto'
+    add(root,'text',x=12,y=16,fill='#fff',font_size=11).text='Last observation · dashed: remembered/uncertain'
     if preview is not None:
-        add(root,'text',x=12,y=29,fill='#fff',font_size=10).text='Anteprima (non esito)'+(f' · quota {preview["slice_m"]:+g} m' if preview.get('slice_m') is not None else '')
+        add(root,'text',x=12,y=29,fill='#fff',font_size=10).text='Preview (not an outcome)'+(f' · elevation {preview["slice_m"]:+g} m' if preview.get('slice_m') is not None else '')
     if legend:
         new_w=max(w,300);cols=max(1,int(new_w//300));rows=ceil(len(legend)/cols);new_h=h+18+rows*18
         root.set('viewBox',f'0 0 {new_w} {new_h}');bg.set('width',str(new_w));bg.set('height',str(new_h))

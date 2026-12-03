@@ -14,14 +14,14 @@ def known_floors(view):
 def preferred_floor(view):
     floors=known_floors(view)
     if not floors:
-        raise ValueError('nessuna osservazione')
+        raise ValueError('no observations')
     return next((a['at'][2] for a in view['actors'] if a['visibility']=='owned' and a['at'][2] in floors),floors[0])
 
 
 def scale_label(view):
     g=view['grid']
-    label='lato del quadretto' if g['kind']=='square' else 'distanza fra centri esagoni adiacenti'
-    return f"{label}: {g['size']} {g['unit']} ({g['size_m']} m esatti)"
+    label='square cell side' if g['kind']=='square' else 'distance between adjacent hex centers'
+    return f"{label}: {g['size']} {g['unit']} ({g['size_m']} m exact)"
 
 
 def actor_number(view):

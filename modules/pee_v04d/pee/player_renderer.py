@@ -18,15 +18,15 @@ def render(v,o):
     for r in v["rooms"]:index.extend(wrap(r["label"]+" — "+r["kind"],56) or [r["label"]])
     kinds={'ally':'alleato','enemy':'nemico','object':'oggetto','hazard':'pericolo','cover':'riparo','objective':'obiettivo','landmark':'riferimento','trap':'trappola','loot':'bottino','note':'nota'}
     for i,m in enumerate(v["markers"]+v["notes"],1):index.extend(wrap(f"{i}. {m['label']} ({kinds[m.get('kind','note')]}, x{m['at'][0]}, y{m['at'][1]})",56) or [str(i)])
-    for i,m in enumerate(v.get('actors',[]),1):index.extend(wrap(f"T{i}. {m['label']} — {m['status']} ({'proprio' if m['owned'] else 'ultima osservazione'}, x{m['at'][0]}, y{m['at'][1]})",56) or [str(i)])
+    for i,m in enumerate(v.get('actors',[]),1):index.extend(wrap(f"T{i}. {m['label']} — {m['status']} ({'owned' if m['owned'] else 'last observation'}, x{m['at'][0]}, y{m['at'][1]})",56) or [str(i)])
     h=top+mh+122+16*len(index)
-    if max(w,h)>24000 or len(cells)>20000:raise ValueError('mappa troppo estesa: usa vista testuale')
+    if max(w,h)>24000 or len(cells)>20000:raise ValueError('map too large: use text view')
     pal={'light':('#f5f2e9','#fffdf7','#cde9d7','#1b2633','#617083'),'dark':('#16222f','#344355','#234d41','#f4f6f7','#9baab8'),'contrast':('#fff','#fff','#fef08a','#000','#333')};bg,room,active,ink,line=pal[o['theme']]
     center=lambda p:(pad+(p[0]-ox+.5)*k,top+(p[1]-oy+.5)*k)
-    out=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-labelledby="maptitle mapdesc">',f'<title id="maptitle">Dungeon, piano {v["floor"]}</title>',f'<desc id="mapdesc">{len(v["rooms"])} stanze note. Piano {v["floor"]}. Simboli e legenda; posizioni dei marker secondo ultima osservazione.</desc>',f'<rect width="{w}" height="{h}" rx="8" fill="{bg}"/>']
+    out=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-labelledby="maptitle mapdesc">',f'<title id="maptitle">Dungeon, floor {v["floor"]}</title>',f'<desc id="mapdesc">{len(v["rooms"])} known rooms. Floor {v["floor"]}. Symbols and legend; token positions at last observation.</desc>',f'<rect width="{w}" height="{h}" rx="8" fill="{bg}"/>']
     def txt(x,y,t,size=12,color=None,anchor='start'):
         out.append(f'<text x="{x}" y="{y}" font-family="sans-serif" font-size="{size}" fill="{color or ink}" text-anchor="{anchor}">{xmltext(t)}</text>')
-    txt(pad,24,f'PIANO {v["floor"]} · {len(v["rooms"])} ambienti noti',16);txt(pad,43,f'1 cella = {v["scale"]["units_per_cell"]} {v["scale"]["unit"]} · N in alto',11)
+    txt(pad,24,f'FLOOR {v["floor"]} · {len(v["rooms"])} known areas',16);txt(pad,43,f'1 cell = {v["scale"]["units_per_cell"]} {v["scale"]["unit"]} · N at top',11)
     for xx in sorted(set(xs)):
         x,_=center((xx,oy,v['floor']));txt(x,top-5,str(xx),10,ink,'middle')
     for yy in sorted(set(ys)):
@@ -74,8 +74,8 @@ def render(v,o):
     if v['position'] is not None:
         x,y=center(v['position']);out.append(f'<circle cx="{x}" cy="{y}" r="{max(5,k*.15)}" fill="#2563eb" stroke="white" stroke-width="2"/>');txt(x,y+4,'P',10,'white','middle')
     y=top+mh+22
-    txt(pad,y,'P gruppo · L chiusa a chiave · C chiusa · A aperta · ? incerta',10);txt(pad,y+15,'S+/S- scale · viola: indicatori · × ostacolo · ~ terreno',10);txt(pad,y+30,'Tratteggi: memoria o percorso proposto, non movimento.',10)
-    txt(pad,y+45,'T segnalino individuale; verde proprio, ocra osservato.',10)
-    txt(pad,y+64,'INDICE DEL PIANO (marker: ultima osservazione)',11)
+    txt(pad,y,'P party · L locked · C closed · A open · ? uncertain',10);txt(pad,y+15,'S+/S- stairs · purple: markers · × obstacle · ~ terrain',10);txt(pad,y+30,'Dashed: memory or proposed route, not movement.',10)
+    txt(pad,y+45,'T individual token; green owned, ochre observed.',10)
+    txt(pad,y+64,'INDICE DEL FLOOR (marker: last observation)',11)
     for i,line_text in enumerate(index):txt(pad,y+80+i*16,line_text,11)
     out.append('</svg>');return '\n'.join(out)
