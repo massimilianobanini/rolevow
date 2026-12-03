@@ -28,7 +28,7 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Symbaroum | Original core 1.1.0 | conditional | [English candidate profile staged](adapters/symbaroum-original/QUICKSTART.md) |
 | Numenera | Discovery & Destiny 2018 | conditional | [English candidate profile staged](adapters/numenera/QUICKSTART.md) |
 | The Yellow King | QuickShock GUMSHOE SRD v3 | play | Upstream only — English port pending |
-| 7th Sea | 2e core | conditional | Upstream only — English port pending |
+| 7th Sea | 2e core | conditional | [English candidate profile staged](adapters/7th-sea-2e/QUICKSTART.md) |
 | Call of Cthulhu | 7e | conditional | [English candidate profile staged](adapters/call-of-cthulhu-7e/QUICKSTART.md) |
 | Cyberpunk RED | RED core and errata | assist | [English assistance profile staged](adapters/cyberpunk-red/QUICKSTART.md) |
 | Draw Steel | 2025 | assist | [English assistance profile staged](adapters/draw-steel/QUICKSTART.md) |

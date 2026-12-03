@@ -47,3 +47,7 @@ At [5e68c82](https://github.com/massimilianobanini/rolevow/commit/5e68c82df46789
 ## Follow-up — Dungeonslayers NC-SA modules
 
 At [26a7a15](https://github.com/massimilianobanini/rolevow/commit/26a7a154c0a101a1330b3268b53b0e455583b61f), 12 further upstream documents staged in English: Dungeonslayers 3.5 EN 2009 and Dungeonslayers 4 EN 2012. 28/33 quickstarts staged; five remain. 74 manifest records pending. Local CC BY-NC-SA 3.0 DE notices, edition-specific source credits, rule distinctions and non-commercial scope are preserved. No new clearance or actual-play validation. The active guarantee and main remain unchanged. The general licence is not an override of NC-SA.
+
+## Follow-up — 7th Sea extended procedures
+
+At [7d7b907](https://github.com/massimilianobanini/rolevow/commit/7d7b907ac254afab2d1a78d84a1260440ed5d05d), seven further documents staged in English, including the historical extended Core 2e procedure (Hero creation, Raises, sequences, Hero/Danger Points, Wounds, Brutes, dueling, Stories, Corruption, Villain resources, maritime adventures and Sorcery). 29/33 quickstarts staged; four remain. 67 manifest records pending. The port retains conditional availability and requires rule-specific source validation and independent playtesting. No live guarantee change or main merge.

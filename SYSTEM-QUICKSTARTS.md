@@ -47,7 +47,9 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 | [Dungeonslayers 3.5 / EN 2009, local NC-SA](adapters/dungeonslayers-35/QUICKSTART.md) | Tactical fantasy and exploration | play |
 | [Dungeonslayers 4 / EN 2012, local NC-SA](adapters/dungeonslayers-4/QUICKSTART.md) | Tactical fantasy and exploration | play |
 
-The 5 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [7th Sea / 2e Core](adapters/7th-sea-2e/QUICKSTART.md) | Swashbuckling, intrigue and maritime adventure | conditional |
+
+The 4 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
 
 ## Startup precedence (P0)
 
