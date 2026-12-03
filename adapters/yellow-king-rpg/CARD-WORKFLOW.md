@@ -1,0 +1,5 @@
+# Original GM support — cards and pacing
+
+Prepare a small hidden queue of original effect pairs or references to actually owned permitted cards; don't generate a new card if a suitable reference exists. Each card stable ID distinct from title, source, category, severity, Nonlethal, Continuity, effect, removal, trigger, duration. Lesser must be less onerous than greater. No invented official effect or post-roll change. If reference unavailable agree original effect before test.
+Original nonofficial example: steam plant accident, minor Injury “Shaking Hands” (-1 next relevant Mechanics check then discard); major “Unsteady Grip” (-1 relevant manual checks until safe rest scene or scenario end). No duplicated penalty. Show name, effect and discard condition on acquisition, never invent PC thoughts.
+Track objective, participants, spends, results, Toll and cards in one tracker; expose only pertinent authorized info. No premature difficulty, clue or outcome. Prepare accessible next scene and independent antagonist reaction. No filler tests/cards.
