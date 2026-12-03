@@ -74,7 +74,7 @@
       "source": "LEGAL-CLAIMS.md",
       "source_blob": "797bc4ba0f07253876250671f6657b33f7991fb2",
       "target": "LEGAL-CLAIMS.md",
-      "status": "existing-review-required"
+      "status": "english-draft-staged-review-required"
     },
     {
       "source": "LICENSE",
@@ -104,7 +104,7 @@
       "source": "POLITICA-MODULI-NC.md",
       "source_blob": "a97b1af21ed3ab38403347dec9ce8f23deed4a23",
       "target": "NON-COMMERCIAL-MODULES.md",
-      "status": "pending"
+      "status": "english-draft-staged-review-required"
     },
     {
       "source": "PRIVACY.md",
@@ -176,7 +176,7 @@
       "source": "SEGNALAZIONI-E-RECLAMI.md",
       "source_blob": "2a7c8c7ef39e5df02c5ccc52075c23713387205e",
       "target": "REPORTING-AND-COMPLAINTS.md",
-      "status": "pending"
+      "status": "english-draft-staged-review-required"
     },
     {
       "source": "START-HERE.md",
