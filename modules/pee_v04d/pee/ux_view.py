@@ -27,3 +27,9 @@ def scale_label(view):
 def actor_number(view):
     # Local index in the current projection only; not an internal ID or a stable hidden identifier.
     return list(enumerate(view['actors'],1))
+
+
+def display_label(value):
+    """Translate legacy default labels at presentation only; never mutate replay data."""
+    return {'terreno': 'terrain', 'parete': 'wall', 'ostacolo': 'obstacle',
+            'Elemento': 'Element', 'Effetto noto': 'Known effect'}.get(value,value)

@@ -3,7 +3,7 @@ from math import cos,sin,pi,sqrt,ceil
 from xml.etree import ElementTree as E
 from collections import defaultdict
 from .grid_profiles import center
-from .ux_view import preferred_floor, visible_revision, actor_number
+from .ux_view import preferred_floor, visible_revision, actor_number, display_label
 
 
 def draw(v,a,*,preview=None,show_effects=False):
@@ -39,14 +39,14 @@ def draw(v,a,*,preview=None,show_effects=False):
         if c['visibility']!='memory' and c.get('illumination')=='dim':fill='#b5ad99'
         if c['visibility']!='memory' and c.get('illumination')=='darkvision':fill='#a8a8b8'
         elem=(add(terrain,'rect',x=x-halfpx,y=y-halfpx,width=pixel,height=pixel,fill=fill,stroke='#475569',class_='grid-cell') if k=='square' else add(terrain,'polygon',points=points(q),fill=fill,stroke='#475569',class_='grid-cell'))
-        elem.set('data-cell',','.join(map(str,q)));title(elem,f"{c.get('label','terrain')} · {tuple(q)} · {c['z']/1000:+g} m")
+        elem.set('data-cell',','.join(map(str,q)));title(elem,f"{display_label(c.get('label','terrain'))} · {tuple(q)} · {c['z']/1000:+g} m")
         if c['visibility']=='memory':add(terrain,'path',d=f'M{x-5} {y+5} L{x+5} {y-5}',stroke='#f1f5f9',stroke_width=1.5,stroke_dasharray='2 2')
     # Only authorised, explicitly observed volumes and connections. Appearance is not passability.
     objects=add(root,'g',class_='object-layer');legend=[]
     for obj in v.get('volumes',[]):
         shown=[q for q in obj['cells'] if tuple(q) in known]
         if not shown:continue
-        label=f"{obj.get('label','Elemento')} · {obj['low']/1000:+g} → {obj['high']/1000:+g} m"
+        label=f"{display_label(obj.get('label','Element'))} · {obj['low']/1000:+g} → {obj['high']/1000:+g} m"
         for q in shown:
             elem=add(objects,'polygon',points=points(q),fill='#64748b',fill_opacity='.35',stroke='#334155',stroke_width=1.6,stroke_dasharray='3 2',class_='observed-volume');title(elem,label)
         legend.append(('#64748b',label))
@@ -61,7 +61,7 @@ def draw(v,a,*,preview=None,show_effects=False):
             if tuple(c['at']) not in known:continue
             shown=True;add(layer,'polygon',points=points(c['at']),fill=color,fill_opacity='.18' if c['inclusion']=='uncertain' else '.30',stroke=color,stroke_width=1.4,stroke_dasharray='4 3' if c['inclusion']=='uncertain' else 'none',class_='effect-cell')
         if shown:
-            label='Anteprima geometrica (non esito)' if is_preview else area.get('label','Effetto noto')
+            label='Geometric preview (not an outcome)' if is_preview else display_label(area.get('label','Known effect'))
             if not is_preview and area.get('remaining_ticks_at_announcement') is not None:label+=f" · {area['remaining_ticks_at_announcement']} ticks at observation"
             legend.append((color,label))
     barriers=add(root,'g',class_='barrier-layer')
@@ -71,14 +71,14 @@ def draw(v,a,*,preview=None,show_effects=False):
         x,y=pos(p);X,Y=pos(q);dx,dy=X-x,Y-y;n=(dx*dx+dy*dy)**.5
         if not n:continue
         cx,cy=(x+X)/2,(y+Y)/2;half=halfpx if k=='square' else pixel/(2*sqrt(3));ux,uy=-dy/n*half,dx/n*half
-        elem=add(barriers,'line',x1=cx-ux,y1=cy-uy,x2=cx+ux,y2=cy+uy,stroke='#16a34a' if wall['open'] else '#111827',stroke_width=3,stroke_dasharray='4 3' if wall['open'] else 'none',class_='observed-wall');title(elem,f"{wall['label']} · {'open' if wall['open'] else 'closed / solid'}")
+        elem=add(barriers,'line',x1=cx-ux,y1=cy-uy,x2=cx+ux,y2=cy+uy,stroke='#16a34a' if wall['open'] else '#111827',stroke_width=3,stroke_dasharray='4 3' if wall['open'] else 'none',class_='observed-wall');title(elem,f"{display_label(wall['label'])} · {'open' if wall['open'] else 'closed / solid'}")
     for link in v.get('links',[]):
         p,q=tuple(link['a']),tuple(link['b'])
         # Link data is known at both ends; a crop may contain just one endpoint.
         for current,other,z,Z,depart in ((p,q,link['z1'],link['z2'],True),(q,p,link['z2'],link['z1'],False)):
             if current not in known:continue
             x,y=pos(current);dy=Z-z;sign='↑' if dy>0 else '↓' if dy<0 else '→'
-            e=add(barriers,'text',x=x,y=y-halfpx*.46,fill='#0f172a',font_size=max(8,pixel*.38),font_weight='bold',text_anchor='middle',class_='observed-link');e.text=sign if depart else '↤';title(e,f"{'Partenza verso' if depart else 'Arrivo da'} {tuple(other)} · {link['mode']} · {Z/1000:+g} m · nessun ritorno implicito")
+            e=add(barriers,'text',x=x,y=y-halfpx*.46,fill='#0f172a',font_size=max(8,pixel*.38),font_weight='bold',text_anchor='middle',class_='observed-link');e.text=sign if depart else '↤';title(e,f"{'Departure toward' if depart else 'Arrival from'} {tuple(other)} · {link['mode']} · {Z/1000:+g} m · no implicit return")
     labels=add(root,'g',class_='label-layer')
     for c in cs:
         if c['z']:
@@ -93,7 +93,7 @@ def draw(v,a,*,preview=None,show_effects=False):
         if len(footprint)>1:
             for q in visible:
                 outline=add(actors,'polygon',points=points(q),fill='none',stroke=color,stroke_width=2.2,stroke_dasharray='3 3' if memory else 'none',class_='actor-footprint',data_token=number);title(outline,f"Observed footprint: {number}. {t['label']}")
-        legend.append((color,f"{number}. {t['label']} · {t['z']/1000:+g} m"+(' · ultima posizione nota' if memory else '')))
+        legend.append((color,f"{number}. {t['label']} · {t['z']/1000:+g} m"+(' · last known position' if memory else '')))
         if p in known:anchors[p].append((number,t,color))
     for p,items in sorted(anchors.items()):
         x,y=pos(p);n=len(items)
