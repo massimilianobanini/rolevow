@@ -59,6 +59,26 @@ function rvReportDestinationId_(form) {
   }
 }
 
+/** Resume only a form whose complete English structure matches this builder.
+ * The display title alone is not a reliable identifier after a partial setup.
+ */
+function rvReportTitleKey_(value) {
+  return String(value || '').normalize('NFKC').replace(/[\u2010-\u2015\u2212]/g,'-').replace(/\s+/g,' ').trim();
+}
+function rvReportCanResume_(title, count, actual, expected, description, expectedDescription, expectedTitle) {
+  if (count === 0) return rvReportTitleKey_(title) === rvReportTitleKey_(expectedTitle);
+  const normalizeDescription = s => String(s || '').replace(/\r\n/g,'\n').trim();
+  return JSON.stringify(actual) === JSON.stringify(expected) &&
+         normalizeDescription(description) === normalizeDescription(expectedDescription);
+}
+function rvReportQuestionSchema_(form) {
+  return form.getItems().map(item => {
+    const type = String(item.getType());
+    const q = type === 'TEXT' ? item.asTextItem() : type === 'PARAGRAPH_TEXT' ? item.asParagraphTextItem() : null;
+    return {title:item.getTitle(), type, required:q ? q.isRequired() : null};
+  });
+}
+
 function createRoleVowReportForm() {
   const lock=LockService.getScriptLock();
   lock.waitLock(30000);
@@ -71,7 +91,13 @@ function createRoleVowReportForm() {
     const existing=p.getProperty(RV_REPORT_KEYS.form);
     if (existing) {
       form=FormApp.openById(existing);
-      if (form.getTitle()!==RV_REPORT_TITLE) throw new Error('Unexpected stored form title.');
+      const actual = rvReportQuestionSchema_(form);
+      const expected = RV_REPORT_QUESTIONS.map(({title,type,required})=>({title,type,required}));
+      if (!rvReportCanResume_(form.getTitle(),actual.length,actual,expected,form.getDescription(),RV_REPORT_DESCRIPTION,RV_REPORT_TITLE)) {
+        throw new Error('Stored form does not match the English RoleVow schema. Title: '+JSON.stringify(form.getTitle())+'; questions: '+actual.length+'. No changes made.');
+      }
+      if (form.getTitle() !== RV_REPORT_TITLE) form.setTitle(RV_REPORT_TITLE);
+      console.log('Reusing the previously created RoleVow form; English structure verified.');
     } else {
       form=FormApp.create(RV_REPORT_TITLE,false);
       p.setProperty(RV_REPORT_KEYS.form,form.getId());
@@ -98,7 +124,7 @@ function createRoleVowReportForm() {
       return {title:item.getTitle(),type,required:q?q.isRequired():null};
     });
     const expected=RV_REPORT_QUESTIONS.map(({title,type,required})=>({title,type,required}));
-    if(JSON.stringify(current)!==JSON.stringify(expected)||form.getDescription()!==RV_REPORT_DESCRIPTION) throw new Error('Form is incomplete or modified. Review it before publishing; do not create another copy.');
+    if(!rvReportCanResume_(form.getTitle(),current.length,current,expected,form.getDescription(),RV_REPORT_DESCRIPTION,RV_REPORT_TITLE)||current.length!==expected.length) throw new Error('Form is incomplete or modified. Review it before publishing; do not create another copy.');
     let sheetId=p.getProperty(RV_REPORT_KEYS.sheet);
     if(!sheetId){
       if(rvReportDestinationId_(form))throw new Error('Unexpected existing response destination.');
