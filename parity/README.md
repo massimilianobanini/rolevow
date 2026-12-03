@@ -43,3 +43,7 @@ At [41fa25e](https://github.com/massimilianobanini/rolevow/commit/41fa25e128cb56
 ## Follow-up — five edition-sensitive profiles and local attributions
 
 At [5e68c82](https://github.com/massimilianobanini/rolevow/commit/5e68c82df4678925227e87721328aef3874f9ed2), 31 further upstream documents staged in English: Lex Arcana Classic/V, L5R FFG 5e, Sine Requie Gold 2011, Blades in the Dark 2017 SRD and MÖRK BORG English 2019 classless core. 26/33 quickstarts staged; 7 remain. 86 manifest records pending. Blades attribution retained; MÖRK BORG rules and local/promotional notices staged, with RoleVow as the independent project's name. No new rights clearance, actual-play validation, or support percentage. No change to active guarantee terms or main.
+
+## Follow-up — Dungeonslayers NC-SA modules
+
+At [26a7a15](https://github.com/massimilianobanini/rolevow/commit/26a7a154c0a101a1330b3268b53b0e455583b61f), 12 further upstream documents staged in English: Dungeonslayers 3.5 EN 2009 and Dungeonslayers 4 EN 2012. 28/33 quickstarts staged; five remain. 74 manifest records pending. Local CC BY-NC-SA 3.0 DE notices, edition-specific source credits, rule distinctions and non-commercial scope are preserved. No new clearance or actual-play validation. The active guarantee and main remain unchanged. The general licence is not an override of NC-SA.

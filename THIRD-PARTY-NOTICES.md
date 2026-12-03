@@ -62,6 +62,10 @@ MÖRK BORG is ©2019 Ockult Örtmästare Games and Stockholm Kartell.
 
 See [local notice](adapters/mork-borg/NOTICE.md) and [official licence locator](https://morkborg.com/content/). Original procedural adaptation, without proprietary art, logos, narrative text, adventures or supplement content. Third-party terms prevail for affected material. No affiliation, endorsement or new rights clearance. Review before release.
 
+## Dungeonslayers 3.5 and 4 — local NC-SA modules
+
+Separate editions: 3.5 EN 2009 (and Italian comparison source), and 4 EN 2012. Christian Kennig and the edition-specific translators are credited in the [3.5 local notice](adapters/dungeonslayers-35/LICENSE-NOTICE.md) and [4 local notice](adapters/dungeonslayers-4/LICENSE-NOTICE.md). All text in those module directories is subject to [CC BY-NC-SA 3.0 Germany](https://creativecommons.org/licenses/by-nc-sa/3.0/de/), not the general CC BY 4.0 grant. Modifications: original Divertoscopio operational adaptations and English translation/integration for RoleVow. Preserve attribution and ShareAlike, non-commercial scope and edition-specific boundaries. See [NC module policy](NON-COMMERCIAL-MODULES.md). No proprietary art, logos, commercial adventures or implied endorsement. Current release rights review pending.
+
 ## Original RoleVow and Divertoscopio materials
 
 The original project texts/prompts and original software have separate copyright notices and intended licences; see [LICENSE](LICENSE) and [LICENSE-DOCS.md](LICENSE-DOCS.md). Those licences do not override any third-party restrictions.

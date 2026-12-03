@@ -44,7 +44,10 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 | [Blades in the Dark / 2017 base / SRD](adapters/blades-in-the-dark/QUICKSTART.md) | Heists and consequences | play |
 | [MÖRK BORG / English 2019 core, classless](adapters/mork-borg/QUICKSTART.md) | Apocalyptic dark fantasy | play |
 
-The 7 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [Dungeonslayers 3.5 / EN 2009, local NC-SA](adapters/dungeonslayers-35/QUICKSTART.md) | Tactical fantasy and exploration | play |
+| [Dungeonslayers 4 / EN 2012, local NC-SA](adapters/dungeonslayers-4/QUICKSTART.md) | Tactical fantasy and exploration | play |
+
+The 5 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
 
 ## Startup precedence (P0)
 

@@ -10,8 +10,8 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Blades in the Dark | 2017 / SRD | play | [English candidate profile staged](adapters/blades-in-the-dark/QUICKSTART.md) |
 | MÖRK BORG | 2019 English core, classless | play | [English candidate profile staged](adapters/mork-borg/QUICKSTART.md) |
 | Mausritter | SRD / base | play | Upstream only — English port pending |
-| Dungeonslayers 3.5 | EN 2009, local NC-SA | play | Upstream only — English port pending |
-| Dungeonslayers 4 | EN 2012, local NC-SA | play | Upstream only — English port pending |
+| Dungeonslayers 3.5 | EN 2009, local NC-SA | play | [English non-commercial candidate staged](adapters/dungeonslayers-35/QUICKSTART.md) |
+| Dungeonslayers 4 | EN 2012, local NC-SA | play | [English non-commercial candidate staged](adapters/dungeonslayers-4/QUICKSTART.md) |
 | Not the End | Original Italian / HexSys, local NC-SA | play | Upstream only — English port pending |
 | Brancalonia | D&D 2014 overlay | conditional | Upstream only — English port pending |
 | Four Against Darkness | Classic rev4 | conditional | [English candidate profile staged](adapters/four-against-darkness/QUICKSTART.md) |
