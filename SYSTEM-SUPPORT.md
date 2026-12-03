@@ -13,6 +13,15 @@
 | **Dread (2005 / physical tower)** | **Table assistance** | **NOT EVALUATED** | Dedicated English candidate; no autonomous-play percentage |
 | **Ten Candles (1e 2015)** | **Table assistance** | **NOT EVALUATED** | Dedicated English candidate; no autonomous-play percentage |
 | **Alice Is Missing (2020 base)** | **Table assistance** | **NOT EVALUATED** | Dedicated English candidate; no autonomous-play percentage |
+| **Call of Cthulhu (7th edition)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Cyberpunk RED (RED core and errata)** | **Table assistance** | **NOT EVALUATED** | No autonomous-play percentage |
+| **Draw Steel (2025)** | **Table assistance** | **NOT EVALUATED** | No autonomous-play percentage |
+| **Savage Worlds (Adventure Edition)** | **Table assistance** | **NOT EVALUATED** | No autonomous-play percentage |
+| **Pasión de las Pasiones (Quickstart)** | **Table assistance** | **NOT EVALUATED** | No autonomous-play percentage |
+| **Fiasco Classic (Classic dice edition)** | **Table assistance** | **NOT EVALUATED** | No autonomous-play percentage |
+| **Heroic Tactics (Original)** | **Not evaluated** | **NOT EVALUATED** | Original experimental ruleset; no measured percentage |
+| **Pulp Adventure with Exploding Dice (Original)** | **Not evaluated** | **NOT EVALUATED** | Original experimental ruleset; no measured percentage |
+| **Passion and Betrayal (Original)** | **Not evaluated** | **NOT EVALUATED** | Original experimental ruleset; no measured percentage |
 | **Other tabletop RPG systems** | **NOT EVALUATED** | **NOT EVALUATED** | Upstream catalog migration in progress; no dedicated English adapter unless actually integrated |
 
 The percentages are internal, provisional reference estimates from the Italian project (adapters, stress tests and actual play); they have not been independently established for RoleVow. They are not measured English rules coverage, a probability of fun, a probability of a correct ruling, or guarantee eligibility.
@@ -58,3 +67,5 @@ Only this document maintains the numeric support matrix. README, router, Player/
 Family & Mixed Age is an optional post-system overlay, not a ruleset. See [catalog](CATALOGO-GDR.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md). The upstream historical estimates are 85/65/65; other playable profiles may receive a conventional 65% only after actual technical and rights gates, explicit release approval, usable minimum state and verified fallback. Assisted profiles say table assistance/facilitation, not a solo percentage. Conditional profiles with missing prerequisite name that missing data. No independent English measurement inferred from upstream figures.
 
 For Dread, Ten Candles and Alice Is Missing, show the assistance/facilitation mode rather than a numeric support score. Require the actual group and relevant physical materials or external channels; never claim official solo play. Use only the selected adapter and quickstart, plus EMP if pertinent.
+
+For new candidates, preserve the declared mode in the catalog and selected quickstart. Table assistance is not solo play; Call of Cthulhu is conditional on actual permitted rules/data; the three original alternatives require explicit selection and are not conversions of commercial games. No new numeric estimate is authorized before the relevant release gates.

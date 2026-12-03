@@ -130,6 +130,15 @@ Show the one-time system support notice in the same text-only callout once the s
 - **Dread (2005 / physical tower):** `adapters/dread-tower/ADAPTER.md` and selected quickstart; table/facilitator assistance only. No official solo simulation; consult EMP only if relevant.
 - **Ten Candles (1e 2015):** `adapters/ten-candles/ADAPTER.md` and selected quickstart; table/facilitator assistance only. No official solo simulation; consult EMP only if relevant.
 - **Alice Is Missing (2020 base):** `adapters/alice-is-missing-2020/ADAPTER.md` and selected quickstart; table/facilitator assistance only. No official solo simulation; consult EMP only if relevant.
+- **Call of Cthulhu (7th edition):** `adapters/call-of-cthulhu-7e/ADAPTER.md` and selected quickstart; conditional on actual permitted rules and session data; otherwise scoped assistance.
+- **Cyberpunk RED (RED core and errata):** `adapters/cyberpunk-red/ADAPTER.md` and selected quickstart; scoped table assistance only, not autonomous play.
+- **Draw Steel (2025):** `adapters/draw-steel/ADAPTER.md` and selected quickstart; scoped table assistance only, not autonomous play.
+- **Savage Worlds (Adventure Edition):** `adapters/swade/ADAPTER.md` and selected quickstart; scoped table assistance only, not autonomous play.
+- **Pasión de las Pasiones (Quickstart):** `adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md` and selected quickstart; scoped table assistance only, not autonomous play.
+- **Fiasco Classic (Classic dice edition):** `adapters/fiasco-classic/ADAPTER.md` and selected quickstart; scoped table assistance only, not autonomous play.
+- **Heroic Tactics (Original):** `adapters/tattica-eroica/ADAPTER.md` and selected quickstart; distinct original experimental ruleset; explicit selection only, not official commercial RAW.
+- **Pulp Adventure with Exploding Dice (Original):** `adapters/avventura-pulp-esplosiva/ADAPTER.md` and selected quickstart; distinct original experimental ruleset; explicit selection only, not official commercial RAW.
+- **Passion and Betrayal (Original):** `adapters/passione-e-tradimenti/ADAPTER.md` and selected quickstart; distinct original experimental ruleset; explicit selection only, not official commercial RAW.
 - **Alternative system/discovery:** consult `SYSTEM-QUICKSTARTS.md` and `CATALOGO-GDR.md` selectively before PLAY; a selected name alone is not blanket delegation. One system-specific screen only when needed. Unported/unknown systems use P0-13 Unknown System Discovery; no claimed adapter, precision or percentage. Do not load geometry or the complete runtime merely to show the profile screen.
 - **Hosted group:** use `multiplayer/HOSTED-PLAY.md` on demand; preserve separate PC owners, knowledge, dice sources and spotlight. One ChatGPT host relays inputs; no shared synchronous multi-account room.
 - **System-support metrics:** use the provisional upstream reference estimates explicitly authorized in `SYSTEM-SUPPORT.md` and distinguish them from independent English validation, which is not evaluated. For other systems or inaccessible estimates, say **Not evaluated**; never fabricate a score.

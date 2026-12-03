@@ -27,3 +27,7 @@ The English complaints form has received a real synthetic submission and its not
 204 upstream records remain marked pending (not yet ported or mapped); 40 existing-review-required. 75 upstream Python records are staged but localization pending. All other statuses describe partial/translated candidates, not completed independent validation. No file-count percentage is used as a readiness claim.
 
 This document is migration status, not a runtime dependency. Do not load it during play.
+
+## Follow-up — nine further English profiles
+
+At commit [6af0845](https://github.com/massimilianobanini/rolevow/commit/6af08450f2b27535aa3df553400c45461e5a61f2), 51 additional upstream documents are staged: Call of Cthulhu, Cyberpunk RED, Draw Steel, Savage Worlds, Pasión de las Pasiones, Fiasco Classic, and three explicitly selected original alternatives (Heroic Tactics, Pulp Adventure with Exploding Dice, Passion and Betrayal). This follow-up supersedes earlier file/quickstart counts, not earlier verified test results. Total 15 of 33 quickstarts staged; 18 remain. Manifest pending count: 153. The historic source evidence is translated but current publisher policy and legal scope have not been independently revalidated. Do not equate static tests with actual play or permission. No change to active guarantee terms, main, or pre-gate loading.

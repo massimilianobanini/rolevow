@@ -20,7 +20,17 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 | [Ten Candles / 1e 2015](adapters/ten-candles/QUICKSTART.md) | Tragic horror at the table | assist |
 | [Alice Is Missing / 2020 base](adapters/alice-is-missing-2020/QUICKSTART.md) | Mystery through messages between participants | assist |
 
-The 27 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [Call of Cthulhu / 7th edition](adapters/call-of-cthulhu-7e/QUICKSTART.md) | Investigation and horror | conditional |
+| [Cyberpunk RED / RED core and errata](adapters/cyberpunk-red/QUICKSTART.md) | Urban cyberpunk missions | assist |
+| [Draw Steel / 2025](adapters/draw-steel/QUICKSTART.md) | Heroic tactical combat | assist |
+| [Savage Worlds / Adventure Edition](adapters/swade/QUICKSTART.md) | Pulp adventure | assist |
+| [Pasión de las Pasiones / Quickstart](adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md) | Telenovela drama | assist |
+| [Fiasco Classic / Classic dice edition](adapters/fiasco-classic/QUICKSTART.md) | Ensemble drama | assist |
+| [Heroic Tactics / Original](adapters/tattica-eroica/QUICKSTART.md) | Original heroic tactical action | play |
+| [Pulp Adventure with Exploding Dice / Original](adapters/avventura-pulp-esplosiva/QUICKSTART.md) | Original cinematic pulp | play |
+| [Passion and Betrayal / Original](adapters/passione-e-tradimenti/QUICKSTART.md) | Original relationship drama | play |
+
+The 18 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
 
 ## Startup precedence (P0)
 

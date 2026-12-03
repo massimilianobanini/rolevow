@@ -20,7 +20,7 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Sine Requie | Anno XIII Gold 2011 | conditional | Upstream only — English port pending |
 | Lex Arcana | Classic or V Quickstarter (explicit choice) | conditional | Upstream only — English port pending |
 | Legend of the Five Rings | FFG 5e 2018 | conditional | Upstream only — English port pending |
-| Fiasco Classic | Classic dice edition | assist | Upstream only — English port pending |
+| Fiasco Classic | Classic dice edition | assist | [English assistance profile staged](adapters/fiasco-classic/QUICKSTART.md) |
 | Kids on Bikes | Deluxe 2018 / 1e | conditional | Upstream only — English port pending |
 | Kids on Brooms | 2020 | conditional | Upstream only — English port pending |
 | Teens in Space | 2019 | conditional | Upstream only — English port pending |
@@ -29,13 +29,13 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Numenera | Discovery & Destiny 2018 | conditional | Upstream only — English port pending |
 | The Yellow King | QuickShock GUMSHOE SRD v3 | play | Upstream only — English port pending |
 | 7th Sea | 2e core | conditional | Upstream only — English port pending |
-| Call of Cthulhu | 7e | conditional | Upstream only — English port pending |
-| Cyberpunk RED | RED core and errata | assist | Upstream only — English port pending |
-| Draw Steel | 2025 | assist | Upstream only — English port pending |
-| Savage Worlds | Adventure Edition | assist | Upstream only — English port pending |
-| Pasión de las Pasiones | Quickstart | assist | Upstream only — English port pending |
-| Heroic Tactics | Original, not Draw Steel RAW | play | Upstream only — English port pending |
-| Pulp Adventure with Exploding Dice | Original, not Savage Worlds RAW | play | Upstream only — English port pending |
-| Passion and Betrayal | Original, not Pasión de las Pasiones RAW | play | Upstream only — English port pending |
+| Call of Cthulhu | 7e | conditional | [English candidate profile staged](adapters/call-of-cthulhu-7e/QUICKSTART.md) |
+| Cyberpunk RED | RED core and errata | assist | [English assistance profile staged](adapters/cyberpunk-red/QUICKSTART.md) |
+| Draw Steel | 2025 | assist | [English assistance profile staged](adapters/draw-steel/QUICKSTART.md) |
+| Savage Worlds | Adventure Edition | assist | [English assistance profile staged](adapters/swade/QUICKSTART.md) |
+| Pasión de las Pasiones | Quickstart | assist | [English assistance profile staged](adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md) |
+| Heroic Tactics | Original, not Draw Steel RAW | play | [English candidate profile staged](adapters/tattica-eroica/QUICKSTART.md) |
+| Pulp Adventure with Exploding Dice | Original, not Savage Worlds RAW | play | [English candidate profile staged](adapters/avventura-pulp-esplosiva/QUICKSTART.md) |
+| Passion and Betrayal | Original, not Pasión de las Pasiones RAW | play | [English candidate profile staged](adapters/passione-e-tradimenti/QUICKSTART.md) |
 
 Family & Mixed Age is a separate [overlay](adapters/family-mixed-age/ADAPTER.md), not a 34th ruleset. Open-material support is scoped, local NC-SA modules remain subject to local terms, conditional profiles use original scoped procedures and assistance rather than a full RAW engine, assisted profiles do not promise autonomous play. Dread/Ten Candles physical observation remains with table; Alice Is Missing human facilitation is not official solo play; Cyberpunk RED table assistance only; Draw Steel, Savage Worlds and Pasión require explicit original-alternative selection if not supported as requested. No implicit substitution. If needed, compare two or three actual available options only. English guide to choosing games and remaining profile files are pending; no invented support or percentage. The candidate 65% is conditional upon actual playability and rights/technical gates, not universal.

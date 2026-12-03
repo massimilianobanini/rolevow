@@ -398,31 +398,31 @@
       "source": "adapters/avventura-pulp-esplosiva/ADAPTER.md",
       "source_blob": "106845fa15e3274420ebb37bf8e8398a8046f14d",
       "target": "adapters/avventura-pulp-esplosiva/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/avventura-pulp-esplosiva/CULTURAL-REFERENCES.md",
       "source_blob": "38cb1a41530b735d17605a0ce2e1331720c1fa20",
       "target": "adapters/avventura-pulp-esplosiva/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/avventura-pulp-esplosiva/QUICKSTART.md",
       "source_blob": "91ab269e97e3b5bf69c77314c5875149cacf5d1f",
       "target": "adapters/avventura-pulp-esplosiva/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/avventura-pulp-esplosiva/SCENE-DIRECTION.md",
       "source_blob": "8b8c1a1e06cfc4c43acc6455c78ac8552e421afe",
       "target": "adapters/avventura-pulp-esplosiva/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/avventura-pulp-esplosiva/SOURCES.md",
       "source_blob": "fac253f774efbf8d793250dde94dc24eed2b9e55",
       "target": "adapters/avventura-pulp-esplosiva/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/blades-in-the-dark/ADAPTER.md",
@@ -644,73 +644,73 @@
       "source": "adapters/call-of-cthulhu-7e/ADAPTER.md",
       "source_blob": "315471f77c099cdad889b0dcd72e4375166da945",
       "target": "adapters/call-of-cthulhu-7e/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/call-of-cthulhu-7e/CULTURAL-REFERENCES.md",
       "source_blob": "29b968d92f3b27e86088ee8496c83f11be7104e9",
       "target": "adapters/call-of-cthulhu-7e/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/call-of-cthulhu-7e/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "7fa1a0ba7b291983b25c276801f8c22ee58cf7ca",
       "target": "adapters/call-of-cthulhu-7e/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/call-of-cthulhu-7e/QUICKSTART.md",
       "source_blob": "fb1aba39eed275ef79d887779e80af37205ded63",
       "target": "adapters/call-of-cthulhu-7e/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/call-of-cthulhu-7e/SCENE-DIRECTION.md",
       "source_blob": "edd2ea2624cfb4e92b7b71d6a13190133a80da86",
       "target": "adapters/call-of-cthulhu-7e/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/call-of-cthulhu-7e/SOURCES.md",
       "source_blob": "a0a822f394f5358964a0019dee5cb2f5ba0f1f1f",
       "target": "adapters/call-of-cthulhu-7e/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/cyberpunk-red/ADAPTER.md",
       "source_blob": "1582d3e7c7ee8cbbec08e05559d8f00d92847205",
       "target": "adapters/cyberpunk-red/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/cyberpunk-red/CULTURAL-REFERENCES.md",
       "source_blob": "cbc96f7a245affb04d1cbcd8eb5956c83f4df9ae",
       "target": "adapters/cyberpunk-red/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/cyberpunk-red/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "baffad4881f1dec4a949f214f2e25746ee4bde01",
       "target": "adapters/cyberpunk-red/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/cyberpunk-red/QUICKSTART.md",
       "source_blob": "d310832ae55accc86cb62f85704a5b96689b6209",
       "target": "adapters/cyberpunk-red/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/cyberpunk-red/SCENE-DIRECTION.md",
       "source_blob": "11007b9ac16c17c6e02ca3799a1f1222d185f5b1",
       "target": "adapters/cyberpunk-red/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/cyberpunk-red/SOURCES.md",
       "source_blob": "38bb749fc501cce30a8cfdc645fd08ae2286d154",
       "target": "adapters/cyberpunk-red/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dh-srd20/ADAPTER.md",
@@ -752,37 +752,37 @@
       "source": "adapters/draw-steel/ADAPTER.md",
       "source_blob": "01348c67d2732d0fa005d7e6b1a7941fa45e9ea9",
       "target": "adapters/draw-steel/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/draw-steel/CULTURAL-REFERENCES.md",
       "source_blob": "98e530b7e47ddae905c485caa95387979539fb97",
       "target": "adapters/draw-steel/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/draw-steel/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "4af4f8da1a5340d925cb2f56820e58f3ecb26c9f",
       "target": "adapters/draw-steel/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/draw-steel/QUICKSTART.md",
       "source_blob": "859895e315d9bff4ac1af0702d2830ccb13864b1",
       "target": "adapters/draw-steel/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/draw-steel/SCENE-DIRECTION.md",
       "source_blob": "d3945f8e27781b7e466f77d9553d49b68afa0ed4",
       "target": "adapters/draw-steel/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/draw-steel/SOURCES.md",
       "source_blob": "394dff43b54dc9beafb19032d998fe07437ad954",
       "target": "adapters/draw-steel/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dread-tower/ADAPTER.md",
@@ -920,37 +920,37 @@
       "source": "adapters/fiasco-classic/ADAPTER.md",
       "source_blob": "76402a87d307a6c7dc7e164c3d140deb63b47c3e",
       "target": "adapters/fiasco-classic/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/fiasco-classic/CULTURAL-REFERENCES.md",
       "source_blob": "0cc62661a0cb66f91e479716e9b74d03dc1f04c2",
       "target": "adapters/fiasco-classic/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/fiasco-classic/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "23ee26a3d06dcd5aed34aa8437850f783d6ef27f",
       "target": "adapters/fiasco-classic/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/fiasco-classic/QUICKSTART.md",
       "source_blob": "cdfd06a27a6d423cdec1feafa6b1c551d60233a9",
       "target": "adapters/fiasco-classic/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/fiasco-classic/SCENE-DIRECTION.md",
       "source_blob": "0a266833f3dcc5405fb924550b5c70b2328fbc2b",
       "target": "adapters/fiasco-classic/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/fiasco-classic/SOURCES.md",
       "source_blob": "b07c310094c3540745f00672c7c1eee5bcea9492",
       "target": "adapters/fiasco-classic/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/four-against-darkness/ADAPTER.md",
@@ -1280,67 +1280,67 @@
       "source": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md",
       "source_blob": "34791372305b274364cf5624adc0ce26fea9b0a8",
       "target": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/pasion-de-las-pasiones-quickstart/CULTURAL-REFERENCES.md",
       "source_blob": "2c69715c19f931198575c75b2394ec64e888c1ad",
       "target": "adapters/pasion-de-las-pasiones-quickstart/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/pasion-de-las-pasiones-quickstart/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "b1d5bf8feaa292e755d9261037f5e4e9160b0f73",
       "target": "adapters/pasion-de-las-pasiones-quickstart/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md",
       "source_blob": "44909f1222d262450a97f2532b91297767fb461a",
       "target": "adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/pasion-de-las-pasiones-quickstart/SCENE-DIRECTION.md",
       "source_blob": "f7bdeeaed840f260a75bcbc8f3687a8456149bcb",
       "target": "adapters/pasion-de-las-pasiones-quickstart/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/pasion-de-las-pasiones-quickstart/SOURCES.md",
       "source_blob": "d41b900cd5f80366042525a1596cd3f33e0af66a",
       "target": "adapters/pasion-de-las-pasiones-quickstart/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/passione-e-tradimenti/ADAPTER.md",
       "source_blob": "9d246c993c8798c130d6cf75106dcbe739aa5ff3",
       "target": "adapters/passione-e-tradimenti/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/passione-e-tradimenti/CULTURAL-REFERENCES.md",
       "source_blob": "f687591cfd3f6a226b3c2bdac789d0230db5d869",
       "target": "adapters/passione-e-tradimenti/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/passione-e-tradimenti/QUICKSTART.md",
       "source_blob": "dcd9a92191b57e0eebacb362df5969d5df20c373",
       "target": "adapters/passione-e-tradimenti/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/passione-e-tradimenti/SCENE-DIRECTION.md",
       "source_blob": "88295cf11bb8f1d349d538ea99d0a985bcd78f24",
       "target": "adapters/passione-e-tradimenti/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/passione-e-tradimenti/SOURCES.md",
       "source_blob": "0a379fc7cf193c69e3037fd533807065ad8ed784",
       "target": "adapters/passione-e-tradimenti/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/sine-requie/ADAPTER.md",
@@ -1382,37 +1382,37 @@
       "source": "adapters/swade/ADAPTER.md",
       "source_blob": "b1fa417eea01aeec8b347697a364fe402e60fda4",
       "target": "adapters/swade/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/swade/CULTURAL-REFERENCES.md",
       "source_blob": "156412776629e717a2fbb5a6abfaf01605664502",
       "target": "adapters/swade/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/swade/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "9deee95547a1f81ba2c926f85d3270af093d5eee",
       "target": "adapters/swade/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/swade/QUICKSTART.md",
       "source_blob": "56ed4aacb549f93b195e60971bfadcedac532e52",
       "target": "adapters/swade/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/swade/SCENE-DIRECTION.md",
       "source_blob": "c3b2b351e38400419a3aa65123598678c2255648",
       "target": "adapters/swade/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/swade/SOURCES.md",
       "source_blob": "ba998dedcfa0eb458bc388652ef19ef2d553fe66",
       "target": "adapters/swade/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/symbaroum-original/ADAPTER.md",
@@ -1454,31 +1454,31 @@
       "source": "adapters/tattica-eroica/ADAPTER.md",
       "source_blob": "0c86a6597bc47deb1c7887b1c50fe39546832ee4",
       "target": "adapters/tattica-eroica/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/tattica-eroica/CULTURAL-REFERENCES.md",
       "source_blob": "d2bff04c32a5d4d7437c95e06e25a578cf48d24c",
       "target": "adapters/tattica-eroica/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/tattica-eroica/QUICKSTART.md",
       "source_blob": "c7b99d43b7e106935ecc3e070106e47bbf0b3d36",
       "target": "adapters/tattica-eroica/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/tattica-eroica/SCENE-DIRECTION.md",
       "source_blob": "48cd18b19b4278d2386c21230e1b4a3685649651",
       "target": "adapters/tattica-eroica/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/tattica-eroica/SOURCES.md",
       "source_blob": "4ea4e567330cb07bcd7e09fd0a656d6244beeed9",
       "target": "adapters/tattica-eroica/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/teens-in-space-2019/ADAPTER.md",
