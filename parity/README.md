@@ -35,3 +35,7 @@ At commit [6af0845](https://github.com/massimilianobanini/rolevow/commit/6af0845
 ## Follow-up — three Powered by Kids on Bikes profiles
 
 At [44bc36f](https://github.com/massimilianobanini/rolevow/commit/44bc36f7005cac34a59b6a327500b50b10e4e398), 18 further upstream documents staged in English: Kids on Bikes (Deluxe 2018 / 1e), Kids on Brooms (2020), Teens in Space (2019). 18/33 quickstarts staged; 15 remain. 135 manifest records pending. The conditional modes require actual permitted rules/data; no automatic standalone play, age suitability or numerical support claim. Preserve edition boundaries, source/errata checks and shared authority. No change to live terms or main.
+
+## Follow-up — three exploration profiles
+
+At [41fa25e](https://github.com/massimilianobanini/rolevow/commit/41fa25e128cb56d56bd601b5a8bb5ede9986d30a), 18 further upstream documents staged in English: Numenera Discovery & Destiny 2018, original Symbaroum 1.1.0 and Four Against Darkness Classic rev4. 21/33 quickstarts staged; 12 remain. 117 manifest records pending. Preserve conditional mode, edition and source boundaries, resource accounting and original-versus-official map distinction. This port is not a new rights determination or actual-play validation. No change to active guarantee terms or main.

@@ -956,37 +956,37 @@
       "source": "adapters/four-against-darkness/ADAPTER.md",
       "source_blob": "d4df38fb4c6aa81540c5762bc3a8fac9ba3658e2",
       "target": "adapters/four-against-darkness/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/four-against-darkness/CULTURAL-REFERENCES.md",
       "source_blob": "41e04656d33bc203613452edc304e822c0e18c46",
       "target": "adapters/four-against-darkness/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/four-against-darkness/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "7f641dc98d67da6d429b985006430207803a57db",
       "target": "adapters/four-against-darkness/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/four-against-darkness/QUICKSTART.md",
       "source_blob": "b23b9341845afffffc7b9c8f65fa8ef52d468910",
       "target": "adapters/four-against-darkness/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/four-against-darkness/SCENE-DIRECTION.md",
       "source_blob": "68f531bda868c6fc5549c8d301e724d9b8e4f05f",
       "target": "adapters/four-against-darkness/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/four-against-darkness/SOURCES.md",
       "source_blob": "ef7e1b31c443e6d75c2a11c05ffc5e6841638376",
       "target": "adapters/four-against-darkness/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/kids-on-bikes-1e/ADAPTER.md",
@@ -1244,37 +1244,37 @@
       "source": "adapters/numenera/ADAPTER.md",
       "source_blob": "df0d32ea966651b235598c34492d0d274eb1520f",
       "target": "adapters/numenera/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/numenera/CULTURAL-REFERENCES.md",
       "source_blob": "499f517b120515a82d97c75eda3639cd18670e74",
       "target": "adapters/numenera/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/numenera/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "134e3ed04c6ef873968b741af14d6a751dc242f3",
       "target": "adapters/numenera/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/numenera/QUICKSTART.md",
       "source_blob": "2883d2e334f524f6c8732e5a245fae8181cfac1b",
       "target": "adapters/numenera/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/numenera/SCENE-DIRECTION.md",
       "source_blob": "c4c50c13ecc09d0455fa44aadbddf6fc71d86e09",
       "target": "adapters/numenera/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/numenera/SOURCES.md",
       "source_blob": "276873a03593d8a1f2c810d2c5c1e853c44a6b5b",
       "target": "adapters/numenera/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md",
@@ -1418,37 +1418,37 @@
       "source": "adapters/symbaroum-original/ADAPTER.md",
       "source_blob": "c3781f8af1e88fc1104d7f8fc5b1c98850037c5e",
       "target": "adapters/symbaroum-original/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/symbaroum-original/CULTURAL-REFERENCES.md",
       "source_blob": "cf68a5a1ed28333d371310cd2480ca13af82226e",
       "target": "adapters/symbaroum-original/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/symbaroum-original/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "802045bb8c8ebe2940a8a845700084667ae42da2",
       "target": "adapters/symbaroum-original/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/symbaroum-original/QUICKSTART.md",
       "source_blob": "a4238ddccae6b04d73b2ccc309fc0beb27374aef",
       "target": "adapters/symbaroum-original/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/symbaroum-original/SCENE-DIRECTION.md",
       "source_blob": "04a11450378bf51b061e56c4bec5b95992346bcc",
       "target": "adapters/symbaroum-original/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/symbaroum-original/SOURCES.md",
       "source_blob": "a200a38d711851ae4810e788cf0481039efd0dc0",
       "target": "adapters/symbaroum-original/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/tattica-eroica/ADAPTER.md",

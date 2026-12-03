@@ -34,7 +34,11 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 | [Kids on Brooms / 2020](adapters/kids-on-brooms-2020/QUICKSTART.md) | Mystery and magic at school | conditional |
 | [Teens in Space / 2019](adapters/teens-in-space-2019/QUICKSTART.md) | Crew-based space adventure | conditional |
 
-The 15 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [Numenera / Discovery & Destiny 2018](adapters/numenera/QUICKSTART.md) | Ninth World exploration | conditional |
+| [Symbaroum / Original core 1.1.0](adapters/symbaroum-original/QUICKSTART.md) | Dark fantasy and corruption | conditional |
+| [Four Against Darkness / Classic rev4](adapters/four-against-darkness/QUICKSTART.md) | Four-character dungeon exploration | conditional |
+
+The 12 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
 
 ## Startup precedence (P0)
 

@@ -14,7 +14,7 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Dungeonslayers 4 | EN 2012, local NC-SA | play | Upstream only — English port pending |
 | Not the End | Original Italian / HexSys, local NC-SA | play | Upstream only — English port pending |
 | Brancalonia | D&D 2014 overlay | conditional | Upstream only — English port pending |
-| Four Against Darkness | Classic rev4 | conditional | Upstream only — English port pending |
+| Four Against Darkness | Classic rev4 | conditional | [English candidate profile staged](adapters/four-against-darkness/QUICKSTART.md) |
 | Dread | 2005 / physical tower | assist | [English assistance profile staged](adapters/dread-tower/QUICKSTART.md) |
 | Ten Candles | 1e 2015 | assist | [English assistance profile staged](adapters/ten-candles/QUICKSTART.md) |
 | Sine Requie | Anno XIII Gold 2011 | conditional | Upstream only — English port pending |
@@ -25,8 +25,8 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Kids on Brooms | 2020 | conditional | [English candidate profile staged](adapters/kids-on-brooms-2020/QUICKSTART.md) |
 | Teens in Space | 2019 | conditional | [English candidate profile staged](adapters/teens-in-space-2019/QUICKSTART.md) |
 | Alice Is Missing | 2020 base | assist | [English assistance profile staged](adapters/alice-is-missing-2020/QUICKSTART.md) |
-| Symbaroum | Original core 1.1.0 | conditional | Upstream only — English port pending |
-| Numenera | Discovery & Destiny 2018 | conditional | Upstream only — English port pending |
+| Symbaroum | Original core 1.1.0 | conditional | [English candidate profile staged](adapters/symbaroum-original/QUICKSTART.md) |
+| Numenera | Discovery & Destiny 2018 | conditional | [English candidate profile staged](adapters/numenera/QUICKSTART.md) |
 | The Yellow King | QuickShock GUMSHOE SRD v3 | play | Upstream only — English port pending |
 | 7th Sea | 2e core | conditional | Upstream only — English port pending |
 | Call of Cthulhu | 7e | conditional | [English candidate profile staged](adapters/call-of-cthulhu-7e/QUICKSTART.md) |
