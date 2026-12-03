@@ -45,6 +45,20 @@ const RV_REPORT_QUESTIONS = [
 ];
 const RV_REPORT_KEYS = {form:'RV_NEW_REPORT_FORM_ID',sheet:'RV_NEW_REPORT_SHEET_ID',email:'RV_NEW_REPORT_NOTIFICATION_EMAIL'};
 
+/** getDestinationId throws for a fresh, unlinked form in Apps Script.
+ * Only the known missing-destination error is treated as absence.
+ * Permission, network and all unexpected errors remain fatal.
+ */
+function rvReportDestinationId_(form) {
+  try {
+    return form.getDestinationId() || null;
+  } catch (error) {
+    const message = String(error && error.message || error);
+    if (/^(?:Exception:\s*)?(?:The form currently has no response destination|Il modulo attualmente non ha una destinazione di risposta)\.?$/i.test(message.trim())) return null;
+    throw error;
+  }
+}
+
 function createRoleVowReportForm() {
   const lock=LockService.getScriptLock();
   lock.waitLock(30000);
@@ -87,7 +101,7 @@ function createRoleVowReportForm() {
     if(JSON.stringify(current)!==JSON.stringify(expected)||form.getDescription()!==RV_REPORT_DESCRIPTION) throw new Error('Form is incomplete or modified. Review it before publishing; do not create another copy.');
     let sheetId=p.getProperty(RV_REPORT_KEYS.sheet);
     if(!sheetId){
-      if(form.getDestinationId())throw new Error('Unexpected existing response destination.');
+      if(rvReportDestinationId_(form))throw new Error('Unexpected existing response destination.');
       const sheet=SpreadsheetApp.create(RV_REPORT_TITLE+' — Responses');
       sheetId=sheet.getId();
       p.setProperty(RV_REPORT_KEYS.sheet,sheetId);
@@ -95,7 +109,7 @@ function createRoleVowReportForm() {
       DriveApp.getFileById(sheetId).setSharing(DriveApp.Access.PRIVATE,DriveApp.Permission.NONE);
     }
     if(DriveApp.getFileById(sheetId).getSharingAccess()!==DriveApp.Access.PRIVATE)throw new Error('Response spreadsheet is not private. Stop.');
-    const dest=form.getDestinationId();
+    const dest=rvReportDestinationId_(form);
     if(dest&&dest!==sheetId)throw new Error('Unexpected response destination.');
     if(!dest)form.setDestination(FormApp.DestinationType.SPREADSHEET,sheetId);
     if(form.getDestinationId()!==sheetId)throw new Error('Destination verification failed.');
