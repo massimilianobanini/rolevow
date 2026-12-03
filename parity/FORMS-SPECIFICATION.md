@@ -12,13 +12,12 @@ Manually verify eligibility, applicable terms at play start, actual use, duplica
 
 The public terms' narrowly scoped third-party-content exclusion applies only prospectively after activation: solely lawful unavailability/refusal of a specific third-party item without necessary rights where the limitation was clearly disclosed before use. It does not exclude tool failures or other covered dissatisfaction; request minimal clarification only when concrete evidence warrants it, and do not apply the exclusion in doubt.
 
-## Rights reporting form (proposed minimum)
+## Rights reporting form
 
-Keep separate from feedback and €1 requests. Collect only: affected URL/file and version if known; description of issue; relevant right/licence/source if known; requested remedy/deadline if relevant; contact if a response is requested. Do not request private chats, payment data, identity documents or copyrighted manuals. Provide an alternative private contact via PRIVACY.md. Do not display automatically during play. Route to manual triage in LEGAL-CLAIMS.md. Confirm exact source form fields and privacy before activating.
+See [the exact English form specification](REPORTS-AND-COMPLAINTS-FORM.md), translated from the six-question Italian original supplied by the operator. [Administrative migration script](configure-report-form.gs) applies the copy in place; execution and public responder access still require verification. The form must remain separate from Ultra-Guarantee feedback, with private responses and no automatic display during gameplay.
 
 ## Decisions and release gates
 
-- Confirm whether the 100 qualified claims and €100 nominal payout fund are shared between editions or independent; preserve existing cross-brand duplicate checks until confirmed.
-- Confirm treatment of international transfer costs, country/payment availability, host-only group claims and the prior €20 monthly/€100 all-in ceilings. Do not activate changed promises until the operator decides.
+- Operator decisions (3 December 2026): separate €100 nominal payout funds per project; €1 net per qualified claimant, transfer fees paid in addition by the operator; all qualified multiplayer participants may claim, not only hosts; remove the €20 monthly limit. Retain the existing cross-brand one-payment-per-person duplicate check and prior valid obligations. Confirm lawful usable payment routes without subtracting fees from the claimant's euro. Operational implementation and prospective activation remain pending.
 - Prospective terms version and effective date, updated privacy, live English form branches, private backend, public register, landing/FAQ/runtime wording, and synthetic end-to-end checks must all agree. Do not publish a live form URL until verified.
 - Existing RV-TERMS-1.0 continues to apply to its eligible tests; no retroactive narrowing.
