@@ -6,7 +6,7 @@ Modes: play = candidate playable within scope; conditional = scoped procedures, 
 
 Common playable defaults: beginner help if unknown (do not assume experience); solo only when allowed; profile tone; moderate risk where compatible, disclose exceptions for tragic horror or other declared constraints. No map, dice or media question before pertinent. Target configuration ≤ 2 minutes to measure, not promise. First scene: who, where, when, useful abilities, situation and open first choice. No imposed emotions/actions. Determine actual values and sources/ruling before first risk. Existing character/checkpoint takes priority. System change requires explicit reconciliation, not silent conversion.
 
-When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and available profiles. Recommend at most 2–3 by genre, experience, mode and play type; why, concrete difference and limitations. Full list only on request. No extra global menu; never infer experience from system. Family & Mixed Age is separate overlay, not a 34th game. Until its complete English profile and rights gates are present, an upstream-only entry is not a dedicated RoleVow adapter; use honest Unknown System Discovery or table-assisted route without fabricated support.
+When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and available profiles. Recommend at most 2–3 by genre, experience, mode and play type; why, concrete difference and limitations. Full list only on request. No extra global menu; never infer experience from system. Family & Mixed Age is separate overlay, not a 34th game. An unknown or unavailable profile uses honest Unknown System Discovery or table assistance; no fabricated support.
 
 ## Candidate routes actually staged
 
@@ -49,7 +49,12 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 
 | [7th Sea / 2e Core](adapters/7th-sea-2e/QUICKSTART.md) | Swashbuckling, intrigue and maritime adventure | conditional |
 
-The 4 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [Brancalonia / D&D 2014 overlay](adapters/brancalonia-5e2014/QUICKSTART.md) | Italian picaresque swashbuckling | conditional |
+| [Mausritter / SRD / base](adapters/mausritter/QUICKSTART.md) | Small mice in a dangerous world | play |
+| [Not the End / Original Italian / HexSys, local NC-SA](adapters/not-the-end/QUICKSTART.md) | Hero identity and consequences | play |
+| [The Yellow King / QuickShock GUMSHOE SRD v3](adapters/yellow-king-rpg/QUICKSTART.md) | Mystery, horror and surrealism | play |
+
+All 33 upstream quickstarts have English candidate paths. File presence does not establish semantic parity, source clearance or independent English validation.
 
 ## Startup precedence (P0)
 

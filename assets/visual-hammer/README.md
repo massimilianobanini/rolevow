@@ -1,0 +1,3 @@
+# RoleVow brand assets
+
+RoleVow retains its own original visual identity; do not replace it with Divertoscopio's lime target/smile logo. Use the existing [RoleVow transparent mark](../brand/rolevow-visual-hammer-transparent.png) and [white variant](../brand/rolevow-visual-hammer-white.png). Keep shape and meaning consistent, no fantasy embellishments or unsupported brand claims. General repository licence does not automatically grant brand rights. [Upstream brand asset policy](https://github.com/massimilianobanini/divertoscopio/blob/6e99a0c1b1680f2e65de934dc3cdc237a27ada51/assets/visual-hammer/README.md).

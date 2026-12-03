@@ -20,7 +20,7 @@ https://github.com/massimilianobanini/rolevow
 Let's begin.
 ```
 
-If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1, and the Daggerheart™ unofficial experimental adapter are included for evaluation. The latter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
+If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The parity candidate includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Create my own RPG for the Design Lab. The latter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
 
 ## Negative Price Ultra-Guarantee
 

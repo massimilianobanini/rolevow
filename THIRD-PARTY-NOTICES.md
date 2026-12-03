@@ -66,6 +66,21 @@ See [local notice](adapters/mork-borg/NOTICE.md) and [official licence locator](
 
 Separate editions: 3.5 EN 2009 (and Italian comparison source), and 4 EN 2012. Christian Kennig and the edition-specific translators are credited in the [3.5 local notice](adapters/dungeonslayers-35/LICENSE-NOTICE.md) and [4 local notice](adapters/dungeonslayers-4/LICENSE-NOTICE.md). All text in those module directories is subject to [CC BY-NC-SA 3.0 Germany](https://creativecommons.org/licenses/by-nc-sa/3.0/de/), not the general CC BY 4.0 grant. Modifications: original Divertoscopio operational adaptations and English translation/integration for RoleVow. Preserve attribution and ShareAlike, non-commercial scope and edition-specific boundaries. See [NC module policy](NON-COMMERCIAL-MODULES.md). No proprietary art, logos, commercial adventures or implied endorsement. Current release rights review pending.
 
+## Mausritter
+RoleVow is an independent production by Massimiliano Banini and is not affiliated with Losing Games. It is published under the Mausritter Third Party Licence.
+
+Mausritter is copyright Losing Games.
+
+Mausritter by Isaac Williams / Losing Games. [SRD CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [third-party licence](https://mausritter.com/third-party-licence/). See [adapter attribution](adapters/mausritter/ADAPTER.md). Condensed English procedural adaptation, no official art/manual/adventure. Review source scope before release.
+
+## The Yellow King — QuickShock GUMSHOE SRD v3
+This work is based on the GUMSHOE SRD (found at https://www.pelgranepress.com/index.php/the-gumshoe-system-reference-document/), a product of Pelgrane Press, developed, written, and edited by Robin D. Laws with additional material by Kenneth Hite, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).
+
+See [local notice](adapters/yellow-king-rpg/LICENSE-NOTICE.md), SRD-derived content CC BY 3.0; original Italian/English adaptations identified. No proprietary setting, decks, art, manuals, adventures or logo. Required attribution retained with equal prominence.
+
+## Not the End — NC-SA
+Claudio Pustorino, Fabio Airoldi, Claudio Serena; Fumble GDR / MS Edizioni. [Local notice](adapters/not-the-end/LICENSE-NOTICE.md) preserves historical BY-NC-SA 3.0 IT and current 4.0 provenance; local adapted text CC BY-NC-SA 4.0, not general CC BY. No Revamped or proprietary cards. [Non-commercial policy](NON-COMMERCIAL-MODULES.md).
+
 ## Original RoleVow and Divertoscopio materials
 
 The original project texts/prompts and original software have separate copyright notices and intended licences; see [LICENSE](LICENSE) and [LICENSE-DOCS.md](LICENSE-DOCS.md). Those licences do not override any third-party restrictions.

@@ -14,6 +14,7 @@ RoleVow is the planned English-language edition of [Divertoscopio](https://githu
 | Material adapted or translated from Divertoscopio's original CC BY 4.0 documentation | Original authors and source retained, CC BY 4.0 attribution with a clear indication of the changes |
 | Mixed HTML or other mixed files | MIT for original software portions; CC BY 4.0 for eligible original prose; separate rules for third-party material |
 | SRD 5.1-derived rule content | Its own CC BY 4.0 provenance/mandatory attribution in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) |
+| Not the End module directory | CC BY-NC-SA 4.0; historical provenance in [local notice](adapters/not-the-end/LICENSE-NOTICE.md) |
 | Dungeonslayers 3.5 and 4 module directories | CC BY-NC-SA 3.0 DE, including local text; see the [NC module policy](NON-COMMERCIAL-MODULES.md) and edition-specific notices |
 | Assets and content of other owners | Their own permissions or licence, if any; none is automatically relicensed by this file |
 
@@ -58,4 +59,4 @@ Original project materials are intentionally made available under the stated lic
 
 ## Additional staged modules
 
-Blades in the Dark and MÖRK BORG have separate local notices and licence scope described in THIRD-PARTY-NOTICES.md. Dungeonslayers NC-SA module directories remain separately licensed and non-commercial; no general commercial permission for them. The third upstream NC module, Not the End, is not yet ported. All staged additions require the release-specific rights review. No blanket legal approval is asserted.
+Blades in the Dark and MÖRK BORG have separate local notices and licence scope described in THIRD-PARTY-NOTICES.md. Dungeonslayers NC-SA module directories remain separately licensed and non-commercial; no general commercial permission for them. Not the End is staged under local CC BY-NC-SA 4.0 with historical 3.0 IT attribution retained; separate non-commercial policy applies. All staged additions require the release-specific rights review. No blanket legal approval is asserted.

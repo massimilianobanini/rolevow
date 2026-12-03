@@ -36,7 +36,11 @@
 | **Dungeonslayers 3.5 (EN 2009, local NC-SA)** | **Not evaluated** | **NOT EVALUATED** | Scoped experimental play; non-commercial local licence; no measured percentage |
 | **Dungeonslayers 4 (EN 2012, local NC-SA)** | **Not evaluated** | **NOT EVALUATED** | Scoped experimental play; non-commercial local licence; no measured percentage |
 | **7th Sea (2e Core)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify Core prerequisites and permitted sources; no measured percentage |
-| **Other tabletop RPG systems** | **NOT EVALUATED** | **NOT EVALUATED** | Upstream catalog migration in progress; no dedicated English adapter unless actually integrated |
+| **Brancalonia (D&D 2014 overlay)** | **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; no measured percentage |
+| **Mausritter (SRD / base)** | **Not evaluated** | **NOT EVALUATED** | Scoped experimental play; applicable source/local licence; no measured percentage |
+| **Not the End (Original Italian / HexSys, local NC-SA)** | **Not evaluated** | **NOT EVALUATED** | Scoped experimental play; applicable source/local licence; no measured percentage |
+| **The Yellow King (QuickShock GUMSHOE SRD v3)** | **Not evaluated** | **NOT EVALUATED** | Scoped experimental play; applicable source/local licence; no measured percentage |
+| **Other tabletop RPG systems** | **NOT EVALUATED** | **NOT EVALUATED** | Unknown system discovery or table assistance; no invented dedicated adapter |
 
 The percentages are internal, provisional reference estimates from the Italian project (adapters, stress tests and actual play); they have not been independently established for RoleVow. They are not measured English rules coverage, a probability of fun, a probability of a correct ruling, or guarantee eligibility.
 
@@ -93,3 +97,5 @@ Lex Arcana requires explicit Classic/V selection before character creation and d
 Dungeonslayers 3.5 EN 2009 and Dungeonslayers 4 EN 2012 are separate NC-SA modules. Explicit edition required if ambiguous; no cross-edition conversion without consent and verified mapping. The [NC policy](NON-COMMERCIAL-MODULES.md) and local notices apply; current rights and release scope still require review.
 
 7th Sea uses second-edition Core, not 1e, 3e or Khitai. Load the extended PROCEDURE.md selectively after the gate for actual creation, Raise, sequence, duel, Wound, Story or ship questions; no full catalog or pre-gate reading.
+
+All 33 upstream game profiles now have English candidate entry paths; Family & Mixed Age is a separate overlay. The four final adapters are condensed operational ports, not a fully validated line-by-line translation. Brancalonia culture source remains Italian with selective English interpretation. Use current mode and source scope; no new numerical support claim without release gates.
