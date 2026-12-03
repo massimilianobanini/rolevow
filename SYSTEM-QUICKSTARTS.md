@@ -1,0 +1,31 @@
+# System quickstart — candidate UX contract
+
+Source: Divertoscopio public V0.5, 6e99a0c1b1680f2e65de934dc3cdc237a27ada51. After the gate, consult only the selected `adapters/<id>/QUICKSTART.md` and relevant ADAPTER. This index also supports discovery. Choosing another RPG **does not mean Choose everything for me**. Preserve known mode, experience, tone, risk and other preferences. Use one system-specific screen when needed, normally at most six fields: mode (solo/hosted if allowed), experience, 2–3 system-specific preferences, compatible risk/intensity. Omit or mark known fields; no reconfirmation. Explain identity and genuinely available mode in one sentence. Accept a partial reply, Choose everything for me (delegable fields only), or Customize in Depth. After this screen, omitted fields use declared defaults; no second confirmation. If enough details/delegation already exist, skip screen. Delegation doesn't extend to dice, character actions, optional rules, ambiguous editions or system substitutions. Before PLAY, check actual prerequisites, character and procedure; one question or consensual ruling if a material item is missing. Never invent RAW or override explicit preferences. Recover existing character rather than generating one.
+
+Modes: play = candidate playable within scope; conditional = scoped procedures, play depends on actual permitted sources, rules and minimum state or explicit agreement; assist = table/facilitator support, not promise of autonomous play. Never silently change mode or system. For assisted path ask only task and missing prerequisite, not solo as default. Use SYSTEM-SUPPORT.md for percentages; 65% threshold is not measured or a RAW certificate.
+
+Common playable defaults: beginner help if unknown (do not assume experience); solo only when allowed; profile tone; moderate risk where compatible, disclose exceptions for tragic horror or other declared constraints. No map, dice or media question before pertinent. Target configuration ≤ 2 minutes to measure, not promise. First scene: who, where, when, useful abilities, situation and open first choice. No imposed emotions/actions. Determine actual values and sources/ruling before first risk. Existing character/checkpoint takes priority. System change requires explicit reconciliation, not silent conversion.
+
+When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and available profiles. Recommend at most 2–3 by genre, experience, mode and play type; why, concrete difference and limitations. Full list only on request. No extra global menu; never infer experience from system. Family & Mixed Age is separate overlay, not a 34th game. Until its complete English profile and rights gates are present, an upstream-only entry is not a dedicated RoleVow adapter; use honest Unknown System Discovery or table-assisted route without fabricated support.
+
+## Candidate routes actually staged
+
+| Profile | Identity | Upstream mode |
+|---|---|---|
+| [D&D 2014 / SRD 5.1](adapters/5e-srd51/QUICKSTART.md) | D&D 2014 fantasy adventure | play |
+| [D&D 2024 / SRD 5.2.1](adapters/5e-srd521/QUICKSTART.md) | D&D 2024 fantasy adventure | play |
+| [Daggerheart / SRD 2.0](adapters/dh-srd20/QUICKSTART.md) | Collaborative fantasy with consequences | play |
+
+The 30 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+
+## Startup precedence (P0)
+
+1. Resume from save before new setup.
+2. Assisted request, ambiguous edition or missing material prerequisite: clarify only that item; no substitution.
+3. Explicit delegation or sufficient configuration: verify minimum and PLAY; no duplicate questionnaire.
+4. Alternative game selected without enough delegation: one specific profile screen with short support note, no duplicate global questions.
+5. Partial reply to profile: apply declared defaults, PLAY when minimum satisfied.
+
+The name "7th Sea" alone does not create a hero or authorize a scene. Character checks are internal, not second questionnaire.
+
+**Discovery gate, not PLAY gate:** after Other without identified system, consult only catalog/support/quickstart index; when indecisive or asking advice, suggest at most 2–3 relevant games, otherwise "Tell me the game name, or describe the adventure you'd like." No new menu. If alternative profile remains to configure, read only selected profile/common contract and essential prerequisites, not entire runtime/CORE/PEE to display a profile screen. Once enough to begin or actual play procedure needed, load normal PLAY chain. No invented percentages or another gate after sufficient reply.

@@ -1,0 +1,41 @@
+# RPG catalog — upstream migration inventory, not availability claim
+
+Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QUICKSTARTS.md) for actual English paths. Source: Divertoscopio public catalog at 6e99a0c1b1680f2e65de934dc3cdc237a27ada51. Experimental availability is not RAW validation or equivalence to a human table. Original alternatives are distinct games.
+
+| System | Edition | Upstream mode | RoleVow migration |
+|---|---|---|---|
+| D&D 2014 | SRD 5.1 | play | [English quickstart staged](adapters/5e-srd51/QUICKSTART.md) |
+| D&D 2024 | SRD 5.2.1 | play | [English quickstart staged](adapters/5e-srd521/QUICKSTART.md) |
+| Daggerheart | SRD 2.0 | play | [English quickstart staged](adapters/dh-srd20/QUICKSTART.md) |
+| Blades in the Dark | 2017 / SRD | play | Upstream only — English port pending |
+| MÖRK BORG | 2019 English core, classless | play | Upstream only — English port pending |
+| Mausritter | SRD / base | play | Upstream only — English port pending |
+| Dungeonslayers 3.5 | EN 2009, local NC-SA | play | Upstream only — English port pending |
+| Dungeonslayers 4 | EN 2012, local NC-SA | play | Upstream only — English port pending |
+| Not the End | Original Italian / HexSys, local NC-SA | play | Upstream only — English port pending |
+| Brancalonia | D&D 2014 overlay | conditional | Upstream only — English port pending |
+| Four Against Darkness | Classic rev4 | conditional | Upstream only — English port pending |
+| Dread | 2005 / physical tower | assist | Upstream only — English port pending |
+| Ten Candles | 1e 2015 | assist | Upstream only — English port pending |
+| Sine Requie | Anno XIII Gold 2011 | conditional | Upstream only — English port pending |
+| Lex Arcana | Classic or V Quickstarter (explicit choice) | conditional | Upstream only — English port pending |
+| Legend of the Five Rings | FFG 5e 2018 | conditional | Upstream only — English port pending |
+| Fiasco Classic | Classic dice edition | assist | Upstream only — English port pending |
+| Kids on Bikes | Deluxe 2018 / 1e | conditional | Upstream only — English port pending |
+| Kids on Brooms | 2020 | conditional | Upstream only — English port pending |
+| Teens in Space | 2019 | conditional | Upstream only — English port pending |
+| Alice Is Missing | 2020 base | assist | Upstream only — English port pending |
+| Symbaroum | Original core 1.1.0 | conditional | Upstream only — English port pending |
+| Numenera | Discovery & Destiny 2018 | conditional | Upstream only — English port pending |
+| The Yellow King | QuickShock GUMSHOE SRD v3 | play | Upstream only — English port pending |
+| 7th Sea | 2e core | conditional | Upstream only — English port pending |
+| Call of Cthulhu | 7e | conditional | Upstream only — English port pending |
+| Cyberpunk RED | RED core and errata | assist | Upstream only — English port pending |
+| Draw Steel | 2025 | assist | Upstream only — English port pending |
+| Savage Worlds | Adventure Edition | assist | Upstream only — English port pending |
+| Pasión de las Pasiones | Quickstart | assist | Upstream only — English port pending |
+| Heroic Tactics | Original, not Draw Steel RAW | play | Upstream only — English port pending |
+| Pulp Adventure with Exploding Dice | Original, not Savage Worlds RAW | play | Upstream only — English port pending |
+| Passion and Betrayal | Original, not Pasión de las Pasiones RAW | play | Upstream only — English port pending |
+
+Family & Mixed Age is a separate [overlay](adapters/family-mixed-age/ADAPTER.md), not a 34th ruleset. Open-material support is scoped, local NC-SA modules remain subject to local terms, conditional profiles use original scoped procedures and assistance rather than a full RAW engine, assisted profiles do not promise autonomous play. Dread/Ten Candles physical observation remains with table; Alice Is Missing human facilitation is not official solo play; Cyberpunk RED table assistance only; Draw Steel, Savage Worlds and Pasión require explicit original-alternative selection if not supported as requested. No implicit substitution. If needed, compare two or three actual available options only. English guide to choosing games and remaining profile files are pending; no invented support or percentage. The candidate 65% is conditional upon actual playability and rights/technical gates, not universal.

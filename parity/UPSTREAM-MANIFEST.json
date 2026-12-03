@@ -44,7 +44,7 @@
       "source": "CATALOGO-GDR.md",
       "source_blob": "21273137bdbbd95bb0ab2d5576a259ab62c0c8fc",
       "target": "CATALOGO-GDR.md",
-      "status": "pending"
+      "status": "partial-catalog-and-quickstart-english-port"
     },
     {
       "source": "COME-OTTENERE-IL-MASSIMO.md",
@@ -182,19 +182,19 @@
       "source": "START-HERE.md",
       "source_blob": "7f060226636d61282d56c36b4861772461d9a05b",
       "target": "START-HERE.md",
-      "status": "existing-review-required"
+      "status": "partial-quickstart-routing-staged"
     },
     {
       "source": "SYSTEM-QUICKSTARTS.md",
       "source_blob": "ebef0236ffd44b4506c66f716d9f3e0889b848ba",
       "target": "SYSTEM-QUICKSTARTS.md",
-      "status": "pending"
+      "status": "partial-catalog-and-quickstart-english-port"
     },
     {
       "source": "SYSTEM-SUPPORT.md",
       "source_blob": "790a0f86bc52e28299678f82207bb5607bbfe6db",
       "target": "SYSTEM-SUPPORT.md",
-      "status": "existing-review-required"
+      "status": "partial-catalog-and-quickstart-english-port"
     },
     {
       "source": "THIRD-PARTY-NOTICES.md",
@@ -260,7 +260,7 @@
       "source": "adapters/5e-srd51/QUICKSTART.md",
       "source_blob": "7d33726031173e472a50b0a8256f062772d9476a",
       "target": "adapters/5e-srd51/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/5e-srd51/SCENE-DIRECTION.md",
@@ -302,7 +302,7 @@
       "source": "adapters/5e-srd521/QUICKSTART.md",
       "source_blob": "141144b308a53957003784ddc5512db7c06159e0",
       "target": "adapters/5e-srd521/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/5e-srd521/SCENE-DIRECTION.md",
@@ -734,7 +734,7 @@
       "source": "adapters/dh-srd20/QUICKSTART.md",
       "source_blob": "77400696053148aaae52a40cf4fc55d92d1bdca2",
       "target": "adapters/dh-srd20/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dh-srd20/SCENE-DIRECTION.md",

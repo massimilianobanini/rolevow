@@ -198,7 +198,7 @@ class TechnicalIntegrityTests(unittest.TestCase):
     def test_35_provisional_upstream_confidence_not_english_validation(self):
         s=source('SYSTEM-SUPPORT.md')
         matrix=s.split('## Current English system matrix',1)[1].split('## Runtime routing',1)[0]
-        for name,value in [('D&D 5e 2014 (SRD 5.1)','85%'),('D&D 2024 (SRD 5.2.1)','75%'),('Daggerheart™ (unofficial experimental adapter, SRD 2.0)','70%')]:
+        for name,value in [('D&D 5e 2014 (SRD 5.1)','85%'),('D&D 2024 (SRD 5.2.1)','65%'),('Daggerheart™ (unofficial experimental adapter, SRD 2.0)','65%')]:
             self.assertIn(f'| **{name}** | **{value}** | **NOT EVALUATED** |',matrix)
         self.assertIn('not derived from English-language measurements',s)
         self.assertIn('provisional reference from Divertoscopio',s)

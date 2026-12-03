@@ -163,7 +163,11 @@ Once the active system is determined, show its one-time support estimate from `S
 
 For a **single informational question**, consult `START-HERE.md` and only the relevant published RoleVow topic files when accessible. Do **not** load the entire runtime or CORE/PLAYER/MASTER/adapter merely to answer an informational question.
 
-When the gate opens for a PLAYER/GAME MASTER route (except FAST LIVE):
+### Discovery before PLAY
+
+After the pre-gate setup reply, choosing Other without an identified game opens discovery, not full PLAY. Read only SYSTEM-QUICKSTARTS.md, SYSTEM-SUPPORT.md and CATALOGO-GDR.md as needed; ask for game or desired adventure, or propose 2–3 genuinely available options when asked for advice. If the user names another game without sufficient setup/delegation, consult only its available English profile and common quickstart contract before offering one specific screen; do not jump directly into a scene or repeat the global menu. Unported profiles must remain honestly unavailable as dedicated English adapters. Skip setup if minimum already known/delegated. Do not load runtime/CORE/PEE to show this profile screen. When sufficient, follow normal PLAY chain.
+
+When the gate opens for a PLAYER/GAME MASTER route (except FAST LIVE and discovery):
 
 1. Consult `START-HERE.md`.
 2. Load `RUNTIME-HOTFIX-V0.3.2.md` and the specific runtime chain it requires. Do not silently omit necessary BASE/0.3.3/0.3.4/0.3.5/0.3.6/V0.4 dependency files.

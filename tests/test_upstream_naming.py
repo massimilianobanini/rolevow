@@ -22,7 +22,7 @@ class UpstreamEditorialNamingTests(unittest.TestCase):
     def test_04_no_borrowed_italian_metrics_as_english(self):
         s=src('SYSTEM-SUPPORT.md')
         self.assertIn('NOT EVALUATED',s)
-        self.assertIn('**Daggerheart™ (unofficial experimental adapter, SRD 2.0)** | **70%** | **NOT EVALUATED**',s)
+        self.assertIn('**Daggerheart™ (unofficial experimental adapter, SRD 2.0)** | **65%** | **NOT EVALUATED**',s)
         self.assertIn('not derived from English-language measurements',s)
         # The landing links to the limitations; exact edition labels live at guided start.
         self.assertIn('KNOWN-LIMITATIONS.md',src('index.html'))
