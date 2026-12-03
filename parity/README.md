@@ -1,7 +1,29 @@
-# RoleVow public parity work — staging only
+# RoleVow — public parity migration (staging only)
 
-Upstream: [Divertoscopio 6e99a0c](https://github.com/massimilianobanini/divertoscopio/tree/6e99a0c1b1680f2e65de934dc3cdc237a27ada51). RoleVow baseline: [920858c](https://github.com/massimilianobanini/rolevow/tree/920858c70b6084b0d5cf31743012e34a90861455).
+Canonical upstream: [Divertoscopio V0.5, 6e99a0c](https://github.com/massimilianobanini/divertoscopio/tree/6e99a0c1b1680f2e65de934dc3cdc237a27ada51). Initial RoleVow public baseline: [920858c](https://github.com/massimilianobanini/rolevow/tree/920858c70b6084b0d5cf31743012e34a90861455).
 
-The manifest inventories every upstream public blob. Existing files are not assumed equivalent. The imported integrity journal and regression are an upstream source import; English localization and verification remain pending. Not yet integrated into runtime routing. Do not claim release readiness or actual-play validation.
+[UPSTREAM-MANIFEST.json](UPSTREAM-MANIFEST.json) enumerates 361 upstream public blobs, source SHA, target and migration status. A file present is not necessarily localized, integrated, licensed for intended distribution or validated. This is not a percentage of functional parity.
 
-Preserve English branding, local licence notices and attribution, existing hosted multiplayer capabilities, and prior guarantee obligations. Do not activate revised financial terms or copy Italian claim data. The live English form and private ledger must be checked independently. Never load optional engines before their feature-specific gate; no runtime network dependency on upstream. Tests, browser localization, all adapters/quickstarts, documentation, and legal/guarantee routes are required before merging.
+## Verified technical checkpoint — 3 December 2026
+
+At [4e43c01](https://github.com/massimilianobanini/rolevow/commit/4e43c0174944278f90005f8fed614647d13eff70), the candidate has 188 files (81 at the start of this work block). All 75 PEE Python blobs match the upstream blob SHA exactly. English PEE, EMP and integrity contracts and selective Core/Bootstrap routing are staged. Advanced player-facing renderer and errors require localization; do not activate unlocalized graphics as English-ready. Immediate text fallback. No geometry, effects, optional artifact protocols or tests preloaded for ordinary narrative play.
+
+UX2/UX3 (23 hint occasions), Family & Mixed Age (four-file overlay), quickstart discovery and catalog are staged. Six English quickstarts: D&D 2014, D&D 2024, Daggerheart, Dread, Ten Candles, Alice Is Missing. The latter three are table/facilitator assistance only and have six translated documents each; no official solo simulation. 27 quickstarts still pending. Historical upstream support estimates 85/65/65 are not English measurements.
+
+[Public Release Integrity](https://github.com/massimilianobanini/rolevow/actions/runs/47101925801): 127/127 tests passed; geometry tests cover synthetic legacy replay and secrecy plus three grid topologies, snapshot restoration and read-only rendering. [Landing checks](https://github.com/massimilianobanini/rolevow/actions/runs/47101925828) passed. Browser interaction tests of localized map controls, exhaustive source/rights reviews and independent English actual play remain pending.
+
+The English complaints form has received a real synthetic submission and its notification; public responder link staged, private response/administrator URLs excluded. Signed-out access still to check. The new monetary policy is specified and tested in a synthetic gate, but live guarantee conditions/backend remain on the existing version; do not claim new terms are already active. Preserve prior obligations, privacy, separate funds and cross-brand duplicate prevention.
+
+## Remaining work
+
+1. Full English map renderer localization, browser checks, tactical/geometry tests and activation gates; do not rename persisted machine keys without a compatibility migration.
+2. All 27 remaining quickstarts and adapter packages including local license/notice and evidence files, source/edition routing and relevant cultural materials. High-risk license modules (NC-SA, MÖRK BORG, Daggerheart) require scoped review; no general grant over third-party materials. Brancalonia V0.63 repertoire, section index and reader require selective access and localization checks. Do not copy private source material.
+3. Full BOOTSTRAP/START-HERE/CORE/PLAYER/MASTER/runtime/protocol and library semantic diff, Design Lab, guide to choosing games, support registry, docs and landing. Preserve RoleVow branding, existing hosted transport boundaries, English presentation and already tested feedback/complaints routes.
+4. Actual coordinated guarantee migration per guarantee/ACTIVATION-1.1.md: live form, backend, reconciled public aggregate register, terms/privacy, all runtime references and real synthetic E2E evidence; no retroactive narrowing.
+5. Cross-links, language, license, privacy, no-preload, actual-play and independent review. Explicit release approval before main. No release-ready claim on the basis of static tests.
+
+## Manifest checkpoint
+
+204 upstream records remain marked pending (not yet ported or mapped); 40 existing-review-required. 75 upstream Python records are staged but localization pending. All other statuses describe partial/translated candidates, not completed independent validation. No file-count percentage is used as a readiness claim.
+
+This document is migration status, not a runtime dependency. Do not load it during play.
