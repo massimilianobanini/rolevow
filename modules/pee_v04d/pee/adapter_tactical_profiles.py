@@ -40,7 +40,7 @@ def windows(s,actor,new,cause,suppress,reactor_new=None):
 def sneak(s,a):
     """D&D-style eligibility preview only, actual weapon/turn/facts provided by adapter."""
     from .tactical_scene import flag
-    c=s['combat_ext'];profile=c.get('profile',{});ruleset=profile.get('ruleset')
+    c=s.get('combat_ext',{});profile=c.get('profile') or {};ruleset=profile.get('ruleset')
     if ruleset not in ('dnd2014','dnd2024'):raise ValueError('profilo attacco furtivo non disponibile')
     attacker,target=a['attacker'],a['target'];s['actors'][attacker];s['actors'][target]
     advantage=flag(a,'advantage');disadvantage=flag(a,'disadvantage');eligible_weapon=flag(a,'eligible_weapon');unused=flag(a,'unused_this_turn');hit=flag(a,'hit')

@@ -1724,7 +1724,7 @@
       "source": "modules/pee_v04d/pee/adapter_tactical_profiles.py",
       "source_blob": "2b782783ff89a03cede26b642cb88dd3792afe38",
       "target": "modules/pee_v04d/pee/adapter_tactical_profiles.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "upstream-code-hardened-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/altitude_engine.py",

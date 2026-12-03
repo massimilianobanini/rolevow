@@ -3,7 +3,7 @@ def decide(action, paid, binding, month, net, gross, reserve, eligible, route, d
     amounts=(paid,binding,month,net,gross,reserve)
     flags=(eligible,route,duplicate,earlier,intake,quote)
     if action not in ('RESERVE','PAY') or any(type(x) is not int or x < 0 for x in amounts) or any(type(x) is not bool for x in flags): return 'STOP_BAD_INPUT'
-    if paid+binding>10000 or month>2000 or (action=='PAY' and reserve>binding): return 'STOP_LEDGER'
+    if paid+binding>10000 or month>2000 or month>paid or (action=='PAY' and reserve>binding): return 'STOP_LEDGER'
     if action=='RESERVE' and not intake: return 'STOP_CLOSED'
     if duplicate: return 'STOP_DUPLICATE'
     if earlier: return 'WAIT_FIFO'

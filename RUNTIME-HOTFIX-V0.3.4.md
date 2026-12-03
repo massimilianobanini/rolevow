@@ -1,8 +1,8 @@
 # RoleVow — Runtime Hotfix V0.3.4 (English RC-EN-0.2)
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Adapted from the public Divertoscopio `RUNTIME-HOTFIX-V0.3.4.md`, commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `d67b147d6286fae044a5cab0627ac1e9f48bbe43`.
-> This is a scoped English parity candidate, not an English actual-play claim. Apply the **causality and agency invariants** to Solo or Hosted Group Player sessions and Game Master assistance under D&D 2014, D&D 2024, or Daggerheart. Only the active system adapter governs its mechanics; this hotfix does not copy D&D action economy to other systems.
+> This is a scoped English parity candidate, not an English actual-play claim. Apply the **causality and agency invariants** to Solo or Hosted Group Player sessions and Game Master assistance under D&D 2014, D&D 2024, or Daggerheart, and other selected supported profiles within their declared mode. Only the active system adapter governs its mechanics; this hotfix does not copy D&D action economy to other systems.
 
 ## Precedence and scope
 

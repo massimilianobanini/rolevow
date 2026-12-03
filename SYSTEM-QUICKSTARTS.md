@@ -8,7 +8,7 @@ Common playable defaults: beginner help if unknown (do not assume experience); s
 
 When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and available profiles. Recommend at most 2–3 by genre, experience, mode and play type; why, concrete difference and limitations. Full list only on request. No extra global menu; never infer experience from system. Family & Mixed Age is separate overlay, not a 34th game. An unknown or unavailable profile uses honest Unknown System Discovery or table assistance; no fabricated support.
 
-## Candidate routes actually staged
+## Public experimental routes
 
 | Profile | Identity | Upstream mode |
 |---|---|---|

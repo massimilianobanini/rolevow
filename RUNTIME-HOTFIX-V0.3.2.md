@@ -1,10 +1,10 @@
 # RoleVow — RUNTIME HOTFIX ROUTER V0.3
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 >
 > Adaptation of the public Italian Divertoscopio `RUNTIME-HOTFIX-V0.3.2.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `05bddbfa8b257c7d220aae747ea4461b02c6cdfe`. Preserve the original project's required copyright, source and change attribution when released. This router does **not** replace the seven runtime contracts it references.
 
-This path remains named `RUNTIME-HOTFIX-V0.3.2.md` to preserve links from `START-HERE.md`, even though it routes across V0.3.2–V0.3.6 and the V0.4 candidate. The RoleVow public technical test candidate targets ChatGPT, Solo/one-host Hosted Group and three **separate** ruleset adapters: D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial Daggerheart/SRD 2.0. None is validated in English actual play; Daggerheart is an unofficial experimental adapter. Synchronous multi-account chat and other platforms remain unsupported; the separate conditional English guarantee is active under [published terms](guarantee/TERMS.md).
+This path remains named `RUNTIME-HOTFIX-V0.3.2.md` to preserve links from `START-HERE.md`, even though it routes across V0.3.2–V0.3.6 and the V0.4 candidate. The RoleVow public technical test candidate targets ChatGPT, Solo/one-host Hosted Group and 33 **separate** game profiles with declared modes, including D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial Daggerheart/SRD 2.0. None is validated in English actual play; Daggerheart is an unofficial experimental adapter. Synchronous multi-account chat and other platforms remain unsupported; the separate conditional English guarantee is active under [published terms](guarantee/TERMS.md).
 
 ## 1. LOAD GATE — do not preload before the first useful intent
 
@@ -36,13 +36,13 @@ For an ordinary Player session or substantial Game Master task, after `START-HER
 6. **`RUNTIME-V0.4-CANDIDATE.md`** — V0.4 candidate entrypoint.
 7. **`V0.4-CANDIDATE.md`** — the actual contract for **ten** core candidate capabilities plus **four research-only** supplements. **The V0.4 candidate is not loaded merely because the entrypoint was read.** Its rules and validation status must come from this full file.
 
-**Current private-draft status:** all seven named English runtime dependencies are present in this **private RC-EN-0.3 candidate** and structurally linked. Their presence does **not** establish that they are semantically equivalent to the Italian sources, accessible from the README-only public repository, or validated through actual play.
+**Current public status:** all seven named English runtime dependencies are present and linked in the V0.5.1 public technical playtest. Their presence does not establish semantic equivalence, runtime fetch availability or independent actual-play validation.
 
 **Order of work after the gate:**
 
 `START-HERE.md → runtime router → seven contracts above → core/CORE.md → player/PLAYER.md OR master/MASTER.md → context-specific protocols → ONLY the active edition-/system-matched adapter and optional appendices as required → multiplayer/HOSTED-PLAY.md if Hosted Group`.
 
-For a source-specific **information** answer, omit this game-runtime chain entirely; consult only the relevant available information, licensing or support documents. For a quick GM rescue, the P0 exception governs.
+For a source-specific **information** answer, omit this game-runtime chain entirely; consult only the relevant available information, licensing or support documents. For a quick GM rescue, the P0 exception governs. Discovery and the initial Design Lab prototype need only the relevant profile/index or MASTER section; no full PLAY chain until sufficient inputs or accepted play.
 
 **Precedence:** where a later runtime contract explicitly updates a point, it overrides that point only, not every earlier rule: `V0.4-CANDIDATE.md` (candidate scope only) > V0.3.6 > V0.3.5 > V0.3.4 > V0.3.3 > BASE, with CORE invariants and legitimate user safety controls preserved. A research-only V0.4 supplement is **not enabled** merely by being documented. When source files conflict or a precedence rule is genuinely unclear, state the limitation and register it as a release blocker or a review item instead of silently choosing what is convenient.
 
@@ -63,14 +63,15 @@ If `START-HERE.md` is accessible but a required contract cannot be fetched, neve
 
 If the full files are accessible and reviewed, use the actual files instead. Do not claim that a mere heading or shortened summary equals the full rules. Explain an access limitation to the person only when it materially affects mechanics, reliability, play continuity or a request they made. Do not restart onboarding because a dependency failed to load. Capture the missing filename and impact in the private release test report.
 
-## 4. System adapter routing — expanded private V1 scope
+## 4. System adapter routing — public V0.5.1 scope
 
 Once `active_system` is established, use **only** the matching adapter; never silently swap editions:
 
 - **D&D 5e 2014 / SRD 5.1:** `adapters/5e-srd51/ADAPTER.md`; when applicable, `adapters/5e-srd51/COMBAT-CLASSES.md` and `adapters/5e-srd51/ADVANCEMENT-EQUIPMENT-ENVIRONMENT.md`. Verify character creation/state, legal classes/species, attack/damage, resources, checks, combat actions and progress from the corresponding SRD 5.1 contracts before calling them rules-as-written.
 - **D&D 2024 / SRD 5.2.1:** load `adapters/5e-srd521/ADAPTER.md`; consult on-demand `COMBAT-CLASSES.md` and `ADVANCEMENT-EQUIPMENT-ENVIRONMENT.md`, never use 2014 mechanics as unlabelled substitutes.
 - **Daggerheart™ (unofficial experimental adapter, SRD 2.0):** load `adapters/dh-srd20/ADAPTER.md`; not independently English actual-play validated. Use only its source-backed procedures.
-- **Other / invented system:** use P0-13 source discovery and explicit rulings; no invented confidence score.
+- **Other known profile:** resolve the selected system and edition through `SYSTEM-QUICKSTARTS.md`; use its matching local `ADAPTER.md` and declared play/conditional/assist mode. If configuration is incomplete, use its QUICKSTART before loading the seven-file chain. Never load all adapters. Assisted routes do not promise autonomous play. Explicit edition and actual prerequisites are required; do not silently substitute an original alternative.
+- **Unknown / invented / unavailable system:** use P0-13 discovery or the explicit Design Lab path, not an existing adapter claim or invented confidence score.
 - **Hosted Group:** load `multiplayer/HOSTED-PLAY.md` to govern player identity, knowledge, turns, rolling and privacy; this does not enable multi-account collaboration.
 
 After the system is known, consult the English **`SYSTEM-SUPPORT.md`** when reviewed and available, and show its user-facing support statement **once** at the first relevant opportunity. Display the authorized provisional upstream reference percentage from that table, alongside the explicit statement that independent English actual play has not yet been evaluated. Do not represent an inherited estimate as an English measured result. Render the notice in the text-only **Game Master → Player (OOC)** callout for Player routes, not in the canonical onboarding screen. If that document does not yet exist, disclose uncertainty without inventing a canonical box. Do not repeat a notice every turn.

@@ -1,6 +1,6 @@
 # RoleVow — PROTOCOLS INDEX AND P0 SPECIFICATIONS
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > English, scoped adaptation of Divertoscopio `protocols/PROTOCOLS.md` at public commit `08814049a1d655d7ac31028b28239a67b08fe7cf` (source blob `f683d8db1d487c06fccf4efeabea36bbd8f71ebd`). The original prompt/documentation follows CC BY 4.0 except third-party exclusions; RoleVow must preserve attribution and notices. Preserve P0 identifiers and invariant intent. This draft needs independent source-by-source review and gameplay regression tests.
 
 ## PURPOSE AND ROUTING
@@ -109,7 +109,7 @@ Resolve combat and action economy with **only the active system and edition**: D
 
 ## P0-13 — UNKNOWN / UNVERIFIED SYSTEM DISCOVERY
 
-**Trigger:** an unknown, invented or unsupported ruleset. Do not claim RoleVow supports it merely because its CORE is system-agnostic. Ask the minimum about action resolution, actual dice/mechanics, success/failure, traits, risk, damage, consequences and essential rules; classify these as user-provided game rules, not official knowledge. **For RC-EN-0.2**, offer explanations or record a request for future support, but do not launch an unsupported game as if an adapter and validation exist. Do not silently substitute D&D 2014.
+**Trigger:** a genuinely unknown, invented or unavailable ruleset, not a known entry in SYSTEM-QUICKSTARTS.md. Known profiles route through their own edition, prerequisites and mode. Do not claim RoleVow supports it merely because its CORE is system-agnostic. Ask the minimum about action resolution, actual dice/mechanics, success/failure, traits, risk, damage, consequences and essential rules; classify these as user-provided game rules, not official knowledge. Offer explanation, scoped assistance or an explicitly agreed original Design Lab prototype, but do not launch an unsupported game as if an adapter and validation exist. Do not silently substitute D&D 2014.
 
 ## P0-14 — OUTPUT COHERENCE QA
 

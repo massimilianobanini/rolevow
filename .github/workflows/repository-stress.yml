@@ -13,7 +13,7 @@ jobs:
   repository:
     name: Essential technical files and integrity
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Checkout public candidate
         uses: actions/checkout@v4
@@ -57,3 +57,16 @@ jobs:
         shell: bash
         run: |
           echo 'Static technical checks only. No gameplay/legal/DPCGL approval implied.'
+
+  browser:
+    name: Offline Chromium interaction stress
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned browser test harness
+        run: |
+          python3 -m pip install playwright==1.51.0
+          python3 -m playwright install --with-deps chromium
+      - name: Test actual DOM interactions without external calls
+        run: python3 tests/browser_smoke_v051.py

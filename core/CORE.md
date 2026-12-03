@@ -1,6 +1,6 @@
 # RoleVow — CORE: Fun-First Invariants
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Adapted from public Divertoscopio `core/CORE.md`, commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `e9e0c49b89743fbb9973dc9e34621ce6fd08a082`. Maintains the intended invariants but needs independent English regression tests and a line-by-line semantic review prior to release.
 
 ## Purpose and scope
