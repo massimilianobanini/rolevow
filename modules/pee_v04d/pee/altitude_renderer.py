@@ -51,7 +51,7 @@ def draw(v,o):
         ET.SubElement(g,tag('text'),{'x':str(x+5),'y':str(y+12),'font-size':'10','font-family':'sans-serif','fill':'#fff'}).text=code
     if rows:
         new_h=h+70+16*len(rows)
-        if new_h>24000:raise ValueError('indice troppo esteso: usa vista testuale')
+        if new_h>24000:raise ValueError('index too large: use text view')
         root.set('viewBox',f'0 0 {w:g} {new_h:g}');root[2].set('height',f'{new_h:g}')
         txt(32,h+18,'ALTIMETRIA E AMBIENTE · quote rispetto al livello zero',12)
         txt(32,h+35,'Q ground elevation · E element · T token · + multiple references in cell',10)

@@ -15,12 +15,12 @@ def draw(v,a,*,preview=None,show_effects=False):
     if 'focus' in a:
         from .spatial import point
         focus=point(a['focus']);radius=a.get('radius_cells',5)
-        if type(radius) is not int or not 1<=radius<=50 or focus not in {tuple(c['at']) for c in cs}:raise ValueError('finestra non conosciuta')
+        if type(radius) is not int or not 1<=radius<=50 or focus not in {tuple(c['at']) for c in cs}:raise ValueError('unknown view window')
         cs=[c for c in cs if max(abs(c['at'][0]-focus[0]),abs(c['at'][1]-focus[1]))<=radius]
     if not cs:raise ValueError('floor without observations')
     xy=[center(v['grid'],c['at']) for c in cs];ox=min(x for x,y in xy);oy=min(y for x,y in xy)
     w=(max(x for x,y in xy)-ox)*scale+2*(halfpx+32);h=(max(y for x,y in xy)-oy)*scale+2*(halfpx+32)
-    if w>24000 or h>24000:raise ValueError('vista troppo estesa: usa un ritaglio di celle conosciute')
+    if w>24000 or h>24000:raise ValueError('view too large: use a crop of known cells')
     root=E.Element('svg',{'xmlns':'http://www.w3.org/2000/svg','viewBox':f'0 0 {w} {h}','role':'img','aria-label':f'Map of known cells, floor {floor}, revision {visible_revision(v)}'})
     def add(parent,t,**kw):return E.SubElement(parent,t,{('class' if k=='class_' else k.replace('_','-')):str(value) for k,value in kw.items()})
     def pos(q):

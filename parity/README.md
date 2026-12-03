@@ -4,6 +4,29 @@ Canonical upstream: [Divertoscopio V0.5, 6e99a0c](https://github.com/massimilian
 
 [UPSTREAM-MANIFEST.json](UPSTREAM-MANIFEST.json) enumerates 361 upstream public blobs, source SHA, target and migration status. A file present is not necessarily localized, integrated, licensed for intended distribution or validated. This is not a percentage of functional parity.
 
+## Current candidate checkpoint — 3 December 2026
+
+All 361 source blob SHAs checked against the pinned upstream tree; all 361 target paths exist after this checkpoint (including the original Italian GM kit PDF, copied by exact blob SHA). This measures inventory mapping, **not** functional parity. All 33 quickstarts and adapter entry paths are staged; the final four operational adapters are condensed English ports. Family & Mixed Age is separate. Design Lab option 6, game selection guide, source/reliability protocol and consolidated adapter notices are staged. Seven player/GM map presentation modules localized; persisted schema and event keys retained. Browser/real gameplay validation is not claimed.
+
+**Remaining release gates:** source-by-source semantic and rights review including existing older runtime/library files, full English localization of the ten Brancalonia reference files and Italian GM kit (section index retained byte-for-byte; selective interpretation is not full translation), remaining PEE diagnostic strings and browser interaction verification, signed-out complaints form verification, English actual play, operational guarantee 1.1 cutover and reconciliation. The original PDF is optional reference only, never preloaded. Do not present candidate 1.1 terms as active. No change to main or live backend.
+
+Manifest statuses at this checkpoint:
+- existing-review-required: 40
+- english-condensed-source-review-required: 50
+- partial-optional-module-routing-staged: 2
+- partial-catalog-and-quickstart-english-port: 3
+- english-draft-staged-review-required: 3
+- partial-quickstart-routing-staged: 1
+- policy-candidate-operational-activation-blocked: 1
+- english-staged-review-required: 170
+- original-reference-staged-english-localization-pending: 12
+- english-staged-routing-and-tests-pending: 3
+- upstream-code-staged-localization-pending: 68
+- english-renderer-staged-review-browser-pending: 7
+- partial-english-synthetic-port-browser-pending: 1
+
+The following entries are historical checkpoints; earlier pending counts and localization statements refer to their respective commits, not the current inventory.
+
 ## Verified technical checkpoint — 3 December 2026
 
 At [4e43c01](https://github.com/massimilianobanini/rolevow/commit/4e43c0174944278f90005f8fed614647d13eff70), the candidate has 188 files (81 at the start of this work block). All 75 PEE Python blobs match the upstream blob SHA exactly. English PEE, EMP and integrity contracts and selective Core/Bootstrap routing are staged. Advanced player-facing renderer and errors require localization; do not activate unlocalized graphics as English-ready. Immediate text fallback. No geometry, effects, optional artifact protocols or tests preloaded for ordinary narrative play.

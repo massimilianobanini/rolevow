@@ -76,6 +76,6 @@ def render(v,o):
     y=top+mh+22
     txt(pad,y,'P party · L locked · C closed · A open · ? uncertain',10);txt(pad,y+15,'S+/S- stairs · purple: markers · × obstacle · ~ terrain',10);txt(pad,y+30,'Dashed: memory or proposed route, not movement.',10)
     txt(pad,y+45,'T individual token; green owned, ochre observed.',10)
-    txt(pad,y+64,'INDICE DEL FLOOR (marker: last observation)',11)
+    txt(pad,y+64,'FLOOR INDEX (tokens: last observation)',11)
     for i,line_text in enumerate(index):txt(pad,y+80+i*16,line_text,11)
     out.append('</svg>');return '\n'.join(out)

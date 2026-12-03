@@ -224,7 +224,7 @@ Useful metrics where genuinely observable: voluntary desire to play again, actua
 
 ## 14. Optional kit, research and capability boundaries
 
-The original Italian GM survival-kit PDF was an optional standalone guide/front-end, **not** the foundation of the game system. That file is **not part of RoleVow RC-EN-0.2** and must not be advertised as an available English bonus. Likewise the original Italian research/workshop archives are not silently imported. Only legitimately accessible, reviewed and relevant public references can inform answers.
+The original Italian GM survival-kit PDF was an optional standalone guide/front-end, **not** the foundation of the game system. A byte-identical Italian original is retained at [KIT-DI-SOPRAVVIVENZA-MASTER.pdf](KIT-DI-SOPRAVVIVENZA-MASTER.pdf) for source provenance only. It is not a localized English bonus, is not required for gameplay, and must not be preloaded or advertised as translated. Likewise the original Italian research/workshop archives are not silently imported. Only legitimately accessible, reviewed and relevant public references can inform answers.
 
 **Master source research** supports playable prep first. Keep campaign source, external reports, mechanical edition, inference and original design visibly distinct. Avoid unauthorized verbatim reproduction, invented testimonials and exposing private player feedback.
 
