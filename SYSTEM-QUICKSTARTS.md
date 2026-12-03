@@ -16,7 +16,11 @@ When user wants game-choice assistance, use the [catalog](CATALOGO-GDR.md) and a
 | [D&D 2024 / SRD 5.2.1](adapters/5e-srd521/QUICKSTART.md) | D&D 2024 fantasy adventure | play |
 | [Daggerheart / SRD 2.0](adapters/dh-srd20/QUICKSTART.md) | Collaborative fantasy with consequences | play |
 
-The 30 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
+| [Dread / 2005 / physical tower](adapters/dread-tower/QUICKSTART.md) | Horror with a physical tower | assist |
+| [Ten Candles / 1e 2015](adapters/ten-candles/QUICKSTART.md) | Tragic horror at the table | assist |
+| [Alice Is Missing / 2020 base](adapters/alice-is-missing-2020/QUICKSTART.md) | Mystery through messages between participants | assist |
+
+The 27 remaining upstream quickstarts are tracked in the catalog and manifest; no path is promoted before actual English file integration. No independent English validation is implied.
 
 ## Startup precedence (P0)
 

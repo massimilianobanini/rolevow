@@ -15,8 +15,8 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Not the End | Original Italian / HexSys, local NC-SA | play | Upstream only — English port pending |
 | Brancalonia | D&D 2014 overlay | conditional | Upstream only — English port pending |
 | Four Against Darkness | Classic rev4 | conditional | Upstream only — English port pending |
-| Dread | 2005 / physical tower | assist | Upstream only — English port pending |
-| Ten Candles | 1e 2015 | assist | Upstream only — English port pending |
+| Dread | 2005 / physical tower | assist | [English assistance profile staged](adapters/dread-tower/QUICKSTART.md) |
+| Ten Candles | 1e 2015 | assist | [English assistance profile staged](adapters/ten-candles/QUICKSTART.md) |
 | Sine Requie | Anno XIII Gold 2011 | conditional | Upstream only — English port pending |
 | Lex Arcana | Classic or V Quickstarter (explicit choice) | conditional | Upstream only — English port pending |
 | Legend of the Five Rings | FFG 5e 2018 | conditional | Upstream only — English port pending |
@@ -24,7 +24,7 @@ Use [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) and [SYSTEM-QUICKSTARTS.md](SYSTEM-QU
 | Kids on Bikes | Deluxe 2018 / 1e | conditional | Upstream only — English port pending |
 | Kids on Brooms | 2020 | conditional | Upstream only — English port pending |
 | Teens in Space | 2019 | conditional | Upstream only — English port pending |
-| Alice Is Missing | 2020 base | assist | Upstream only — English port pending |
+| Alice Is Missing | 2020 base | assist | [English assistance profile staged](adapters/alice-is-missing-2020/QUICKSTART.md) |
 | Symbaroum | Original core 1.1.0 | conditional | Upstream only — English port pending |
 | Numenera | Discovery & Destiny 2018 | conditional | Upstream only — English port pending |
 | The Yellow King | QuickShock GUMSHOE SRD v3 | play | Upstream only — English port pending |

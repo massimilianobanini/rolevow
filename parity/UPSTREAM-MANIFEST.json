@@ -362,37 +362,37 @@
       "source": "adapters/alice-is-missing-2020/ADAPTER.md",
       "source_blob": "dbcc2416a14b31dde9b44786e721997e95f840e9",
       "target": "adapters/alice-is-missing-2020/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/alice-is-missing-2020/CULTURAL-REFERENCES.md",
       "source_blob": "0862b0905ff758bffdefe1eccfa746f26061c134",
       "target": "adapters/alice-is-missing-2020/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/alice-is-missing-2020/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "47f6286797fd6633af5149a1c266753eedb0bd71",
       "target": "adapters/alice-is-missing-2020/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/alice-is-missing-2020/QUICKSTART.md",
       "source_blob": "067e523f84e156c442006f022bfc636133fa6c6c",
       "target": "adapters/alice-is-missing-2020/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/alice-is-missing-2020/SCENE-DIRECTION.md",
       "source_blob": "e5db3510e126669f0f6b21d887aec3d4d6b016fd",
       "target": "adapters/alice-is-missing-2020/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/alice-is-missing-2020/SOURCES.md",
       "source_blob": "621562459f620e0816f42934e4bbdcb8c91f8e34",
       "target": "adapters/alice-is-missing-2020/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/avventura-pulp-esplosiva/ADAPTER.md",
@@ -788,37 +788,37 @@
       "source": "adapters/dread-tower/ADAPTER.md",
       "source_blob": "905c60ff35b2e4111054e5060356439b573fbbdf",
       "target": "adapters/dread-tower/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dread-tower/CULTURAL-REFERENCES.md",
       "source_blob": "22860426b57387468e83c7f2ece002792ffc8714",
       "target": "adapters/dread-tower/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dread-tower/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "37631a98df4d1389fb8022c49290c840abd9af28",
       "target": "adapters/dread-tower/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dread-tower/QUICKSTART.md",
       "source_blob": "b77abe46347d74e635a900e9d02ba5ee63ead1bc",
       "target": "adapters/dread-tower/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dread-tower/SCENE-DIRECTION.md",
       "source_blob": "16051efb91e596eebe5ba07112899d697d0f9b67",
       "target": "adapters/dread-tower/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dread-tower/SOURCES.md",
       "source_blob": "1f16557552f57fcf787f6a84de215ecf5b4eae77",
       "target": "adapters/dread-tower/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/dungeonslayers-35/ADAPTER.md",
@@ -1520,37 +1520,37 @@
       "source": "adapters/ten-candles/ADAPTER.md",
       "source_blob": "251bf554a54eb4213e541bdcd6a9c761d98b8ab9",
       "target": "adapters/ten-candles/ADAPTER.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/ten-candles/CULTURAL-REFERENCES.md",
       "source_blob": "f6efc0b98133b3a1749d9f45ae7d65e46e28fd35",
       "target": "adapters/ten-candles/CULTURAL-REFERENCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/ten-candles/EVIDENZE-FONTI-PUBBLICHE.md",
       "source_blob": "e18e5005cc7410848eef08ea2d9541916a3871c7",
       "target": "adapters/ten-candles/EVIDENZE-FONTI-PUBBLICHE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/ten-candles/QUICKSTART.md",
       "source_blob": "c0e3565f9404c2e0bfd131e2ddd3143bf48001bb",
       "target": "adapters/ten-candles/QUICKSTART.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/ten-candles/SCENE-DIRECTION.md",
       "source_blob": "7eff2084fba8c5a28eeced3e4f068e5e3259a04d",
       "target": "adapters/ten-candles/SCENE-DIRECTION.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/ten-candles/SOURCES.md",
       "source_blob": "0fba1ab88044077c3879b69b941ea617ba7fd4e2",
       "target": "adapters/ten-candles/SOURCES.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "adapters/yellow-king-rpg/ADAPTER.md",

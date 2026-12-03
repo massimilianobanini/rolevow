@@ -3,13 +3,16 @@
 > **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Single source of truth for RoleVow player-facing support estimates. The provisional reference values below are authorized for display, inherited from the [Divertoscopio support matrix](https://github.com/massimilianobanini/divertoscopio/blob/main/SYSTEM-SUPPORT.md) pinned at commit `6e99a0c1b1680f2e65de934dc3cdc237a27ada51` (3 December 2026), not derived from English-language measurements.
 
-## Candidate English system matrix — 3 December 2026
+## Current English system matrix — 3 December 2026 (candidate)
 
 | System / edition | Provisional upstream support estimate | Independent English validation | State |
 |---|---:|---|---|
 | **D&D 5e 2014 (SRD 5.1)** | **85%** | **NOT EVALUATED** | Dedicated test adapter; English validation pending |
 | **D&D 2024 (SRD 5.2.1)** | **65%** | **NOT EVALUATED** | Dedicated test adapter; English validation pending |
 | **Daggerheart™ (unofficial experimental adapter, SRD 2.0)** | **65%** | **NOT EVALUATED** | Unofficial experimental test adapter; third-party source terms apply |
+| **Dread (2005 / physical tower)** | **Table assistance** | **NOT EVALUATED** | Dedicated English candidate; no autonomous-play percentage |
+| **Ten Candles (1e 2015)** | **Table assistance** | **NOT EVALUATED** | Dedicated English candidate; no autonomous-play percentage |
+| **Alice Is Missing (2020 base)** | **Table assistance** | **NOT EVALUATED** | Dedicated English candidate; no autonomous-play percentage |
 | **Other tabletop RPG systems** | **NOT EVALUATED** | **NOT EVALUATED** | Upstream catalog migration in progress; no dedicated English adapter unless actually integrated |
 
 The percentages are internal, provisional reference estimates from the Italian project (adapters, stress tests and actual play); they have not been independently established for RoleVow. They are not measured English rules coverage, a probability of fun, a probability of a correct ruling, or guarantee eligibility.
@@ -53,3 +56,5 @@ Only this document maintains the numeric support matrix. README, router, Player/
 ## Additional candidate routing
 
 Family & Mixed Age is an optional post-system overlay, not a ruleset. See [catalog](CATALOGO-GDR.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md). The upstream historical estimates are 85/65/65; other playable profiles may receive a conventional 65% only after actual technical and rights gates, explicit release approval, usable minimum state and verified fallback. Assisted profiles say table assistance/facilitation, not a solo percentage. Conditional profiles with missing prerequisite name that missing data. No independent English measurement inferred from upstream figures.
+
+For Dread, Ten Candles and Alice Is Missing, show the assistance/facilitation mode rather than a numeric support score. Require the actual group and relevant physical materials or external channels; never claim official solo play. Use only the selected adapter and quickstart, plus EMP if pertinent.
