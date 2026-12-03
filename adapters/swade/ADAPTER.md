@@ -14,8 +14,10 @@ Load exclusively after gate. Keep system, edition, mode, character and Core stat
 
 ## Specific procedures
 
-Do not insert, request, upload, summarize, process or reconstruct content from Pinnacle publications in an external AI. Lawful ownership does not change this limit. For official SWADE, receive only permitted original session data and outcomes adjudicated by the table; support organization, pacing and original scenes without RAW adjudication or deriving from the book. For autonomous pulp play propose Pulp Adventure with Exploding Dice, original rules and distinct name, only when its English profile is available. Exploding dice are a generic mathematical procedure; they do not imply SWADE licensing. Never activate the alternative without explicit choice.
+Do not insert, request, upload, summarize, process or reconstruct content from Pinnacle publications in an external AI. Lawful ownership does not change this limit. For official SWADE, receive only permitted original session data and outcomes adjudicated by the table; support organization, pacing and original scenes without RAW adjudication or deriving from the book. For autonomous pulp play propose Pulp Adventure with Exploding Dice, original rules and distinct name. Exploding dice are a generic mathematical procedure; they do not imply SWADE licensing. Never activate the alternative without explicit choice.
 
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+Original alternative, only by explicit selection: [Pulp Adventure with Exploding Dice](../avventura-pulp-esplosiva/ADAPTER.md). Never substitute silently.

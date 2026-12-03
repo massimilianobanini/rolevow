@@ -14,8 +14,10 @@ Load exclusively after gate. Keep system, edition, mode, character and Core stat
 
 ## Specific procedures
 
-For official play the table handles playbooks, moves and procedures through permitted sources; receive only permitted session facts and outcomes. Do not reproduce move text, playbooks, scenarios or catalogs. Offer Passion and Betrayal as an original telenovela with desires, secrets, relationships, degrees of success and twists only when its English profile is available. It is a distinct game, not Pasión RAW. Preserve authority of protagonists and consenting audience; never turn a suggestion into a forced action. If chosen, use the original alternative file; no automatic conversion of official state.
+For official play the table handles playbooks, moves and procedures through permitted sources; receive only permitted session facts and outcomes. Do not reproduce move text, playbooks, scenarios or catalogs. Offer Passion and Betrayal as an original telenovela with desires, secrets, relationships, degrees of success and twists. It is a distinct game, not Pasión RAW. Preserve authority of protagonists and consenting audience; never turn a suggestion into a forced action. If chosen, use the original alternative file; no automatic conversion of official state.
 
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+Original alternative, only by explicit selection: [Passion and Betrayal](../passione-e-tradimenti/ADAPTER.md). Never substitute silently.
