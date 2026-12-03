@@ -26,6 +26,10 @@ If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply i
 
 The Negative Price Ultra-Guarantee expresses the operator’s commitment to genuine user satisfaction through a symbolic €1 net reputational indemnity, subject to its conditions. **ACTIVE — launched 19 November 2026 (Europe/Rome).** If you have genuinely used RoleVow, [leave feedback or request the symbolic indemnity](https://docs.google.com/forms/d/e/1FAIpQLSdBBYqPZkuFF0t1OeLhqHa8k2UKefT0HbHWXGabX4KDjyJuGw/viewform). Eligible requests are manually reviewed under the [terms](guarantee/TERMS.md) and [privacy notice](guarantee/PRIVACY.md): €20 monthly / €100 lifetime all-in limits, one indemnity per person across both programmes. The private payout register is not published. Only fictional inputs belong in the [guarantee sandbox](guarantee/README.md); never post personal data to GitHub.
 
+## Reports and complaints
+
+[Submit a report or complaint](https://docs.google.com/forms/d/e/1FAIpQLSe_IjjoMdkJhVyXAFBuD7g5Kn69WiAX2LRiKpVYRXy61KkseA/viewform) about content, functionality, terms, copyright, licences, attribution, trademarks, privacy or the Ultra-Guarantee. This is separate from the feedback and indemnity form. Read [reporting guidance](REPORTING-AND-COMPLAINTS.md) and [privacy information](PRIVACY.md). Do not submit payment details or unnecessary personal data.
+
 See [STRESS-TEST.md](STRESS-TEST.md), [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md), [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [PRIVACY.md](PRIVACY.md). ChatGPT is a separate service with its own limits.
 
 Source baseline: Divertoscopio `41e1e350d3ec72e64dc04a8818a608ddf0d9b4c0` (editorial sync). Provisional upstream support estimates are identified separately from independent English validation in [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md).

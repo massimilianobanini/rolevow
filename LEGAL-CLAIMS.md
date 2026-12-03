@@ -4,7 +4,7 @@ RoleVow is a free, independent, open-source project and the English edition of D
 
 ## For visitors
 
-If you identify a specific concern, write to the [project contact in the privacy notice](PRIVACY.md). Where possible, identify the affected link or file, the issue and the applicable licence or right. Do not send payment details, personal documents, private chats, copyrighted manuals or unnecessary information about others to public issues.
+If you identify a specific concern, use the [official English reports and complaints form](https://docs.google.com/forms/d/e/1FAIpQLSe_IjjoMdkJhVyXAFBuD7g5Kn69WiAX2LRiKpVYRXy61KkseA/viewform) or write to the [project contact in the privacy notice](PRIVACY.md). Where possible, identify the affected link or file, the issue and the applicable licence or right. Do not send payment details, personal documents, private chats, copyrighted manuals or unnecessary information about others to public issues.
 
 A report is neither automatically substantiated nor automatically unfounded. Specific reports are checked against the relevant material, ownership, source and version. Material or specialist questions are escalated to a qualified professional. Evidence must not be deleted to conceal a dispute.
 
