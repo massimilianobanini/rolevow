@@ -13,4 +13,4 @@ Operator decisions recorded 3 December 2026. Candidate [terms](TERMS-1.1-CANDIDA
 
 ## Complaints form
 
-Drive metadata confirms link-reader access and a private response spreadsheet on 3 December 2026. The spreadsheet was created with Italian headers, so English field deployment has not been verified. No complete synthetic submission or email delivery was observed. Do not add a respondent URL to public navigation until actual English fields, responder access, private sheet connection and notification delivery are verified.
+Separate English reporting form deployed and tested on 3 December 2026: the operator's test submission was recorded at 12:47:09 Europe/Rome and the Apps Script notification arrived at 12:47:10. Drive metadata confirms public reader access to the form and private response spreadsheet. This proves the reporting path, not the monetary guarantee backend. Anonymous signed-out access was not independently exercised. The public respondent link is staged in the candidate; no private URLs or response contents are published.

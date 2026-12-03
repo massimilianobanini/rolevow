@@ -162,6 +162,7 @@ class TechnicalIntegrityTests(unittest.TestCase):
         self.assertIn('No payment is automatic',feedback)
 
     def test_31_only_authorized_english_form_no_italian_payment_urls(self):
+        report_form = "https://docs.google.com/forms/d/e/1FAIpQLSe_IjjoMdkJhVyXAFBuD7g5Kn69WiAX2LRiKpVYRXy61KkseA/viewform"
         italian_form_id = '1FAIpQLSc1JT6yfYhYokvZ2b1DKNeqKExl9PLGa2aMSMJGS_-XCs7ibg'
         for p in ROOT.rglob('*.md'):
             if 'PRIVATE_QA' in p.parts:
@@ -170,7 +171,7 @@ class TechnicalIntegrityTests(unittest.TestCase):
             self.assertNotIn(italian_form_id,content,p.name)
             links = re.findall(r'https?://docs\.google\.com/forms/[^\s\)\]<>\"]+',content)
             for link in links:
-                self.assertEqual(link.rstrip('.,;'), ROLEVOW_FORM, p.name)
+                self.assertIn(link.rstrip('.,;'), (ROLEVOW_FORM, report_form), p.name)
 
     def test_32_no_private_drive_links(self):
         for p in ROOT.rglob('*.md'):

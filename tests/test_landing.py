@@ -54,8 +54,11 @@ class LandingScaffoldTests(unittest.TestCase):
         self.assertIn('navigator.clipboard.writeText',JS)
 
     def test_48_no_leaked_form_or_private_drive(self):
-        for t in ('docs.google.com/forms','docs.google.com/document/d/','drive.google.com/file/d/','1FAIpQL'):
-            self.assertNotIn(t,HTML+JS)
+        report_form = "https://docs.google.com/forms/d/e/1FAIpQLSe_IjjoMdkJhVyXAFBuD7g5Kn69WiAX2LRiKpVYRXy61KkseA/viewform"
+        self.assertEqual(HTML.count(report_form), 1)
+        self.assertNotIn(report_form, JS)
+        for t in ('docs.google.com/forms','docs.google.com/document/d/','docs.google.com/spreadsheets/','drive.google.com/file/d/','1FAIpQL','forms.gle/'):
+            self.assertNotIn(t, HTML.replace(report_form, '')+JS)
 
     def test_49_only_approved_visual_hammer_images(self):
         images=SITE.find_all('img')
