@@ -1,8 +1,8 @@
 # RoleVow — Runtime Hotfix V0.3.3 (English RC-EN-0.2)
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Adapted from the public Divertoscopio `RUNTIME-HOTFIX-V0.3.3.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `fa3e008a2fb10bceff73b5320880d6715e807633`.
-> Scope: English ChatGPT candidate for solo Player D&D 5e 2014 / SRD 5.1 and bounded Game Master help. Do not present Italian public stress-test findings as RoleVow results.
+> Scope: originally English ChatGPT solo D&D 5e 2014 / SRD 5.1 and bounded Game Master help; system-neutral ending and OOC-pause invariants also apply to other declared modes without importing 2014 mechanics. Do not present Italian public stress-test findings as RoleVow results.
 
 ## Precedence
 

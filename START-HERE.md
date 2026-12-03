@@ -1,6 +1,6 @@
 # RoleVow — START HERE
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > English adaptation of Divertoscopio `START-HERE.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `1c542e908b98407e68d29ef6419e0e15e499d1af`. Review against the complete Italian source before requesting publication.
 
 **RoleVow is not a new tabletop RPG ruleset.** It is an AI-assisted tool for starting, playing, preparing and continuing games using existing tabletop RPG systems. The expanded test candidate targets **ChatGPT**, **Solo and one-host Hosted Group**, D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0), plus Game Master assistance. All remain NOT INDEPENDENTLY ENGLISH GAMEPLAY VALIDATED.
@@ -158,7 +158,7 @@ Show the one-time system support notice in the same text-only callout once the s
 - **Mausritter (SRD / base):** `adapters/mausritter/ADAPTER.md` and selected quickstart; experimental play within local licence and declared profile only.
 - **Not the End (Original Italian / HexSys, local NC-SA):** `adapters/not-the-end/ADAPTER.md` and selected quickstart; experimental play within local licence and declared profile only.
 - **The Yellow King (QuickShock GUMSHOE SRD v3):** `adapters/yellow-king-rpg/ADAPTER.md` and selected quickstart; experimental play within local licence and declared profile only.
-- **Alternative system/discovery:** consult `SYSTEM-QUICKSTARTS.md` and `CATALOGO-GDR.md` selectively before PLAY; a selected name alone is not blanket delegation. One system-specific screen only when needed. Unported/unknown systems use P0-13 Unknown System Discovery; no claimed adapter, precision or percentage. Do not load geometry or the complete runtime merely to show the profile screen.
+- **Alternative system/discovery:** consult `SYSTEM-QUICKSTARTS.md` and `CATALOGO-GDR.md` selectively before PLAY; a selected name alone is not blanket delegation. One system-specific screen only when needed. Only genuinely unknown or unavailable systems use P0-13 Unknown System Discovery; no claimed adapter, precision or percentage. Do not load geometry or the complete runtime merely to show the profile screen.
 - **Hosted group:** use `multiplayer/HOSTED-PLAY.md` on demand; preserve separate PC owners, knowledge, dice sources and spotlight. One ChatGPT host relays inputs; no shared synchronous multi-account room.
 - **System-support metrics:** use the provisional upstream reference estimates explicitly authorized in `SYSTEM-SUPPORT.md` and distinguish them from independent English validation, which is not evaluated. For other systems or inaccessible estimates, say **Not evaluated**; never fabricate a score.
 - **Character sheets:** attributes and resources come from the *active system's* adapter, not universal 5E-shaped CORE fields. Missing is not zero. No cross-system conversions without explicit rules.

@@ -1,10 +1,10 @@
 # RoleVow
 
-**The first Simple Tabletop RPG Tool, with the Negative Price Ultra-Guarantee.**
+**Positioning: the first Simple Tabletop RPG Tool, with the Negative Price Ultra-Guarantee.** The worldwide-priority wording is a positioning statement, not an independently verified market claim.
 
 **Play your role, now it's your roll. Our vow? To make you say wow.**
 
-> **Status: Pre-release — RC-EN-0.9 public technical playtest.** The source is available for controlled tests; it is not yet ready for public use as a validated product.
+> **Status: Pre-release — V0.5.1 public technical playtest.** The source is available for controlled tests; it is not yet ready for public use as a validated product.
 
 RoleVow is the English-language edition of [Divertoscopio](https://github.com/massimilianobanini/divertoscopio), an AI-assisted tool for existing tabletop RPGs, not a new ruleset. No independent English human actual-play results are claimed.
 
@@ -20,7 +20,7 @@ https://github.com/massimilianobanini/rolevow
 Let's begin.
 ```
 
-If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The parity candidate includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Create my own RPG for the Design Lab. The latter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
+If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The public technical playtest includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Create my own RPG for the Design Lab. The Daggerheart adapter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
 
 ## Negative Price Ultra-Guarantee
 
@@ -32,4 +32,4 @@ The Negative Price Ultra-Guarantee expresses the operator’s commitment to genu
 
 See [STRESS-TEST.md](STRESS-TEST.md), [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md), [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [PRIVACY.md](PRIVACY.md). ChatGPT is a separate service with its own limits.
 
-Source baseline: Divertoscopio `41e1e350d3ec72e64dc04a8818a608ddf0d9b4c0` (editorial sync). Provisional upstream support estimates are identified separately from independent English validation in [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md).
+Current public parity source: Divertoscopio `6e99a0c1b1680f2e65de934dc3cdc237a27ada51` (V0.5); earlier editorial provenance `41e1e350d3ec72e64dc04a8818a608ddf0d9b4c0` remains historical. Provisional upstream support estimates are identified separately from independent English validation in [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md).

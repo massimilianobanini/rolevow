@@ -1,6 +1,6 @@
-# RoleVow — Known limitations and readiness (English RC-EN-0.2)
+# RoleVow — Known limitations and readiness (V0.5.1)
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Scoped adaptation of Divertoscopio `KNOWN-LIMITATIONS.md`, public commit `08814049a1d655d7ac31028b28239a67b08fe7cf`. Italian test evidence cannot be reused as proof that RoleVow works in English.
 
 ## Current status: PUBLIC TECHNICAL TEST, NOT VALIDATED
@@ -9,10 +9,10 @@ The complete English test candidate is published for controlled technical playte
 
 ## At a glance
 
-| Area | Scope of the first proposed English candidate | Evidence/status |
+| Area | Current public technical scope | Evidence/status |
 |---|---|---|
 | Platform | ChatGPT text conversations | **Planned; English runtime not deployed or tested end-to-end** |
-| Player route | Solo or one-host Hosted Group, D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 or Daggerheart™ (unofficial experimental adapter, SRD 2.0) | **Draft implementation only; NOT VALIDATED** |
+| Player route | 33 scoped profiles with play, conditional or table-assistance mode; prominent D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0); one-host group only where appropriate | **Draft implementation only; NOT VALIDATED** |
 | Game Master route | Bounded quick improvisation, prep help, published-adventure assistance where sources are available | **Draft; NOT VALIDATED in live English sessions** |
 | D&D 2024/SRD 5.2.1 | Private edition-specific adapter prepared | **NOT ENGLISH GAMEPLAY VALIDATED** |
 | Daggerheart/SRD 2.0 | Unofficial experimental adapter | **NOT ENGLISH GAMEPLAY VALIDATED** |
@@ -39,7 +39,7 @@ The design objective is more enjoyable play with less unnecessary friction; *fun
 
 ## 3. Game Master assistance
 
-The six-intention Game Master menu includes an urgent **FAST LIVE** output contract: usually 50–100 words for a single issue, or 120–250 for a more involved unexpected location. These are guidance for the *shape of the answer*, not guaranteed response latency or usability. Rule disputes, real-person safety concerns and legal-source questions may require slower, verified handling. The English Master toolbox and pattern index are **included in this test candidate as condensed drafts**; independent source-parity and usability reviews remain OPEN before they can be described as validated. The optional Italian educational Master PDF is not an English-language deliverable.
+The seven-intention Game Master menu includes an urgent **FAST LIVE** output contract: usually 50–100 words for a single issue, or 120–250 for a more involved unexpected location. These are guidance for the *shape of the answer*, not guaranteed response latency or usability. Rule disputes, real-person safety concerns and legal-source questions may require slower, verified handling. The English Master toolbox and pattern index are **included in this test candidate as condensed drafts**; independent source-parity and usability reviews remain OPEN before they can be described as validated. The optional Italian educational Master PDF is not an English-language deliverable. The Design Lab (option 6) is a public technical prototype path, not independently validated.
 
 If asked to improve a published adventure, distinguish the official reference (when actually read), existing campaign canon, secondary player reports, a model's inference and original suggestions. Do not promise exact room-by-room reproduction without the pertinent lawful source.
 
@@ -83,3 +83,7 @@ The RoleVow English programme is **ACTIVE since 19 November 2026 (Europe/Rome)**
 ## 10. Risk-ranked deployment gate
 
 **NO-GO** if any mandatory runtime/adapter file is inaccessible, a core safety/ownership invariant is contradicted, an SRD attribution is missing, a real-world privacy flow is undocumented, or a public claim overstates the evidence. Version and release gates A–H must pass on the exact candidate, followed by the owner's **“SÌ, PUBBLICA”** authorization. The public test candidate is not a validated product launch.
+
+## V0.5.1 consolidation scope
+
+All 33 quickstarts are available as experimental entry paths, not as evidence of full system emulation. [Catalog](CATALOGO-GDR.md), [support matrix](SYSTEM-SUPPORT.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md) govern actual modes. The optional PEE and integrity modules load only after gate and real need. Brancalonia's indexed original culture and the Master PDF remain partly or wholly Italian; no complete localization, rules fidelity or legal approval is asserted. The candidate 1.1 financial policy is not active. The actual published [terms](guarantee/TERMS.md) remain unchanged.

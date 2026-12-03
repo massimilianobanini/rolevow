@@ -1,9 +1,9 @@
 # RoleVow — System support and evidence status
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Single source of truth for RoleVow player-facing support estimates. The provisional reference values below are authorized for display, inherited from the [Divertoscopio support matrix](https://github.com/massimilianobanini/divertoscopio/blob/main/SYSTEM-SUPPORT.md) pinned at commit `6e99a0c1b1680f2e65de934dc3cdc237a27ada51` (3 December 2026), not derived from English-language measurements.
 
-## Current English system matrix — 3 December 2026 (candidate)
+## Current English system matrix — 3 December 2026 (public technical playtest)
 
 | System / edition | Provisional upstream support estimate | Independent English validation | State |
 |---|---:|---|---|
@@ -62,7 +62,7 @@ The percentages are internal, provisional reference estimates from the Italian p
 >
 > *Independent English gameplay validation: not yet evaluated. This is not a guarantee of rules accuracy or enjoyment.*
 
-For systems with no estimate:
+For table-assistance profiles, state **Table assistance**, not an autonomous-play percentage. For conditional profiles state **Conditional play / assistance**, name the missing prerequisite if any, and do not imply an available official engine. For playable profiles without an authorized estimate or genuinely unknown systems:
 
 > **Game Master → Player (OOC)**
 >

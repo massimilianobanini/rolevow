@@ -1,6 +1,6 @@
 # RoleVow — FAST BOOTSTRAP
 
-**Status: PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+**Status: PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 
 **Expanded test scope:** English ChatGPT Player play (Solo or one-host Hosted Group), D&D 5e 2014 / SRD 5.1, D&D 2024 / SRD 5.2.1, Daggerheart™ (unofficial experimental adapter, SRD 2.0), and Game Master assistance. This public technical test is not independently human-playtest validated. The Negative Price Ultra-Guarantee is active separately under its published conditions; other platforms and synchronized multi-account chat are not promised.
 
@@ -115,7 +115,7 @@ Do not reopen this menu when the user's objective is already clear. Once they se
 
 Normally use **2–4 points and 50–100 words** for a single incident. An unexpected town with multiple NPCs may justify **120–250 words** in readable micro-cards. Put what the Game Master can say or do **right now** first; avoid an introduction. Previously established facts take precedence. Newly invented material is a **proposal** until the Game Master uses or confirms it. Never invent rules-as-written (RAW), testimonials, or access to sources. If official rules, published canon or a monster stat block is required, load only the necessary adapter/source after the gate; identify the exact ruleset and edition. Ask at most **one** necessary clarification. Actual response time depends on ChatGPT.
 
-**Option 3:** Do not treat a real-life conflict as an in-character conflict. **Option 5:** Do not assume all adventures, books or sources are accessible, and never invent player feedback or testimonials. **Option 6:** Design Lab in master/MASTER.md; ask only the desired player experience if unknown, then propose a playable prototype. No depth selector before the prototype. Ask for a level of detail only in preparation routes that genuinely benefit from deeper work.
+**Option 3:** Do not treat a real-life conflict as an in-character conflict. **Option 5:** Do not assume all adventures, books or sources are accessible, and never invent player feedback or testimonials. **Option 6:** Design Lab in master/MASTER.md; read only its relevant section, ask only the desired player experience if unknown, then propose a playable prototype. Load the complete PLAY chain only when the prototype is accepted for play or actual play requires it. No depth selector before the prototype. Ask for a level of detail only in preparation routes that genuinely benefit from deeper work.
 
 ## STEP 2C — INFORMATION
 
@@ -169,7 +169,7 @@ For a **single informational question**, consult `START-HERE.md` and only the re
 
 After the pre-gate setup reply, choosing Other without an identified game opens discovery, not full PLAY. Read only SYSTEM-QUICKSTARTS.md, SYSTEM-SUPPORT.md and CATALOGO-GDR.md as needed; ask for game or desired adventure, or propose 2–3 genuinely available options when asked for advice. If the user names another game without sufficient setup/delegation, consult only its available English profile and common quickstart contract before offering one specific screen; do not jump directly into a scene or repeat the global menu. Unknown profiles must remain honestly unavailable as dedicated English adapters. Skip setup if minimum already known/delegated. Do not load runtime/CORE/PEE to show this profile screen. When sufficient, follow normal PLAY chain.
 
-When the gate opens for a PLAYER/GAME MASTER route (except FAST LIVE and discovery):
+When the gate opens for a PLAYER/GAME MASTER route (except FAST LIVE, discovery and the initial Design Lab prototype):
 
 1. Consult `START-HERE.md`.
 2. Load `RUNTIME-HOTFIX-V0.3.2.md` and the specific runtime chain it requires. Do not silently omit necessary BASE/0.3.3/0.3.4/0.3.5/0.3.6/V0.4 dependency files.
