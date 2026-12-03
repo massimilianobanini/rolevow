@@ -4,7 +4,7 @@ import hashlib
 import json
 
 
-def require(ok, message='stato o richiesta non validi'):
+def require(ok, message='invalid state or request'):
     if not ok:
         raise ValueError(message)
 
@@ -60,7 +60,7 @@ class Journal:
         return len(self._events)
 
     def commit(self, event, *, authorized=False):
-        require(authorized is True, 'serve una decisione autorizzata')
+        require(authorized is True, 'an authorized decision is required')
         require(isinstance(event, dict) and set(event) == {'id', 'base', 'kind', 'actor', 'owner', 'reason', 'changes'})
         require(word(event['id']) and number(event['base']) and word(event['reason']))
         require(event['kind'] in ('action', 'adjudication', 'correction'))
@@ -68,14 +68,14 @@ class Journal:
         eid, fingerprint = event['id'], digest(event)
         if eid in self._receipts:
             old, rev = self._receipts[eid]
-            require(old == fingerprint, 'ID gia usato per una richiesta diversa')
+            require(old == fingerprint, 'ID already used for a different request')
             return {'revision': rev, 'duplicate': True}
-        require(event['base'] == self.revision, 'revisione superata')
+        require(event['base'] == self.revision, 'stale revision')
         trial = copy.deepcopy(self._state)
         actor, owner = event['actor'], event['owner']
         if event['kind'] == 'action':
             require(isinstance(actor, str) and actor in trial['actors'] and trial['actors'][actor]['owner'] == owner)
-            require(trial['turn'] is None or trial['turn'] == actor, 'non e il turno del personaggio')
+            require(trial['turn'] is None or trial['turn'] == actor, 'it is not this character\'s turn')
         else:
             require(actor is None and owner is None)
         for change in event['changes']:
@@ -85,11 +85,11 @@ class Journal:
                 require(set(change) == {'op', 'actor', 'key', 'delta'})
                 a, k, d = change['actor'], change['key'], change['delta']
                 require(isinstance(a, str) and a in trial['actors'] and isinstance(k, str))
-                require(event['kind'] != 'action' or a == actor, 'risorsa di altro personaggio: serve adjudication')
+                require(event['kind'] != 'action' or a == actor, 'another character\'s resource requires adjudication')
                 resources = trial['actors'][a]['resources']
                 require(k in resources and type(d) is int and abs(d) <= 10**12)
                 r = resources[k]
-                require(0 <= r['value'] + d <= r['max'], 'risorsa insufficiente o oltre il massimo')
+                require(0 <= r['value'] + d <= r['max'], 'resource insufficient or above maximum')
                 r['value'] += d
             elif op == 'fact':
                 require(event['kind'] != 'action' and set(change) == {'op', 'key', 'text', 'audience'})
@@ -102,14 +102,14 @@ class Journal:
                 require(a is None or isinstance(a, str) and a in trial['actors'])
                 trial['turn'] = a
             else:
-                raise ValueError('modifica non supportata')
+                raise ValueError('unsupported change')
         self._state = trial
         self._events.append(copy.deepcopy(event))
         self._receipts[eid] = (fingerprint, self.revision)
         return {'revision': self.revision, 'duplicate': False}
 
     def player_view(self, owner):
-        require(isinstance(owner, str) and owner in self._owners, 'destinatario non valido')
+        require(isinstance(owner, str) and owner in self._owners, 'invalid recipient')
         s = self._state
         owned = {k: {'label': a['label'], 'resources': copy.deepcopy(a['resources'])}
                  for k, a in s['actors'].items() if a['owner'] == owner}
@@ -126,11 +126,11 @@ class Journal:
     def restore(cls, snapshot):
         require(isinstance(snapshot, dict) and set(snapshot) == {'data', 'checksum'})
         d = snapshot['data']
-        require(digest(d) == snapshot['checksum'], 'salvataggio alterato o incompleto')
+        require(digest(d) == snapshot['checksum'], 'snapshot altered or incomplete')
         require(isinstance(d, dict) and set(d) == {'schema', 'initial', 'events'} and type(d['schema']) is int and d['schema'] == 1)
         require(isinstance(d['initial'], dict) and set(d['initial']) == {'campaign', 'system', 'actors', 'facts', 'turn'})
         require(isinstance(d['events'], list))
         j = cls(**d['initial'])
         for event in d['events']:
-            require(not j.commit(event, authorized=True)['duplicate'], 'evento duplicato nel salvataggio')
+            require(not j.commit(event, authorized=True)['duplicate'], 'duplicate event in snapshot')
         return j
