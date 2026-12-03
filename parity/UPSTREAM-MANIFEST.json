@@ -32,7 +32,7 @@
       "source": "BOOTSTRAP.md",
       "source_blob": "d084a65fc0094d30626a944a762fd29278f1fc34",
       "target": "BOOTSTRAP.md",
-      "status": "existing-review-required"
+      "status": "partial-optional-module-routing-staged"
     },
     {
       "source": "BRAND-POSITIONING.md",
@@ -1616,7 +1616,7 @@
       "source": "core/CORE.md",
       "source_blob": "06c51bd0e768daf4234dece7aa631137de9bbff8",
       "target": "core/CORE.md",
-      "status": "existing-review-required"
+      "status": "partial-optional-module-routing-staged"
     },
     {
       "source": "feedback/FEEDBACK-AND-METRICS.md",
@@ -1670,7 +1670,7 @@
       "source": "modules/EMP.md",
       "source_blob": "acc26af014b251ad412f55e9adbf99b78634543d",
       "target": "modules/EMP.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "modules/INTEGRITA.md",
@@ -1682,7 +1682,7 @@
       "source": "modules/PEE.md",
       "source_blob": "bddc520e0ff8fbfbe64914f71b1582c5434cc1dd",
       "target": "modules/PEE.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "modules/integrita/engine.py",
@@ -1694,457 +1694,457 @@
       "source": "modules/pee/pee.py",
       "source_blob": "159bd0f2362b5cef9830f25046f4db529693b18a",
       "target": "modules/pee/pee.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/CONTRATTO.md",
       "source_blob": "46828af6c7dc9af2385b91e0295fbbefe6d70c8e",
       "target": "modules/pee_v04d/CONTRATTO.md",
-      "status": "pending"
+      "status": "english-staged-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/__init__.py",
       "source_blob": "33b48ef98555f44850574e21ac3357be99efe4a3",
       "target": "modules/pee_v04d/pee/__init__.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/action_budget.py",
       "source_blob": "75a4601d31bd0524911f0961ca124d600421cf9e",
       "target": "modules/pee_v04d/pee/action_budget.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/actors.py",
       "source_blob": "a5526547f5277b1d9040d82f1186ab4f02c78756",
       "target": "modules/pee_v04d/pee/actors.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/adapter_tactical_profiles.py",
       "source_blob": "2b782783ff89a03cede26b642cb88dd3792afe38",
       "target": "modules/pee_v04d/pee/adapter_tactical_profiles.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/altitude_engine.py",
       "source_blob": "07840bb0135e4b6afc1d1d73e1f2bc1069be23c4",
       "target": "modules/pee_v04d/pee/altitude_engine.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/altitude_renderer.py",
       "source_blob": "64475d3e5bdc3565b40670de5e6442fb4555e00b",
       "target": "modules/pee_v04d/pee/altitude_renderer.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/area_effect.py",
       "source_blob": "edeb50e8e72d3cbe82d3a9d784eeeadbbe52b90f",
       "target": "modules/pee_v04d/pee/area_effect.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/attack_geometry.py",
       "source_blob": "8b28c629175fb75b1d3f6d619deb2cd957495da9",
       "target": "modules/pee_v04d/pee/attack_geometry.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/audit.py",
       "source_blob": "7a60b6a889081d3193d9964c2a09bd7ba59d58a2",
       "target": "modules/pee_v04d/pee/audit.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/collision.py",
       "source_blob": "35f73360e4f8b3351b21b973abc2640280e7ee60",
       "target": "modules/pee_v04d/pee/collision.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/combat_flow.py",
       "source_blob": "4cfc7e9a433eb5d7632dacccbc1f6aa99d8f2666",
       "target": "modules/pee_v04d/pee/combat_flow.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/combat_geometry.py",
       "source_blob": "609906e41f15c73fad0c14320f13da5babbfbe10",
       "target": "modules/pee_v04d/pee/combat_geometry.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/combat_session.py",
       "source_blob": "91ba87cbf101081864e891387035c336aed790c5",
       "target": "modules/pee_v04d/pee/combat_session.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/content.py",
       "source_blob": "66503ad2bb00938051e21cd21304ac4174c8876e",
       "target": "modules/pee_v04d/pee/content.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/coupled_movement.py",
       "source_blob": "2ef10ac5acb4096dc1d71aac9814ada4fe4b1cab",
       "target": "modules/pee_v04d/pee/coupled_movement.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/cover_preview.py",
       "source_blob": "af89099b3404e05d6e9a5925aebd1f81096a6e30",
       "target": "modules/pee_v04d/pee/cover_preview.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/creature_cover.py",
       "source_blob": "d668181dff9f88e439c5a58b405b4c430b33be5a",
       "target": "modules/pee_v04d/pee/creature_cover.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/cutover.py",
       "source_blob": "72ce63ecec1b3ec108ae6f269224e5c1e5ba7bf7",
       "target": "modules/pee_v04d/pee/cutover.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/distance_units.py",
       "source_blob": "3fcd7b237edd78cb0565f1b4b83bccb72f6d0d65",
       "target": "modules/pee_v04d/pee/distance_units.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/dynamic_lighting.py",
       "source_blob": "e259d30e7c012869dc70f6fa108f9dd58f3ec2f3",
       "target": "modules/pee_v04d/pee/dynamic_lighting.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/effect_geometry.py",
       "source_blob": "967daa17ea1a021f190d074a3e141e460d5560f8",
       "target": "modules/pee_v04d/pee/effect_geometry.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/effect_intersection.py",
       "source_blob": "9bbe44052bfd99c69e319a770a64760a33cb5a0f",
       "target": "modules/pee_v04d/pee/effect_intersection.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/effect_preview.py",
       "source_blob": "fefcdba2aa38eebaf701450d43dd9438d1741279",
       "target": "modules/pee_v04d/pee/effect_preview.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/effect_propagation.py",
       "source_blob": "4909d50cd2fc20b197f7a02c7ffdbc8372ba1993",
       "target": "modules/pee_v04d/pee/effect_propagation.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/effect_renderer.py",
       "source_blob": "bf97d8a9fba6f59813db91f65d477f9a5c4f7c22",
       "target": "modules/pee_v04d/pee/effect_renderer.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/effect_shapes.py",
       "source_blob": "7c2ac16885d29538a90696f7521f0ed7fb2284ac",
       "target": "modules/pee_v04d/pee/effect_shapes.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/elevation.py",
       "source_blob": "8da963e460648358aad140545aa3af30ed57437a",
       "target": "modules/pee_v04d/pee/elevation.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/engine.py",
       "source_blob": "1eaaa7a2b1ab1c9c71724c43539677eb8afa98b8",
       "target": "modules/pee_v04d/pee/engine.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/environment.py",
       "source_blob": "8c5340afed35809f78a41627bc1aaf11cff06c5f",
       "target": "modules/pee_v04d/pee/environment.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/environment_features.py",
       "source_blob": "463153c07938fb34537d7ed1ee4c1b6dfdd82fc4",
       "target": "modules/pee_v04d/pee/environment_features.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/environment_symbols.py",
       "source_blob": "34159c08c0c56b0ab353d1c3a374b6b02aea8101",
       "target": "modules/pee_v04d/pee/environment_symbols.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/feature_catalog.py",
       "source_blob": "ef2a86bd0813d0ca7db9c76bb55ad9d19e77f774",
       "target": "modules/pee_v04d/pee/feature_catalog.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/fog_of_war.py",
       "source_blob": "f12e61faf7c2b6c855efc0ace7b6ae09b44f3c2e",
       "target": "modules/pee_v04d/pee/fog_of_war.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/fog_renderer.py",
       "source_blob": "f42c070dcd18cdda54ec709077628da9ad671a6c",
       "target": "modules/pee_v04d/pee/fog_renderer.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/geometry_math.py",
       "source_blob": "3b544f0ce173207b5fff6f55b45f97cf396c4e3d",
       "target": "modules/pee_v04d/pee/geometry_math.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/grid_profiles.py",
       "source_blob": "335f5453a2d50befe2eff48b04ce5b41c432aa60",
       "target": "modules/pee_v04d/pee/grid_profiles.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/keys.py",
       "source_blob": "13b1ebc5f514e11a2cc30338b9d69bc94071d5e3",
       "target": "modules/pee_v04d/pee/keys.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/known_combat_geometry.py",
       "source_blob": "504bd49315c01dad6b0275a359d8e508929a1b66",
       "target": "modules/pee_v04d/pee/known_combat_geometry.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/known_route.py",
       "source_blob": "8b6643b1f1e61723a233ff69e786b875e153d8c1",
       "target": "modules/pee_v04d/pee/known_route.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/layout_variations.py",
       "source_blob": "a4d7b1f354ae76bec96bf45fce5e09db90927a8d",
       "target": "modules/pee_v04d/pee/layout_variations.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/legacy.py",
       "source_blob": "159bd0f2362b5cef9830f25046f4db529693b18a",
       "target": "modules/pee_v04d/pee/legacy.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/line_of_sight.py",
       "source_blob": "a47398c7e0a19939a404346e551823f58687b07a",
       "target": "modules/pee_v04d/pee/line_of_sight.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/markers.py",
       "source_blob": "665fbc194bd411f0cc25f8208a5198d5acb36923",
       "target": "modules/pee_v04d/pee/markers.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/mechanisms.py",
       "source_blob": "2876c6730e3bf2e270285fd14bc5cdb4c5b228c2",
       "target": "modules/pee_v04d/pee/mechanisms.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/multi_floor.py",
       "source_blob": "d74b6b1feac9b516164a73308ce96ba31ef7c867",
       "target": "modules/pee_v04d/pee/multi_floor.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/neutral_export.py",
       "source_blob": "3b257a6b7f8e3a6fa1c93091a81357858b850147",
       "target": "modules/pee_v04d/pee/neutral_export.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/observation_cleanup.py",
       "source_blob": "faf160eafba3178a2dd637dad494913e05f18d34",
       "target": "modules/pee_v04d/pee/observation_cleanup.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/persistent_effects.py",
       "source_blob": "9c4c10896bc4c67144332f5ab515d714bb9f6468",
       "target": "modules/pee_v04d/pee/persistent_effects.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/player_engine.py",
       "source_blob": "33ac26d23fcd32543d5fe0f930bd525a261e7521",
       "target": "modules/pee_v04d/pee/player_engine.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/player_html.py",
       "source_blob": "18738bf4d8cf5f5f995f0e07bf6267571a7e451c",
       "target": "modules/pee_v04d/pee/player_html.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/player_path.py",
       "source_blob": "b5928c390768b2bab36d2ccaa701aa454dbe2ac5",
       "target": "modules/pee_v04d/pee/player_path.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/player_renderer.py",
       "source_blob": "a70714d71efb489487490eff77776e200113c9de",
       "target": "modules/pee_v04d/pee/player_renderer.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/player_view.py",
       "source_blob": "e51be084a0bf787aeae787aba0589a90d49a9bbd",
       "target": "modules/pee_v04d/pee/player_view.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/player_visibility.py",
       "source_blob": "875ee68590dfc99e16e8d23acf080737f08a86c0",
       "target": "modules/pee_v04d/pee/player_visibility.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/portals.py",
       "source_blob": "d3962d73dbdb9c44fd6dcab19ff50333f9d05d91",
       "target": "modules/pee_v04d/pee/portals.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/positions.py",
       "source_blob": "9a442895a25100479b15ac8d8e7b5e3340e40f71",
       "target": "modules/pee_v04d/pee/positions.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/ray_geometry.py",
       "source_blob": "91eee20d2e7a44b49967f4dcbba03ae77e880c31",
       "target": "modules/pee_v04d/pee/ray_geometry.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/renderer.py",
       "source_blob": "28aec943d49987560d6551cb92987444a62c6740",
       "target": "modules/pee_v04d/pee/renderer.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/scene_combat.py",
       "source_blob": "519797d3cbe7d17aee88f20ff46707b953818d10",
       "target": "modules/pee_v04d/pee/scene_combat.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/scene_next.py",
       "source_blob": "1b57d8b0a7e6fcf738391867826072722e51c957",
       "target": "modules/pee_v04d/pee/scene_next.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/scene_regions.py",
       "source_blob": "6660307a098df0437380f9960dbf7ca35b8d57b2",
       "target": "modules/pee_v04d/pee/scene_regions.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/session_authority.py",
       "source_blob": "719601c3f8cad4a3d8b659e76b0c660480dbadb4",
       "target": "modules/pee_v04d/pee/session_authority.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/spatial.py",
       "source_blob": "f1ebdaa3b09cae17c12894b1d884db1cbb5d4fa2",
       "target": "modules/pee_v04d/pee/spatial.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/tactical_bridge.py",
       "source_blob": "9cbcd4f9bd4e966a6542e8f3cf9534bf281f662e",
       "target": "modules/pee_v04d/pee/tactical_bridge.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/tactical_grid.py",
       "source_blob": "0a78ef7cb106622ec3ca8630b6a023816652bb00",
       "target": "modules/pee_v04d/pee/tactical_grid.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/tactical_movement.py",
       "source_blob": "6b3c77dc979b8ea3afec487072cf83077cc67888",
       "target": "modules/pee_v04d/pee/tactical_movement.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/tactical_preview.py",
       "source_blob": "473dfb73f1e2607a478e2bd9120f7a1e4260b341",
       "target": "modules/pee_v04d/pee/tactical_preview.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/tactical_relationships.py",
       "source_blob": "51842012b383e59d36f11979577d88a02ca45740",
       "target": "modules/pee_v04d/pee/tactical_relationships.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/tactical_scene.py",
       "source_blob": "7a6b6b8ba3d68a077e69832e3ca060b0fa361363",
       "target": "modules/pee_v04d/pee/tactical_scene.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/terrain.py",
       "source_blob": "8480b78c1e3ba8c27a0aa13e02f13e7fdb1fe5dd",
       "target": "modules/pee_v04d/pee/terrain.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/ux_view.py",
       "source_blob": "086a92114020a97c6048def4150eefee498da4b2",
       "target": "modules/pee_v04d/pee/ux_view.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/viewer_controls.py",
       "source_blob": "9df61f39604cf16d4ed39c7c230cad95ffdc2229",
       "target": "modules/pee_v04d/pee/viewer_controls.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/vision3d.py",
       "source_blob": "0ba395243f55af4cfdf007adcc7edcab3c028d17",
       "target": "modules/pee_v04d/pee/vision3d.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "modules/pee_v04d/pee/vision_profiles.py",
       "source_blob": "749405881c0bab451b5edd48cadcc11269d72e6d",
       "target": "modules/pee_v04d/pee/vision_profiles.py",
-      "status": "pending"
+      "status": "upstream-code-staged-localization-pending"
     },
     {
       "source": "player/PLAYER.md",
@@ -2161,8 +2161,8 @@
     {
       "source": "tests/public_smoke.py",
       "source_blob": "8869d8ed3920b2077c71731daafb08ae39ff788e",
-      "target": "tests/public_smoke.py",
-      "status": "pending"
+      "target": "tests/test_pee_parity.py",
+      "status": "partial-english-synthetic-port-browser-pending"
     },
     {
       "source": "tests/test_integrita.py",
