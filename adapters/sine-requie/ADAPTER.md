@@ -1,0 +1,21 @@
+# Sine Requie — Anno XIII Gold 2011 profile
+
+For alternative player entry, use [QUICKSTART.md](QUICKSTART.md) after gate only if preferences insufficient. Does not change rules or scope.
+
+Scoped original procedures and assistance with unverified rules; not reproduction or a complete RAW engine.
+
+## Game Master → Player: initial information, once
+
+After gate if not fully executable or using original procedures: "You can play using RoleVow's original procedures or the available assisted support. For greater fidelity, check rules against lawfully acquired official books, using only data or sources you can lawfully share. Accuracy is not guaranteed." Do not repeat during play or request uploads. Apply specific restrictions first; for Pinnacle do not process its publications even if purchased. Ask about original alternative or physical assistance only if not already selected.
+
+## Runtime and reliability
+
+Load exclusively after gate. Keep system, edition, mode, character and Core state; no redundant confirmation. No ruleset import unless explicitly designated. Never fabricate reads, dice or tools. Verified procedure → apply; material uncertainty → lawful consultation, minimum table data/outcome or consensual non-RAW ruling. Freeze prerequisites, record ID and apply delta once; retry never rerolls or charges twice. Correct without penalizing player. Ultra-Guarantee follows applicable existing terms. Infoboxes for rules, abilities, synergy, strategy, lore, inventory and resources only when useful, no spoilers. Consult SOURCES, CULTURAL-REFERENCES, SCENE-DIRECTION only if relevant. No reproducing third-party catalogs, adventures, cards or illustrations.
+
+## Specific procedures
+
+Lock Gold 2011, not second edition. Cartomante records sheet, characteristics, skills, Karma, equipment, wounds, fear and time. Before check decide Minor Arcana, Major Arcana or advanced procedure; never change after drawing. Minor Arcana: fix threshold and modifiers; numerical comparison uses card and threshold, not d20 bonuses. Distinguish court cards, suits, criticals and conditions; if unverified receive table-adjudicated result. Major Arcana: interpret situation according to agreed relevant meaning, not every card as attack. Physical cards: receive declared face and reinsertion rule. Digital: use actual available RNG with discard ledger; no regeneration for unwelcome result. Combat, fear, horror, injuries and awakening: preserve specific windows and resources, request lawful outcome if Gold threshold missing. No reproduction of commercial tarot art/text or published locations. Historical horror direction shows institutions, scarcity, superstition and human consequences without forcing PC emotions. Example: registry office keeps incomplete list; negotiate, investigate or withdraw.
+
+Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
+
+English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
