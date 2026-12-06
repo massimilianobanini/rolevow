@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ID",
+    "title": "Identità ed esperienza",
+    "group": "Idea e mondo",
+    "topics": [
+      "esperienza",
+      "tono",
+      "pubblico",
+      "durata",
+      "numero di giocatori",
+      "autorità narrativa",
+      "finale"
+    ],
+    "file": "BRANCHES/ID.md"
+  },
+  {
+    "id": "MO",
+    "title": "Mondo e ambientazione",
+    "group": "Idea e mondo",
+    "topics": [
+      "luoghi",
+      "culture",
+      "storia",
+      "fazioni",
+      "politica",
+      "ecologia",
+      "calendario",
+      "lingue"
+    ],
+    "file": "BRANCHES/MO.md"
+  },
+  {
+    "id": "ME",
+    "title": "Meccaniche fondamentali",
+    "group": "Regole e personaggi",
+    "topics": [
+      "azioni",
+      "dadi",
+      "carte",
+      "risoluzione senza caso",
+      "difficoltà",
+      "tempo",
+      "costi",
+      "conseguenze",
+      "pareggi"
+    ],
+    "file": "BRANCHES/ME.md"
+  },
+  {
+    "id": "PG",
+    "title": "Personaggi",
+    "group": "Regole e personaggi",
+    "topics": [
+      "caratteristiche",
+      "abilità",
+      "classi",
+      "origini",
+      "difetti",
+      "legami",
+      "schede",
+      "creazione guidata"
+    ],
+    "file": "BRANCHES/PG.md"
+  },
+  {
+    "id": "PR",
+    "title": "Progressione",
+    "group": "Regole e personaggi",
+    "topics": [
+      "esperienza",
+      "livelli",
+      "talenti",
+      "alberi",
+      "apprendimento",
+      "reputazione",
+      "eredità"
+    ],
+    "file": "BRANCHES/PR.md"
+  },
+  {
+    "id": "CO",
+    "title": "Combattimenti e conflitti",
+    "group": "Regole e personaggi",
+    "topics": [
+      "iniziativa",
+      "turni",
+      "azioni",
+      "difese",
+      "ferite",
+      "armature",
+      "conflitti sociali",
+      "fuga",
+      "resa",
+      "battaglie"
+    ],
+    "file": "BRANCHES/CO.md"
+  },
+  {
+    "id": "PO",
+    "title": "Magia e poteri",
+    "group": "Regole e personaggi",
+    "topics": [
+      "magia libera",
+      "incantesimi",
+      "risorse",
+      "rituali",
+      "superpoteri",
+      "tecnologia",
+      "effetti collaterali"
+    ],
+    "file": "BRANCHES/PO.md"
+  },
+  {
+    "id": "EC",
+    "title": "Economia e gestione",
+    "group": "Regole e personaggi",
+    "topics": [
+      "valute",
+      "mercato",
+      "scambi",
+      "crafting",
+      "inventario",
+      "organizzazioni",
+      "insediamenti"
+    ],
+    "file": "BRANCHES/EC.md"
+  },
+  {
+    "id": "NA",
+    "title": "Narrazione e relazioni",
+    "group": "Regole e personaggi",
+    "topics": [
+      "legami",
+      "reputazione",
+      "indizi",
+      "misteri",
+      "paura",
+      "stress",
+      "dilemmi",
+      "conseguenze",
+      "autorità"
+    ],
+    "file": "BRANCHES/NA.md"
+  },
+  {
+    "id": "ES",
+    "title": "Esplorazione e sopravvivenza",
+    "group": "Regole e personaggi",
+    "topics": [
+      "viaggi",
+      "mappe",
+      "ambienti",
+      "meteo",
+      "risorse",
+      "incontri",
+      "fame",
+      "sete",
+      "orientamento"
+    ],
+    "file": "BRANCHES/ES.md"
+  },
+  {
+    "id": "ST",
+    "title": "Strumenti per giocare",
+    "group": "Prova e materiali",
+    "topics": [
+      "schede",
+      "bestiari",
+      "tabelle",
+      "generatori",
+      "avventure",
+      "guida Master",
+      "tutorial"
+    ],
+    "file": "BRANCHES/ST.md"
+  },
+  {
+    "id": "TE",
+    "title": "Test delle regole",
+    "group": "Prova e materiali",
+    "topics": [
+      "probabilità",
+      "simulazioni",
+      "abusi",
+      "combinazioni",
+      "limiti",
+      "regressioni",
+      "test umani"
+    ],
+    "file": "BRANCHES/TE.md"
+  },
+  {
+    "id": "DO",
+    "title": "Manuali e documentazione",
+    "group": "Prova e materiali",
+    "topics": [
+      "quickstart",
+      "esempi",
+      "manuali",
+      "licenze",
+      "impaginazione",
+      "condivisione"
+    ],
+    "file": "BRANCHES/DO.md"
+  },
+  {
+    "id": "PJ",
+    "title": "Il tuo progetto",
+    "group": "Il tuo progetto",
+    "topics": [
+      "salvataggio",
+      "backup",
+      "versioni",
+      "roadmap",
+      "varianti",
+      "espansioni",
+      "collaborazione"
+    ],
+    "file": "BRANCHES/PJ.md"
+  }
+]
