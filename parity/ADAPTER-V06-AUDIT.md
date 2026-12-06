@@ -66,3 +66,7 @@ Subsequent: six V0.46–V0.47 companions (44 original seed IDs); cumulative 54 c
 Subsequent: five V0.44–V0.45 companions (32 original seed IDs); cumulative 59 companions, 627 seeds, seven historical sections without static companion.
 
 Subsequent: seven remaining indexed sections translated, all 66 companions now present, 669 original table IDs (651 C-series, six B37 settlements and twelve R37 rumors). Static coverage of index complete, not whole ten-file corpus nor independent semantic validation.
+
+## Additional V0.6 targeted review
+
+Compared operational procedures against pinned upstream `0d847fd6c5d4612ffd2a9c892231f64736cc8551`. Corrected six English adapter files: 5e-srd51, 5e-srd521, brancalonia-5e2014, dh-srd20, mausritter, yellow-king-rpg. Important corrections: the 2014 default no longer rejects available 2024/Daggerheart profiles; Daggerheart now restores specific critical-reaction, actor-specific advantage, spotlight and adversary-natural-20 guidance; 2024 uses agreed bounded rulings and authorized-source scope; Brancalonia routes to all 66 indexed English companions; Mausritter preserves additional inventory/time/condition/XP distinctions; Yellow King uses acquired rather than purchased card terminology. No independent human validation, comprehensive line-by-line equivalence, or external publisher legal review is implied.

@@ -1,21 +1,23 @@
 # RoleVow — D&D 5e 2014 / SRD 5.1 System Adapter
 
-> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
-> Adapted for RoleVow from the **public** Divertoscopio `adapters/5e-srd51/ADAPTER.md`, source commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `a2dbab9233086e106cce85a1115f942e721dff4d`. Translation, reorganization and scope exclusions are changes; this is not a verified one-to-one translation. No international financial guarantee is active. RoleVow does not claim official affiliation with Wizards of the Coast.
+> **PUBLIC TEST CANDIDATE V0.6 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> Adapted for RoleVow from the **public** Divertoscopio `adapters/5e-srd51/ADAPTER.md`, source commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `a2dbab9233086e106cce85a1115f942e721dff4d`. Translation, reorganization and scope exclusions are changes; this is not a verified one-to-one translation. The separate Negative Price Ultra-Guarantee is governed only by its published terms. RoleVow does not claim official affiliation with Wizards of the Coast.
+
+**V0.6 procedural comparison:** pinned upstream `0d847fd6c5d4612ffd2a9c892231f64736cc8551`. Use [QUICKSTART.md](QUICKSTART.md) after the gate when needed.
 
 ## Purpose and authority
 
-Connect RoleVow's fun-first CORE to **D&D fifth edition (2014) rules represented by SRD 5.1** without making the CORE a rulebook or mixing editions. This is the only supported rules-system candidate for the initial English Player path; it is **not yet an empirically validated English product**. A system-agnostic design does not imply support for every system. References to optional features or commercial books are not authorization to reproduce them.
+Connect RoleVow's fun-first CORE to **D&D fifth edition (2014) rules represented by SRD 5.1** without making the CORE a rulebook or mixing editions. This is the default rules-system candidate for the English Play Now path; it is **not yet an empirically validated English product**. A system-agnostic design does not imply support for every system. References to optional features or commercial books are not authorization to reproduce them.
 
 **Required SRD 5.1 attribution** (retain verbatim in `THIRD-PARTY-NOTICES.md` before any release):
 
 > This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-SRD 5.1 source: https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf . This adapter is a modified, condensed operational guide. Official rules and errata, the table's legitimately agreed rules, and the specific campaign source remain the mechanical authority. The third-party notice and license-review gates are not complete while their companion files are missing. Do not copy protected non-SRD text or stat blocks. Do not use official logos, artwork, trade dress, or unsupported endorsement claims.
+SRD 5.1 source: https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf . This adapter is a modified, condensed operational guide. Official rules and errata, the table's legitimately agreed rules, and the specific campaign source remain the mechanical authority. The third-party notices and license files must remain available; their presence does not establish legal clearance. Do not copy protected non-SRD text or stat blocks. Do not use official logos, artwork, trade dress, or unsupported endorsement claims.
 
 ## 1. RULESET LOCK
 
-Record `active_system = DND_5E_2014_SRD_5_1` before applying mechanics; keep explicit table house rules and adventure-specific procedures alongside it. The first English Player candidate defaults to this system, not to the revised 2024 rules. If the user requests D&D 2024, Daggerheart or another system, state that the requested adapter is not available in RC-EN-0.2; **do not silently convert the request into 2014**. The user may change the request or wait for separately authorized scope; generic, non-mechanical GM advice can still be provided with its limitations made clear. General GM craft may transfer across systems; exact mechanics require the chosen edition/source.
+Record `active_system = DND_5E_2014_SRD_5_1` before applying mechanics; keep explicit table house rules and adventure-specific procedures alongside it. The first English Player candidate defaults to this system, not to the revised 2024 rules. If the user requests D&D 2024, Daggerheart or another system, route to its available candidate adapter or Unknown System Discovery; **do not silently convert the request into 2014**. Preserve the selected profile, mode and source scope. General GM craft may transfer across systems; exact mechanics require the chosen edition/source.
 
 ## 2. KNOWLEDGE STRATEGY
 
