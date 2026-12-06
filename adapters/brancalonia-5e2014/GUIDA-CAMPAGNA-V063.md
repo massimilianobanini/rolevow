@@ -108,4 +108,4 @@ Evaluate benefit and cost separately: beneficiaries, potential losers, capacity,
 Source: pinned Divertoscopio V0.63 guide at https://github.com/massimilianobanini/divertoscopio/blob/0d847fd6c5d4612ffd2a9c892231f64736cc8551/adapters/brancalonia-5e2014/GUIDA-CAMPAGNA-V063.md . English operational translation; no new RAW or graphical system.
 
 ### English section companions
-For indexed English companions (V0.54–V0.63), consult `culture-en/INDEX.json` and its English companion first. Check the indexed source hash for provenance. For other historical or specialist sections use the original indexed source and translate only the relevant material into English. Do not claim a complete static English corpus.
+For indexed English companions (V0.52–V0.63), consult `culture-en/INDEX.json` and its English companion first. Check the indexed source hash for provenance. For other historical or specialist sections use the original indexed source and translate only the relevant material into English. Do not claim a complete static English corpus.
