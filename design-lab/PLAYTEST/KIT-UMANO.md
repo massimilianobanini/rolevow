@@ -1,18 +1,20 @@
-# Kit per provare il tuo GDR con persone vere
-## Prima di iniziare
-Fornisci una pagina di regole, una situazione iniziale, personaggi se necessari e una scelta significativa. Chiedi all'autore quale esperienza vuole ottenere, se non è già nota. Suggerisci 15–30 minuti per una prima prova, non promettere la durata. Evita domande tecniche o di valutazione prima della scena. Nessun obbligo di installare strumenti. Informa sullo scopo e raccogli solo dati necessari e volontari; anonimizza e non pubblicare risposte senza consenso. Non far dipendere feedback o eventuale garanzia da un voto positivo.
+# Kit for testing your RPG with real people
 
-## Durante la prova (osservatore)
-Registra versione, durata effettiva, numero di persone, momenti di confusione, interventi del facilitatore, attese, scelte significative e regole che hanno richiesto una decisione provvisoria. Non cambiare le regole al volo senza registrarlo; se una correzione è indispensabile, contrassegna la prova come interrotta o variata. Non raccogliere dettagli personali non pertinenti. I partecipanti possono saltare domande o fermarsi.
+## Before starting
+Provide one page of rules, an initial situation, characters if needed and a meaningful choice. Ask what experience the author wants if not already known. Suggest 15–30 minutes for a first trial; do not promise duration. Avoid technical or evaluative questions before the scene. No installation required. Explain the purpose, collect only necessary voluntary data, anonymize and do not publish answers without consent. Neither feedback nor any guarantee depends on a positive score.
 
-## Dopo la prova (domande neutre, individuali)
-- Quanto ti sei divertito? (0 per niente – 10 moltissimo; facoltativo)
-- Quanto era facile capire cosa fare? (0–10)
-- Quanto ti sei sentito libero di scegliere? (0–10)
-- Quanto vorresti continuare? (0–10)
-- In quale momento ti sei sentito bloccato o confuso? (testo libero)
-- Quale momento ha funzionato meglio? Che cosa cambieresti? (testo libero)
-Non anticipare la risposta desiderata e non inventare voti. Conserva numero di risposte valide, valori mancanti, mediana e distribuzione per singola versione. Non aggregare indiscriminatamente prove differenti. Distingui riscontro osservato da interpretazione dell'autore.
+## During the trial (observer)
+Record version, actual duration, number of people, confusion, facilitator interventions, waits, meaningful choices and provisional rule decisions. Do not change rules mid-test without recording the change; if a correction is indispensable, mark the trial interrupted or modified. Do not collect irrelevant personal details. Participants may skip questions or stop.
 
-## Dopo il feedback
-Un problema alla volta: osservazione → ipotesi → correzione minima → stessa prova o nuovo test con versione distinta. Nessun valore statistico se non si dispone di dati. Non promettere divertimento sulla base di test sintetici. Per il pilot UX del Design Lab usa anche i criteri della roadmap: autonomia, tempo al prototipo, export e ripresa effettiva in nuova chat.
+## After the trial (neutral, individual questions)
+- How much fun did you have? (0 none – 10 a great deal; optional)
+- How easy was it to understand what to do? (0–10)
+- How free did you feel to choose? (0–10)
+- How much would you like to continue? (0–10)
+- When did you feel stuck or confused? (free text)
+- What worked best? What would you change? (free text)
+
+Do not suggest a desired answer or invent scores. Retain the number of valid responses, missing values, median and distribution per version. Do not indiscriminately aggregate different trials. Separate observations from the author's interpretation.
+
+## After feedback
+One problem at a time: observation → hypothesis → minimal correction → same trial or a new test with a distinct version. No statistical claim without data. Do not promise fun from synthetic tests. For the Design Lab UX pilot, also use the roadmap criteria: autonomy, time to prototype, export and actual resumption in a new chat.

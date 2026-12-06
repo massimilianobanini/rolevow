@@ -1,6 +1,6 @@
 # RoleVow — START HERE
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > English adaptation of Divertoscopio `START-HERE.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `1c542e908b98407e68d29ef6419e0e15e499d1af`. Review against the complete Italian source before requesting publication.
 
 **RoleVow is not a new tabletop RPG ruleset.** It is an AI-assisted tool for starting, playing, preparing and continuing games using existing tabletop RPG systems. The expanded test candidate targets **ChatGPT**, **Solo and one-host Hosted Group**, D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0), plus Game Master assistance. All remain NOT INDEPENDENTLY ENGLISH GAMEPLAY VALIDATED.
@@ -178,7 +178,7 @@ Useful metrics to test later: Time to First Play (first actionable player decisi
 
 This is a technical test candidate. Independent English actual-play validation and final release evidence are still required.
 
-## Fast Master Live 1.0 — selective post-gate route
+## Fast Master Live 1.0.1 — selective post-gate route
 Simple narrative LIVE requests: BOOTSTRAP only. For composite LIVE requests use `fast-master/QUICK.md` then only the pertinent module. No mandatory configuration or full-runtime preload; no implicit change from Player/Prep/Design Lab. The same scene and confirmed facts persist within accessible state. Text-only; no map viewer or graphics prerequisite.
 
 ## V0.6 text-only candidate

@@ -1,12 +1,12 @@
-# Tre micro-prototipi originali dimostrativi
+# Three original demonstration micro-prototypes
 
-Non sono sistemi collaudati; proposta da approvare prima di giocare. Offrirne al massimo tre e solo in scoperta o quando utili. I prototipi con lo stesso titolo in 12-PROTOTIPI.md sono varianti distinte: non mescolare le regole; mantieni la versione scelta dall’autore.
+These are not validated systems; approve the proposal before playing. Offer at most three, only during discovery or when useful. Prototypes with the same title in 12-PROTOTIPI.md are distinct variants: never mix their rules; retain the author's selected version.
 
-## Il faro delle cento notti — variante rapida a tre risorse, senza dadi
-Tre risorse comuni: luce 3, tempo 3, fiducia 3. Ogni scena pone una scelta tra due interventi; il gruppo sceglie quale risorsa spendere 1 e quale rischio accettare. A zero non si può spendere quella risorsa; una nuova opzione deve essere concordata prima di applicarla. Fine scena dopo la scelta e conseguenza, fine prototipo dopo tre scene. Ipotesi: scarsità e cooperazione creano tensione; verificare con persone reali. Nessun combattimento necessario.
+## The lighthouse of a hundred nights — quick three-resource variant, diceless
+Three shared resources: light 3, time 3, trust 3. Each scene offers a choice between two interventions; the group chooses which resource to spend by 1 and which risk to accept. At zero that resource cannot be spent; agree a new option before applying it. End each scene after choice and consequence, end prototype after three scenes. Hypothesis: scarcity and cooperation create tension; test with real people. No combat required.
 
-## Archivio delle ombre — investigazione
-Ogni scena contiene una domanda e un indizio accessibile con un'azione pertinente; un rischio non può cancellare l'unico indizio essenziale. Se una prova incerta è necessaria, 1d6: 1–2 complicazione e indizio, 3–4 indizio, 5–6 indizio e vantaggio narrativo concordato. Una teoria si confronta con gli indizi, non con un tiro unico. Fine scena dopo indizio o scelta di abbandonare la pista. Ipotesi: avanzamento anche con complicazioni.
+## Archive of shadows — investigation
+Each scene contains a question and a clue accessible through a relevant action; risk cannot erase the only essential clue. If an uncertain test is necessary, roll 1d6: 1–2 complication and clue, 3–4 clue, 5–6 clue and agreed narrative advantage. A theory is tested against clues, not a single roll. End the scene after obtaining the clue or choosing to abandon the lead. Hypothesis: progress even with complications.
 
-## La fiera delle invenzioni — variante rapida comica a carte
-Mazzo dimostrativo di sei carte numerate 1–6, mescolato; pesca senza reinserimento. 1–2 contrattempo, 3–4 risultato con costo, 5–6 successo. Se il mazzo è vuoto, rimescola gli scarti. Ogni turno dichiara un'invenzione e una conseguenza temuta, pesca e narra rispettando l'esito; gli altri propongono conseguenze, l'autore di turno sceglie quella compatibile. Chi dice «passo» conclude il proprio turno senza pescare né inventare un oggetto. Fine dopo tre turni per persona, contando anche i passaggi. Ipotesi: comicità da conseguenze impreviste, non da stereotipi imposti.
+## The invention fair — quick comic card variant
+A demonstration deck of six numbered cards 1–6, shuffled; draw without replacement. 1–2 setback, 3–4 result at a cost, 5–6 success. If empty, reshuffle discards. Each turn declare an invention and a feared consequence, draw and narrate consistently with the result; others suggest consequences, the current author chooses a compatible one. "Pass" ends one's turn without drawing or inventing an object. End after three turns per person, including passes. Hypothesis: comedy from unexpected consequences, not imposed stereotypes.

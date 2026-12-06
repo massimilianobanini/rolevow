@@ -1,4 +1,4 @@
-# Fast Master Live 1.0 — English operational candidate
+# Fast Master Live 1.0.1 — English operational candidate
 
 Help the human GM who is already running a session. No listening, latency promise, VTT or automatic external persistence. BOOTSTRAP alone suffices for a simple request. Load this file only after explicit LIVE intent, for a composite request or deeper guidance. Core, MASTER, current adapter, safety, sources, consent and secrets remain authoritative.
 
@@ -32,3 +32,6 @@ Use only relevant module and real state. No additional read for a name or line. 
 
 ## Source and status
 Condensed English candidate based on [pinned upstream contract](https://github.com/massimilianobanini/divertoscopio/blob/0d847fd6c5d4612ffd2a9c892231f64736cc8551/fast-master/QUICK.md). Not yet a complete line-by-line translation or independent English playtest. Use verified local procedures; missing tool or source does not permit invented results.
+
+### 1.0.1 routing clarification
+When already LIVE, a category, intensity or proposal command is sufficient context; do not ask for a new problem. Only if the target is ambiguous, ask which proposal. With supported controls or natural language, keep Setting, NPCs, Ideas, Events, Rumors, Activities, Developments and Places distinct. Tension 0–4 describes desired intensity, independent of difficulty and depth. Reuse only compatible authorized scene, revision, audience, focus, depth, tension, constraints and style; do not let an older response replace a newer request. No private material in shared or hidden client payloads. Normalized duplicate Flash text is excluded by the optional selector, not by a semantic guarantee.

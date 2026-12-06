@@ -1,6 +1,6 @@
 # RoleVow — PLAYER ENTRY FLOW
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Adapted from Divertoscopio `player/PLAYER.md`, public commit `08814049a1d655d7ac31028b28239a67b08fe7cf` (source blob `7016aeb9a8ec1e418456d93555b9293007be0dee`). English V1 technical scope: ChatGPT, Solo and hosted-multiplayer, D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1, and Daggerheart™ (unofficial experimental adapter, SRD 2.0); Daggerheart distribution remains legally blocked pending review. Original prose/prompt material is licensed under CC BY 4.0 subject to the source repository's exclusions and third-party notices. This file is an adapted working draft, not a proof of functional equivalence.
 
 ## PURPOSE, AUTHORITY, AND LOADING

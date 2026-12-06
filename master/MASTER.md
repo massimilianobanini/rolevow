@@ -1,6 +1,6 @@
 # RoleVow — GAME MASTER ENTRY FLOW
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 >
 > Adapted for RoleVow's initial English scope from the public Divertoscopio `master/MASTER.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf` (source blob `c6e089fccbf3d9b0727182a22a2d5eec269b7837`). Preserve applicable original copyright, attribution and modification notices before any release. This is a scoped adaptation, not a certified verbatim translation.
 >
@@ -255,7 +255,7 @@ On request save MY-RPG.md (stable ID/version/status, quickstart, canonical proce
 Use UX-INTERAZIONI.md only when relevant after gate; no depth prompt for FAST LIVE or Design Lab first prototype.
 
 
-## Fast Master Live 1.0 — precedence
+## Fast Master Live 1.0.1 — precedence
 The English [QUICK](../fast-master/QUICK.md) contract governs LIVE delivery; old micro-card examples do not override it. Use [INTEGRATION](../fast-master/INTEGRATION.md) for private session briefs and multi-authority reconciliation. Natural commands suffice; no graphic dependency. Never preload Fast Master on Player, ordinary Prep or Design Lab routes. Optional utility code is staged and remains subject to localization and regression review.
 
 ## Playable direction and emerging consequences — post-gate

@@ -1,17 +1,18 @@
-# Modelli originali di consegna
-Non sono moduli obbligatori. Adatta alla richiesta e alle regole concordate.
+# Original delivery templates
 
-| Materiale | Minimo utile |
+These are not mandatory forms. Adapt to the request and agreed rules.
+
+| Material | Useful minimum |
 |---|---|
-| Regole rapide | Esperienza, cosa serve, chi decide, ciclo di gioco, azioni, risoluzione, conseguenze, fine scena, un esempio coerente. |
-| Manuale giocatore | Regole pubbliche, creazione, azioni, risorse, avanzamento se pertinente, esempi; niente segreti o note di lavoro. |
-| Scheda | Solo campi necessari, valori iniziali approvati, istruzioni d'uso; non inventare statistiche. |
-| Pregenerati | Personaggi pronti con opzioni realmente previste, obiettivo e legami pubblici. |
-| Avventura giocatori | Premessa, obiettivo e situazione iniziale conoscibile. |
-| Guida Master | Procedure, preparazione minima, gestione lacune, ritmo e strumenti, senza modifiche canoniche implicite. |
-| Avventura Master | Situazione, informazioni riservate, conseguenze e alternative, condizione di fine; no esito prestabilito. |
-| Riferimenti rapidi | Sequenza delle azioni e regole frequenti; non duplicare numeri in disaccordo col regolamento. |
-| Feedback | Domande neutrali, facoltative: facilità, divertimento, libertà, volontà di continuare, problemi osservati. |
-| Fonti e crediti | Autore, materiali realmente autorizzati, attribuzioni e licenze verificate; se incerti, segnalare. |
+| Quick rules | Experience, required materials, who decides, game loop, actions, resolution, consequences, scene ending, a consistent example. |
+| Player manual | Public rules, creation, actions, resources, progression if relevant, examples; no secrets or working notes. |
+| Sheet | Necessary fields only, approved starting values, usage instructions; no invented stats. |
+| Pregenerated characters | Ready characters with actually supported options, goal and public ties. |
+| Player adventure | Premise, goal and knowable initial situation. |
+| GM guide | Procedures, minimal prep, gaps, pacing and tools, no implicit canon changes. |
+| GM adventure | Situation, confidential information, consequences and alternatives, ending condition; no predetermined outcome. |
+| Quick reference | Action sequence and frequent rules; no numbers inconsistent with the rules. |
+| Feedback | Optional neutral questions: ease, fun, freedom, desire to continue, observed problems. |
+| Sources and credits | Author, actually authorized materials, verified attributions and licenses; disclose uncertainty. |
 
-Non etichettare una regola proposta come approvata; se necessario mostra un esempio non canonico esplicitamente marcato. Niente manuale gigantesco se basta una pagina. Per un kit completo, crea due anteprime separate e lascia scegliere se includere una guida Master.
+Do not label a proposed rule as approved; if necessary show an explicitly labeled non-canon example. No huge manual if a page suffices. For a complete kit, create two separate previews and let the author decide whether to include a GM guide.

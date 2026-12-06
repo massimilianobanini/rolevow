@@ -1,0 +1,14 @@
+# V0.6 release gate — candidate, NOT RELEASED
+
+Pinned upstream: Divertoscopio 0d847fd6c5d4612ffd2a9c892231f64736cc8551. This checkpoint is a partial consolidation, not approval of publication.
+
+- Runtime version labels updated to V0.6 candidate; no English human validation claimed.
+- Fast Master 1.0.1: checked the upstream hotfix diff and verified the English improvise.py already includes duplicate JSON key rejection, unavailable catalog handling, currency separator rejection and normalized duplicate encounter exclusion. Clarified routing and utility contracts; full document-level equivalence remains open.
+- Design Lab: eight previously Italian specialist Markdown files localized (creative tools, export spec/templates, human test kit, quick examples, math/test/rule specs). Twelve-prototype document and CLI/user-visible output review remain open; machine keys and existing tests preserved.
+- Adapter audit: compare pinned upstream paths and sizes; do not infer meaning from size. 33 profile registry and prior selected procedural comparison retained. Exhaustive semantic comparison not completed.
+- Brancalonia: original ten corpora unchanged; six existing companions remain; 60 historical sections still require static translation. No claim of full equivalence.
+- GM survival kit: existing 16-chapter English adaptation retained, not a full layout match.
+- Legal: existing licenses, attribution, noncommercial restrictions and source boundaries retained; no legal clearance implied. Full source/notice and link audit remains open.
+- CI must pass on this exact revision, not inherited from the earlier green commit.
+- Human English actual play, runtime retrieval, privacy and real guarantee backend are not verified. Do not fabricate feedback or simulate a real human participant.
+- No graphics, no live guarantee activation, no change to live terms. Merge only with explicit owner authorization after outstanding gates are reviewed.

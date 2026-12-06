@@ -39,7 +39,7 @@ class RoutingV051(unittest.TestCase):
         for p in ("README.md","BOOTSTRAP.md","START-HERE.md","player/PLAYER.md","master/MASTER.md","RUNTIME-HOTFIX-V0.3.2.md","SYSTEM-SUPPORT.md","KNOWN-LIMITATIONS.md"):
             with self.subTest(path=p):
                 s=read(p)
-                self.assertIn("V0.5.1",s)
+                self.assertIn("V0.6",s)
                 self.assertNotIn("RC-EN-0.9",s)
                 self.assertNotIn("README-only public repository",s)
                 self.assertNotIn("not yet publicly available",s)
