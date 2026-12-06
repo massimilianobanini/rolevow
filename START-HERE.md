@@ -28,7 +28,7 @@ To start, open a new ChatGPT conversation, paste `https://github.com/massimilian
 4. **Information:** a general first Information request is answered directly from BOOTSTRAP. A specific question opens the gate and calls for relevant documents only, **not** the full gameplay runtime.
 5. **After the Player/Game Master gate:** read this `START-HERE.md`, then `RUNTIME-HOTFIX-V0.3.2.md` (the router), follow its declared dependency order, then `core/CORE.md` and the pertinent `player/PLAYER.md` **or** `master/MASTER.md`. Read situational protocols, optional libraries, and **only the adapter for the selected system and edition** as needed. Do not load every system or library file by default.
 6. **Do not quietly remove runtime requirements:** the Italian reference router includes `RUNTIME-HOTFIX-V0.3.2-BASE.md`, V0.3.3, V0.3.4, V0.3.5, V0.3.6, `RUNTIME-V0.4-CANDIDATE.md`, and `V0.4-CANDIDATE.md`. All seven English runtime dependencies are **present as test drafts in this release candidate**. V0.4 is still a candidate and **not independently validated in English**. Full release remains blocked pending source-fidelity and functional regression testing, not by a missing runtime file.
-7. **Master FAST LIVE exception:** if the Game Master describes a situation that needs a short narrative idea, deliver the answer immediately from BOOTSTRAP (normally 2–4 points / 50–100 words; larger locations may need more), without reopening menus. If they request exact rules or canon, verify the appropriate source and disclose limitations. Never pretend a quick brainstorm is verified canon.
+7. **Master FAST LIVE exception:** if the Game Master describes a situation that needs a short narrative idea, deliver the answer immediately from BOOTSTRAP (Flash ≤30 content words by default; Quick ≤80, Composed ≤250, In-depth on request; exceptions for precision, safety and explicit quantity), without reopening menus. If they request exact rules or canon, verify the appropriate source and disclose limitations. Never pretend a quick brainstorm is verified canon.
 
 ## B. MENU FALLBACK — WHEN BOOTSTRAP CANNOT BE READ
 
@@ -177,3 +177,6 @@ Useful metrics to test later: Time to First Play (first actionable player decisi
 ## F. PRE-PUBLISH QUALITY CONTRACT
 
 This is a technical test candidate. Independent English actual-play validation and final release evidence are still required.
+
+## Fast Master Live 1.0 — selective post-gate route
+Simple narrative LIVE requests: BOOTSTRAP only. For composite LIVE requests use `fast-master/QUICK.md` then only the pertinent module. No mandatory configuration or full-runtime preload; no implicit change from Player/Prep/Design Lab. The same scene and confirmed facts persist within accessible state. Text-only; no map viewer or graphics prerequisite.

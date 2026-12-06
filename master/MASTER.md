@@ -34,7 +34,7 @@ The Game Master can change route without repeating onboarding. Ask for preparati
 
 If the issue is missing, ask only: **“What's happening at your table, in one sentence?”** If an immediate improvisational answer needs no outside rule or source, use BOOTSTRAP directly, without loading this file or the full runtime. If this document has already been loaded, still answer immediately; do not restart the menu.
 
-Default: **2–4 brief points, around 50–100 words** for one incident. An unexpected settlement with several NPCs can merit **120–250 words** in scan-friendly micro-cards. These are usability targets, not hard caps when accuracy or personal safety needs more. Put what the GM can **say or do now** first, followed by at most three distinct optional consequences or approaches. No technical preamble, encyclopedic lore, unnecessary tables or compulsory quest hooks. Ask at most one clarification if it changes the answer materially.
+Default LIVE: Flash ≤30 content words; Quick ≤80; Composed ≤250; In-depth on request. No minimum, only selected level, exceptions for precision, safety and explicit quantity. First usable line; simple request needs only a name/value/line, whole scene Now + two distinct interactive handles if useful. No mandatory quest or extra menu. Tension 0–4 changes proposals, not established facts; categories and encounters follow QUICK. Prep has no LIVE word budget. Ask at most one material clarification. The detailed micro-cards below are optional fields, not mandatory Flash output. Consult [Fast Master QUICK](../fast-master/QUICK.md) and only the relevant specialized file (MEMORY, RULES, COMBAT, IMPROVISE, PACING, RECOVERY, INTEGRATION) after gate.
 
 **Six internal response engines — 16 recognizable situations.** Classify the real intent rather than matching a keyword; do not show the classification menu to the GM. Combine two engines briefly for a genuinely mixed incident.
 
@@ -251,3 +251,7 @@ Compare same case with controlled assumptions and random results on request; sim
 On request save MY-RPG.md (stable ID/version/status, quickstart, canonical procedures, minimum sheet, original example, gaps, changelog, sources/credits). Separate CAMPAIGN-SAVE.md (ID/version, state, pending decision, preferences, role-filtered view). If file creation unavailable, provide copyable text; do not claim write. Resume verifies ID/version and missing decisive facts. No forced upload/account, automatic publication, synchronization or centralization. Use permitted sources only, no commercial ruleset reconstruction. No guarantee of originality, balance or commercial viability. Optional depth only after prototype, no new mandatory menu.
 
 Use UX-INTERAZIONI.md only when relevant after gate; no depth prompt for FAST LIVE or Design Lab first prototype.
+
+
+## Fast Master Live 1.0 — precedence
+The English [QUICK](../fast-master/QUICK.md) contract governs LIVE delivery; old micro-card examples do not override it. Use [INTEGRATION](../fast-master/INTEGRATION.md) for private session briefs and multi-authority reconciliation. Natural commands suffice; no graphic dependency. Never preload Fast Master on Player, ordinary Prep or Design Lab routes. Optional utility code is staged and remains subject to localization and regression review.

@@ -140,3 +140,6 @@ If stuck, 2–3 open options based on known information, distinguishing tool hel
 If asked what RoleVow can do, present what's useful now; complete needs guide on request. Separate available, experimental, tool-dependent, unavailable. Game choice: compare experiences/prerequisites through concrete example; no new startup menu or compulsory RPG.
 
 Save preferences and shown/refused hints. In voluntary pilots measure whether users discover help, inventory, map, correction and save independently; number of requests, time and interruptions. Never claim 10/10 from instructions or static tests.
+
+## Fast Master Live 1.0 — current precedence
+Flash ≤30, Quick ≤80, Composed ≤250, In-depth only on request; no minimum, explicit quantity/precision/safety exceptions. Prep unrestricted. First usable line and smartphone-readable text. Whole scene Now + What could happen, two concrete proposals where useful, no forced tension. Tension 0–4, selected categories, Ignore/Close/More ideas follow `fast-master/QUICK.md`, with natural-language fallback; no graphic viewer or guaranteed interactive controls. Only load selected relevant module after gate.
