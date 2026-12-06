@@ -18,6 +18,6 @@ See [the exact English form specification](REPORTS-AND-COMPLAINTS-FORM.md), tran
 
 ## Decisions and release gates
 
-- Operator decisions (3 December 2026): separate €100 nominal payout funds per project; €1 net per qualified claimant, transfer fees paid in addition by the operator; all qualified multiplayer participants may claim, not only hosts; remove the €20 monthly limit. Retain the existing cross-brand one-payment-per-person duplicate check and prior valid obligations. Confirm lawful usable payment routes without subtracting fees from the claimant's euro. Operational implementation and prospective activation remain pending.
+- Revised operator decisions (6 December 2026): separate €100 gross cumulative funds and €20 gross monthly ceilings per project, all necessary transfer costs included; €1 net per qualified claimant; all qualified multiplayer participants may claim after prospective activation, not only hosts. Retain the existing cross-brand one-payment-per-person duplicate check and prior valid obligations. Confirm lawful usable payment routes without subtracting fees from the claimant's euro. Operational implementation and prospective activation remain pending.
 - Prospective terms version and effective date, updated privacy, live English form branches, private backend, public register, landing/FAQ/runtime wording, and synthetic end-to-end checks must all agree. Do not publish a live form URL until verified.
 - Existing RV-TERMS-1.0 continues to apply to its eligible tests; no retroactive narrowing.

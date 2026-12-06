@@ -1,6 +1,6 @@
 # RoleVow — Negative Price Ultra-Guarantee
 **RV-TERMS-1.1 — candidate for prospective activation; NOT ACTIVE.**
-Approved policy decisions: 3 December 2026. Until the activation commit and operational cutover, [RV-TERMS-1.0](TERMS.md) remains applicable. Do not rely on this draft as a current offer.
+Revised owner decisions: 6 December 2026; the earlier removal of gross limits is superseded. Until the activation commit and operational cutover, [RV-TERMS-1.0](TERMS.md) remains applicable. Do not rely on this draft as a current offer.
 
 ## In 30 seconds
 
@@ -10,7 +10,7 @@ Approved policy decisions: 3 December 2026. Until the activation commit and oper
 - One voluntary post-use form: ordinary feedback without money, or feedback plus an optional €1 request.
 - All qualified participants in group play may claim, not only the human chat host. Each must independently establish genuine use and meet the same requirements.
 - One payment per natural person across RoleVow and Divertoscopio combined; separate funds do not create a second entitlement.
-- RoleVow has its own €100 nominal indemnity fund for up to 100 qualified claims in the phase; Divertoscopio has its own €100 nominal fund. No monthly ceiling. Necessary transfer and conversion costs are paid in addition by the operator so the eligible recipient receives €1 net.
+- RoleVow and Divertoscopio each have their own €20 gross calendar-month ceiling and €100 gross cumulative phase fund, including all transfer costs. The recipient receives €1 net; fees reduce available gross headroom, not the recipient's euro.
 - No automatic payment. The sole unavailability of third-party material is excluded only in the narrowly defined circumstances below.
 
 ## 1. What the guarantee is
@@ -27,7 +27,7 @@ The official English feedback form collects full name, FUN (0–10), DESIRE TO R
 
 ## 4. Qualified claims
 
-The person must be 18+, have actually used RoleVow sufficiently to form a personal judgement, submit the complete form during the active phase, personally declare dissatisfaction and choose the indemnity, provide verifiable evidence and a lawful usable payment destination, have not received an indemnity across either programme, and fall within RoleVow's 100-qualified-claim cap. An outstanding request in either programme is checked before any further qualification/payment; a pending duplicate does not consume another slot.
+The person must be 18+, have actually used RoleVow sufficiently to form a personal judgement, submit the complete form during the active phase, personally declare dissatisfaction and choose the indemnity, provide verifiable evidence and a lawful usable payment destination, have not received an indemnity across either programme, and have available gross lifetime capacity for a verified cost reservation under RoleVow's separate fund. An outstanding request in either programme is checked before any further qualification/payment; a pending duplicate does not consume another slot.
 
 Subjective dissatisfaction is not graded. A negative written comment is not mandatory. In group play each claimant may use proportionate evidence demonstrating their own real participation, including a properly authorised, redacted excerpt or equivalent evidence. Merely being listed by the host is not sufficient. Do not disclose other participants' unnecessary personal information.
 
@@ -41,11 +41,9 @@ The exclusion does not apply to RoleVow errors, declared functionality that fail
 
 ## 5. Separate funds and capacity
 
-The RoleVow phase admits at most 100 qualified claims, counting qualified claims and payments under RV-TERMS-1.0 and RV-TERMS-1.1 cumulatively within RoleVow. No reset, no additional entitlement, no double claim. Feedback without a monetary request, duplicates, incomplete or ineligible requests do not consume additional capacity. Prior valid obligations and their terms remain protected.
+Each programme has its own €100 gross cumulative phase ceiling and €20 gross calendar-month ceiling (Europe/Rome). Both include the net indemnity, transfer fees and conversion costs; the operator covers costs within these ceilings. No automatic fund refill, rollover of monthly headroom, transfer between programmes or promise of 100 payouts. Prior valid obligations and their terms remain protected.
 
-Nominal RoleVow indemnity fund: €100. Maximum net indemnities: 100 × €1 = €100. Necessary payment, transfer and conversion costs are additional operator expenses, not deductions from the recipient or from the nominal indemnity fund. There is no monthly €20 ceiling and no €100 all-in ceiling under these new terms. Total actual operator cost may exceed €100. The separate Divertoscopio fund is not used to cover RoleVow obligations. Combined nominal funds are €200, excluding additional transfer costs.
-
-Priority follows the timestamp of complete submission, with earlier potentially qualified submissions resolved before later ones. At the 100th qualified RoleVow claim, publish CAP REACHED / GUARANTEE CLOSED FOR NEW CLAIMS. Ordinary feedback may continue; earlier valid claims remain protected.
+Available gross phase capacity is €100 minus gross expenditure already paid and binding gross reservations. A completed submission establishes chronological review priority, not an automatic reservation. Verify eligibility and gross quote before reserving; if the month is full and phase capacity remains, queue and communicate the expected month. When phase capacity is insufficient, close new economic commitments prospectively and keep ordinary feedback available. Earlier valid claims remain protected.
 
 ## 6. Evidence and privacy
 
@@ -61,15 +59,15 @@ Dissatisfaction and criticism are not abuse. No real use, underage claims, dupli
 
 ## 9. Payment
 
-Pay an eligible qualified claim within 14 days of positive verification and availability of a usable lawful payment destination, except technical or operational impediments communicated to the person. The approved recipient receives €1 net; necessary transfer/conversion costs are borne separately by the operator. Do not charge a claim fee or deduct charges from the indemnity. Verify lawful workable routes and quotes; investigate failed transfers and unexpected costs without retrospectively cancelling valid obligations. Request only necessary transfer information privately.
+Pay an eligible reserved claim in the communicated payment month, within the monthly gross ceiling and verified reservation, with any material delay communicated to the person. The approved recipient receives €1 net; necessary transfer/conversion costs are borne by the operator within both gross ceilings. Earlier valid payment deadlines remain governed by their applicable terms. Do not charge a claim fee or deduct charges from the indemnity. Verify lawful workable routes and quotes; investigate failed transfers and unexpected costs without retrospectively cancelling valid obligations. Request only necessary transfer information privately.
 
 ## 10. Sustainability and prospective pause
 
-A material technical, fraud, security, regulatory or other risk can justify prospective DIAGNOSTIC PAUSE for new claims. Do not cancel valid existing claims because of a future pause, closure or unexpected fees. Costs are recorded separately from nominal indemnities.
+A material technical, fraud, security, regulatory or other risk can justify prospective DIAGNOSTIC PAUSE for new claims. Do not cancel valid existing claims because of a future pause, closure or unexpected fees. Record costs separately for accounting, but include them in both gross ceilings. Unreconciled or unexpectedly excessive costs block new commitments and require human review, not retrospective cancellation.
 
 ## 11. Public register
 
-Publish only aggregate or privacy-safe figures: nominal fund, qualified claim cap, paid indemnities, qualified unpaid claims, qualified total, remaining slots, net indemnity exposure, additional transfer costs where appropriate, requests received, status and actual update date. No identities, email, payment destinations, transcript, evidence, duplicate-prevention keys or fraud details.
+Publish only aggregate or privacy-safe figures: gross fund and monthly ceiling, gross paid and binding reservations, net indemnities, transfer costs, qualified unpaid claims, gross headroom, requests received, status and actual update date. No identities, email, payment destinations, transcript, evidence, duplicate-prevention keys or fraud details.
 
 ## 12. Independent feedback and marketing
 
@@ -89,4 +87,4 @@ This is symbolic reputational indemnity for genuine use and declared dissatisfac
 
 Operator: Massimiliano Banini (Italy), contact: massimiliano.banini@yahoo.it.
 
-Source: [Divertoscopio UGPN-PUBLIC-1.1](https://github.com/massimilianobanini/divertoscopio/blob/6e99a0c1b1680f2e65de934dc3cdc237a27ada51/ULTRA-GARANZIA.md), adapted for RoleVow's separate fund, net payments and approved policy.
+Source: [Divertoscopio UGPN-PUBLIC-1.1](https://github.com/massimilianobanini/divertoscopio/blob/6e99a0c1b1680f2e65de934dc3cdc237a27ada51/ULTRA-GARANZIA.md), adapted under the revised [gross-budget decision](BUDGET-POLICY-2026-12-06.md).
