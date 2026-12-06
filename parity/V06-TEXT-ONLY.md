@@ -14,3 +14,6 @@ Renderer files and APIs removed; retained numerical geometry regression verified
 
 ## Subsequent consolidation — current candidate scope
 The historical pending lists above are superseded in part by V06-RELEASE-CHECKLIST.md. Design Lab specialist Markdown contracts, twelve prototypes, generated kit text and reviewed CLI messages were localized; compatibility with Italian Markdown saves is regression-tested. Brancalonia now has 24 indexed English companions (275 original seed IDs); 42 historical sections remain untranslated. The 33 adapter inventory and selected semantic comparisons are not exhaustive certification. Fast Master 1.0.1 hotfix behavior was compared against upstream. Human English actual play and full rights/dependency review remain open. No merge or guarantee activation authorized.
+
+## Current indexed cultural coverage
+All 66 indexed cultural sections now have English companions. Original corpus remains byte-identical; unindexed passages remain source references. Consult V06-RELEASE-CHECKLIST.md for current outstanding gates.

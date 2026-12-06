@@ -64,3 +64,5 @@ Subsequent: six V0.48–V0.49 companions (48 original seed IDs); cumulative 48 c
 Subsequent: six V0.46–V0.47 companions (44 original seed IDs); cumulative 54 companions, 595 seeds, 12 historical sections without static companion.
 
 Subsequent: five V0.44–V0.45 companions (32 original seed IDs); cumulative 59 companions, 627 seeds, seven historical sections without static companion.
+
+Subsequent: seven remaining indexed sections translated, all 66 companions now present, 669 original table IDs (651 C-series, six B37 settlements and twelve R37 rumors). Static coverage of index complete, not whole ten-file corpus nor independent semantic validation.
