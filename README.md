@@ -4,7 +4,7 @@
 
 **Play your role, now it's your roll. Our vow? To make you say wow.**
 
-> **Status: Pre-release — V0.6 technical playtest candidate.** The source is available for controlled tests; it is not yet ready for public use as a validated product.
+> **Status: Public V0.6 — experimental technical playtest.** The source is available for controlled tests; it is not yet ready for public use as a validated product.
 
 RoleVow is the English-language edition of [Divertoscopio](https://github.com/massimilianobanini/divertoscopio), an AI-assisted tool for existing tabletop RPGs, not a new ruleset. No independent English human actual-play results are claimed.
 
@@ -20,7 +20,7 @@ https://github.com/massimilianobanini/rolevow
 Let's begin.
 ```
 
-If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The public technical playtest includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Fast Master Live for immediate help during play or Create my own RPG for the experimental Design Lab. RoleVow offers text-only play; no graphical map engine or viewer. The V0.6 branch remains a candidate until owner approval. See [release checklist](parity/V06-RELEASE-CHECKLIST.md). The Daggerheart adapter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
+If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The public technical playtest includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Fast Master Live for immediate help during play or Create my own RPG for the experimental Design Lab. RoleVow offers text-only play; no graphical map engine or viewer. V0.6 was published on main on 7 December 2026 (Europe/Rome); independent English gameplay validation remains open. See [release checklist](parity/V06-RELEASE-CHECKLIST.md). The Daggerheart adapter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
 
 ## Negative Price Ultra-Guarantee
 

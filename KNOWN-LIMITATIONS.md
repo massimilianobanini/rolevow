@@ -82,11 +82,11 @@ The RoleVow English programme is **ACTIVE since 19 November 2026 (Europe/Rome)**
 
 ## 10. Risk-ranked deployment gate
 
-**NO-GO** if any mandatory runtime/adapter file is inaccessible, a core safety/ownership invariant is contradicted, an SRD attribution is missing, a real-world privacy flow is undocumented, or a public claim overstates the evidence. Version and release gates A–H must pass on the exact candidate, followed by the owner's **“SÌ, PUBBLICA”** authorization. The public test candidate is not a validated product launch.
+**NO-GO** if any mandatory runtime/adapter file is inaccessible, a core safety/ownership invariant is contradicted, an SRD attribution is missing, a real-world privacy flow is undocumented, or a public claim overstates the evidence. Version and release gates A–H govern a validated product launch. The owner authorized the V0.6 public technical playtest on 7 December 2026; this is not a validated product launch.
 
 ## V0.5.1 consolidation scope
 
-All 33 quickstarts are available as experimental entry paths, not as evidence of full system emulation. [Catalog](CATALOGO-GDR.md), [support matrix](SYSTEM-SUPPORT.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md) govern actual modes. The optional PEE and integrity modules load only after gate and real need. Brancalonia's indexed original culture and the Master PDF remain partly or wholly Italian; no complete localization, rules fidelity or legal approval is asserted. The candidate 1.1 financial policy is not active. The actual published [terms](guarantee/TERMS.md) remain unchanged.
+All 33 quickstarts are available as experimental entry paths, not as evidence of full system emulation. [Catalog](CATALOGO-GDR.md), [support matrix](SYSTEM-SUPPORT.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md) govern actual modes. The optional PEE and integrity modules load only after gate and real need. Brancalonia has 66 English indexed companions; the original cultural sources, unindexed specialist material and the Master PDF retain Italian content. No complete localization, rules fidelity or legal approval is asserted. The candidate 1.1 financial policy is not active. The actual published [terms](guarantee/TERMS.md) remain unchanged.
 
 ## V0.6 candidate spatial scope
 The map rendering engine and viewer are intentionally excluded. Optional numerical geometry, known-view data and text descriptions remain. No automatic 3D, SVG, HTML or VTT map. Landing and ordinary functional interfaces are not gameplay maps.
