@@ -50,3 +50,5 @@ This report is development evidence, not a release approval. Main remains unchan
 Added six V0.60–V0.61 English companions, retaining all 72 source seed IDs and source hashes. Twelve companions cover 147 source seeds across V0.60–V0.63; 54 indexed historical sections still lack static English companions. Original corpus remains unchanged. Full semantic and legal review remain open.
 
 Subsequent: six additional companions V0.58–V0.59, 64 original seed IDs; cumulative 18 indexed English companions, 211 source seed IDs, 48 historical sections without static companion.
+
+Subsequent: six additional companions V0.56–V0.57, 64 original seed IDs; cumulative 24 indexed English companions, 275 seed IDs, 42 historical sections without static companion.
