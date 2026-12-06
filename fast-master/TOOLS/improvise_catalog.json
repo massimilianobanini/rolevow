@@ -1,0 +1,686 @@
+[
+  {
+    "id": "i001",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Mira Rame",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i002",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Dorin Braciapietra",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i003",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Tessa Olmoverde",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i004",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Nerio Velloriva",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i005",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Alba dei Gelsi",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i006",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Rovo Setteponti",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i007",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Irene Serra",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i008",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Dario Riva",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i009",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Marta Neri",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i010",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Luca Valli",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i011",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ada Costa",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i012",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Nora Fabbri",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i013",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Vela Nadir",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i014",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ivo Quasar",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i015",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ada Kepler",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i016",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Nox Sidera",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i017",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Mira Vettore",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i018",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Taro Zenith",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i019",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Mira",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i020",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ada",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i021",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Neri",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i022",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Tessa",
+    "detail": "Nome originale di esempio"
+  },
+  {
+    "id": "i023",
+    "kind": "npc",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "shelter"
+    ],
+    "label": "Mira, custode",
+    "detail": "Raddrizza ogni oggetto fuori posto. Vuole finire il turno senza guai. «Che cosa vi serve?»"
+  },
+  {
+    "id": "i024",
+    "kind": "npc",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "negotiation"
+    ],
+    "label": "Ada, mediatrice",
+    "detail": "Conta sulle dita le condizioni. Vuole un accordo chiaro. «Che cosa siete disposti a concedere?»"
+  },
+  {
+    "id": "i025",
+    "kind": "npc",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "workshop"
+    ],
+    "label": "Dorin, artigiano",
+    "detail": "Maniche rimboccate e un pollice fasciato. Vuole completare un ordine. «Posso farlo, ma non oggi.»"
+  },
+  {
+    "id": "i026",
+    "kind": "npc",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Irene, addetta al banco",
+    "detail": "Riordina le ricevute. Vuole evitare un malinteso. «Vediamo insieme che cosa manca.»"
+  },
+  {
+    "id": "i027",
+    "kind": "npc",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "workshop"
+    ],
+    "label": "Vela, tecnico",
+    "detail": "Appunta i guasti su un taccuino. Vuole evitare ritardi. «Prima mi serve una diagnosi.»"
+  },
+  {
+    "id": "i028",
+    "kind": "shop",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market",
+      "workshop"
+    ],
+    "label": "Il Filo di Rame",
+    "detail": "Bottega di riparazioni: attrezzi comuni, cinghie e minuteria; disponibilità e prezzi da confermare."
+  },
+  {
+    "id": "i029",
+    "kind": "shop",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Banco 17",
+    "detail": "Emporio di quartiere: articoli ordinari e materiali di consumo; disponibilità e prezzi da confermare."
+  },
+  {
+    "id": "i030",
+    "kind": "shop",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market",
+      "workshop"
+    ],
+    "label": "Officina Orbita",
+    "detail": "Ricambi ordinari e strumenti di manutenzione; compatibilità e prezzi da confermare."
+  },
+  {
+    "id": "i031",
+    "kind": "shop",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Banco delle Scorte",
+    "detail": "Piccolo punto vendita di beni comuni; scegliere le merci effettivamente disponibili e la valuta locale."
+  },
+  {
+    "id": "i032",
+    "kind": "goods",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "workshop"
+    ],
+    "label": "Kit di manutenzione",
+    "detail": "Materiali di consumo per piccole riparazioni; nessun bonus meccanico implicito."
+  },
+  {
+    "id": "i033",
+    "kind": "goods",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "travel",
+      "supplies"
+    ],
+    "label": "Scorte da viaggio",
+    "detail": "Materiali ordinari da definire secondo ambiente e regole; quantità e costo da confermare."
+  },
+  {
+    "id": "i034",
+    "kind": "goods",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Contenitori riutilizzabili",
+    "detail": "Oggetti pratici per trasportare beni; capacità da definire."
+  },
+  {
+    "id": "i035",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "travel",
+      "delay"
+    ],
+    "label": "Ritardo alla partenza",
+    "detail": "Un ritardo plausibile rende utile scegliere tra aspettare o cercare un percorso alternativo; nessuna scadenza aggiunta."
+  },
+  {
+    "id": "i036",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "weather",
+      "shelter"
+    ],
+    "label": "Cambio del tempo",
+    "detail": "Una variazione osservabile invita a decidere se proseguire o ripararsi; nessuna penalità automatica."
+  },
+  {
+    "id": "i037",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Piccolo disguido al banco",
+    "detail": "Due richieste arrivano insieme; si può aspettare, negoziare o rinunciare."
+  },
+  {
+    "id": "i038",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "tense"
+    ],
+    "requires": [
+      "transport",
+      "delay"
+    ],
+    "label": "Accesso temporaneamente occupato",
+    "detail": "Proposta: un passaggio già esistente richiede attesa o un accordo; non rendere impossibili le altre vie."
+  },
+  {
+    "id": "i039",
+    "kind": "rumor",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market",
+      "supplies"
+    ],
+    "label": "Voce sulle scorte",
+    "detail": "«Dicono che prossimamente sarà più difficile rifornirsi.» Verità non determinata: confermare prima di inserirla."
+  },
+  {
+    "id": "i040",
+    "kind": "rumor",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "travel",
+      "delay"
+    ],
+    "label": "Voce sul viaggio",
+    "detail": "«Ho sentito che qualcuno ha dovuto aspettare a lungo.» Verità non determinata: stabilire fonte, fatto e distorsione."
+  },
+  {
+    "id": "i041",
+    "kind": "rumor",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "contact"
+    ],
+    "label": "Voce sul contatto",
+    "detail": "«Pare che quella persona accetti di parlare solo su appuntamento.» Verità non determinata."
+  },
+  {
+    "id": "i042",
+    "kind": "reward",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "contact"
+    ],
+    "label": "Aiuto logistico",
+    "detail": "Proposta di un favore concreto da parte di un soggetto in grado di concederlo; nessuna promessa o spesa già maturata."
+  },
+  {
+    "id": "i043",
+    "kind": "reward",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "supplies"
+    ],
+    "label": "Materiali utili",
+    "detail": "Proposta di materiali ordinari compatibili con le scorte effettive; nessun oggetto magico o premio ufficiale implicito."
+  },
+  {
+    "id": "i044",
+    "kind": "reward",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "negotiation",
+      "authority"
+    ],
+    "label": "Accesso concordato",
+    "detail": "Proposta di accesso legittimo da parte di chi può concederlo; non sostituisce una ricompensa già promessa."
+  },
+  {
+    "id": "i045",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "delay"
+    ],
+    "label": "Ritardo recuperabile",
+    "detail": "Se la causa e il tempo trascorso lo consentono, rivedi il piano senza spostare arbitrariamente la scadenza."
+  },
+  {
+    "id": "i046",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "damage",
+      "workshop"
+    ],
+    "label": "Riparazione necessaria",
+    "detail": "Se il danno accertato lo richiede, valuta riparazione o sostituzione; costo e tempi da definire secondo regole e stato."
+  },
+  {
+    "id": "i047",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "negotiation"
+    ],
+    "label": "Controproposta",
+    "detail": "Se il negoziatore ha autorità, propone una condizione alternativa; i PG possono rifiutare."
+  },
+  {
+    "id": "i048",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "authority"
+    ],
+    "label": "Richiesta di spiegazioni",
+    "detail": "Se l’autorità conosce davvero l’accaduto e può intervenire, chiede chiarimenti; nessuna colpevolezza o sanzione automatica."
+  }
+]
