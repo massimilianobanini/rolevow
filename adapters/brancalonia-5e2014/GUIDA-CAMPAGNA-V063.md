@@ -106,3 +106,6 @@ Three or more genuinely simultaneous intents sharing scarce resource, mandate, i
 Evaluate benefit and cost separately: beneficiaries, potential losers, capacity, maintenance, demand and horizon. Risk not outcome; don't infer crowding, discontent or damage without evidence. Works can last decades or degrade with documented causes; retain improvements/adaptations. Mitigation can prevent harm without removing benefit. No automatic Nomea, Taglia or blame for donor. Positive outcome may remain simply positive.
 
 Source: pinned Divertoscopio V0.63 guide at https://github.com/massimilianobanini/divertoscopio/blob/0d847fd6c5d4612ffd2a9c892231f64736cc8551/adapters/brancalonia-5e2014/GUIDA-CAMPAGNA-V063.md . English operational translation; no new RAW or graphical system.
+
+### English section companions
+For the six V0.62/V0.63 sections, consult `culture-en/INDEX.json` and its English companion first. Check the indexed source hash for provenance. For other historical or specialist sections use the original indexed source and translate only the relevant material into English. Do not claim a complete static English corpus.
