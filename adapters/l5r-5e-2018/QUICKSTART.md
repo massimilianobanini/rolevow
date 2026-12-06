@@ -29,7 +29,7 @@ Not new rules or exclusive claims. Don't repeat setup if already chosen.
 
 **Example:** A superior gives an order conflicting with your relationships; choose how to respond.
 
-**You might prefer something else if:** For swashbuckling and spectacular action, consider 7th Sea when its English profile is available.
+**You might prefer something else if:** For swashbuckling and spectacular action, consider the separate 7th Sea 2e profile, within its declared support limits.
 
 **How it plays:** Character sheet, approaches and emotional resources.
 

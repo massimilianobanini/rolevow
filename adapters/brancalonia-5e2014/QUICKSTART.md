@@ -11,7 +11,7 @@ Group means hosted multiplayer, not cross-account synchronization. One orientati
 3. Type of knave.
 4. Place or region.
 5. Odd job and tone: escort / brawl / village mishap / investigation / other.
-6. How much risk and what atmosphere?
+6. How much risk: low, medium or high?
 
 **Reply in one sentence**, even only what's relevant. Example: "A knave in a coastal village, comic tone." Or "Choose everything for me" (delegable fields only) or "Customize in Depth".
 
