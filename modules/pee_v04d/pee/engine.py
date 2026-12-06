@@ -10,7 +10,7 @@ OPS = {'stairs':'multi_floor','shape':'collision','place':'collision',
        'hazard_step':'environment','key_bind':'keys','key_acquire':'keys',
        'key_unlock':'keys'}
 QUERIES = {'floors':'multi_floor','los':'line_of_sight','light':'dynamic_lighting',
-           'path':'tactical_grid','map':'renderer','content':'content','key_plan':'keys',
+           'path':'tactical_grid','content':'content','key_plan':'keys',
            'hazards':'environment'}
 
 def load(name):
@@ -68,7 +68,7 @@ class Engine(Dungeon):
         if self.s['mode']=='grid' and (f.get('shapes') or f.get('stairs')):
             # Legacy rectangles are not authoritative for advanced geometry.
             for r in v['rooms']:r.pop('rect',None)
-            v['advanced_map_available']=True
+            v['advanced_spatial_data_available']=True
         return v
 
     def query(self,name,**args):

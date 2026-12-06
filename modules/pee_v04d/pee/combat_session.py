@@ -16,7 +16,7 @@ class CombatSession(SpatialSession):
         self.archive=narrative_archive;self.reconciliation=reconciliation;self.initial=self.scene.snapshot();self._expected_hash=digest(self.initial);self.commands=[];self.receipts={}
     def player_output(self,observer,name='view',*,master=False,**options):
         if master is not True:raise ValueError('destinatario non autorizzato')
-        if name not in ('effect_preview','effect_map','effects_map','known_threat_overlay','threat_map'):
+        if name not in ('effect_preview','known_threat_overlay'):
             return super().player_output(observer,name,master=master,**options)
         self._verify_authority();return self.scene.query(name,observer=observer,**options)
     def master_query(self,name,*,master=False,**options):

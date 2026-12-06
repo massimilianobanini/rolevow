@@ -80,9 +80,9 @@ class SceneCombat(SceneNext):
             # Omit even empty key unless an explicit announcement exists for this observer.
             if self.s.get('effects_ext',{}).get('announcements',{}).get(a['observer']):v['effects']=load('persistent_effects').projected(self.s,a['observer'],v)
             return v
-        if name in ('effect_preview','effect_map'):
+        if name=='effect_preview':
             v=load('known_combat_geometry').project(self.s,a['observer'],self.query('view',observer=a['observer']));r=load('effect_preview').player(v,a)
-            return r if name=='effect_preview' else load('effect_renderer').render(v,r,a)
+            return r
         if name in ('effect_master','cover_combat','relation','flank','sneak_preview','facing','formation','threats','combat_pending','effect_state','ranged_proximity','attack_geometry','effect_channels'):
             if a.get('master') is not True:raise ValueError('solo Master')
             if name=='effect_channels':
@@ -103,10 +103,9 @@ class SceneCombat(SceneNext):
             if name=='effect_state':return deepcopy(self.s.get('effects_ext',{}))
             if name in ('formation','threats','ranged_proximity'):
                 return load('tactical_relationships').query(self.s,name,a)
-        if name in ('known_threat_overlay','threat_map'):
+        if name=='known_threat_overlay':
             v=self.query('view',observer=a['observer']);r=load('tactical_relationships').player_overlay(v,a)
-            return r if name=='known_threat_overlay' else load('effect_renderer').render(v,{'cells':[{'at':q,'inclusion':'included'} for q in r['cells']]},a)
-        if name=='effects_map':return load('effect_renderer').render(self.query('view',observer=a['observer']),{'cells':[]},a)
+            return r
         return super().query(name,**a)
     def snapshot(self):return canonical({'version':VERSION,'config':self.config,'events':self.events,'state':self.s})
     @classmethod

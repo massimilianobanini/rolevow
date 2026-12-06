@@ -114,7 +114,6 @@ class TacticalScene:
         raise ValueError('operazione sconosciuta')
     def query(self,name,**a):
         if name=='view':return load('fog_of_war').view(self.s,a['observer'])
-        if name=='map':return load('fog_renderer').draw(self.query('view',**a),a)
         if name=='measure':
             v=self.query('view',**a);seen={tuple(x['at']):x['z'] for x in v['cells']};p,q=point(a['from']),point(a['to']);
             if p not in seen or q not in seen:return None
