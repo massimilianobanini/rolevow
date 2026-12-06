@@ -9,8 +9,8 @@
       "tense"
     ],
     "requires": [],
-    "label": "Mira Rame",
-    "detail": "Nome originale di esempio"
+    "label": "Mira Copper",
+    "detail": "Original example name"
   },
   {
     "id": "i002",
@@ -22,8 +22,8 @@
       "tense"
     ],
     "requires": [],
-    "label": "Dorin Braciapietra",
-    "detail": "Nome originale di esempio"
+    "label": "Dorin Emberstone",
+    "detail": "Original example name"
   },
   {
     "id": "i003",
@@ -35,8 +35,8 @@
       "tense"
     ],
     "requires": [],
-    "label": "Tessa Olmoverde",
-    "detail": "Nome originale di esempio"
+    "label": "Tessa Greenelm",
+    "detail": "Original example name"
   },
   {
     "id": "i004",
@@ -48,8 +48,8 @@
       "tense"
     ],
     "requires": [],
-    "label": "Nerio Velloriva",
-    "detail": "Nome originale di esempio"
+    "label": "Nerio Veilshore",
+    "detail": "Original example name"
   },
   {
     "id": "i005",
@@ -61,8 +61,8 @@
       "tense"
     ],
     "requires": [],
-    "label": "Alba dei Gelsi",
-    "detail": "Nome originale di esempio"
+    "label": "Alba Mulberry",
+    "detail": "Original example name"
   },
   {
     "id": "i006",
@@ -74,8 +74,8 @@
       "tense"
     ],
     "requires": [],
-    "label": "Rovo Setteponti",
-    "detail": "Nome originale di esempio"
+    "label": "Briar Sevenbridges",
+    "detail": "Original example name"
   },
   {
     "id": "i007",
@@ -88,7 +88,7 @@
     ],
     "requires": [],
     "label": "Irene Serra",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i008",
@@ -101,7 +101,7 @@
     ],
     "requires": [],
     "label": "Dario Riva",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i009",
@@ -114,7 +114,7 @@
     ],
     "requires": [],
     "label": "Marta Neri",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i010",
@@ -127,7 +127,7 @@
     ],
     "requires": [],
     "label": "Luca Valli",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i011",
@@ -140,7 +140,7 @@
     ],
     "requires": [],
     "label": "Ada Costa",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i012",
@@ -153,7 +153,7 @@
     ],
     "requires": [],
     "label": "Nora Fabbri",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i013",
@@ -166,7 +166,7 @@
     ],
     "requires": [],
     "label": "Vela Nadir",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i014",
@@ -179,7 +179,7 @@
     ],
     "requires": [],
     "label": "Ivo Quasar",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i015",
@@ -192,7 +192,7 @@
     ],
     "requires": [],
     "label": "Ada Kepler",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i016",
@@ -205,7 +205,7 @@
     ],
     "requires": [],
     "label": "Nox Sidera",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i017",
@@ -218,7 +218,7 @@
     ],
     "requires": [],
     "label": "Mira Vettore",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i018",
@@ -231,7 +231,7 @@
     ],
     "requires": [],
     "label": "Taro Zenith",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i019",
@@ -244,7 +244,7 @@
     ],
     "requires": [],
     "label": "Mira",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i020",
@@ -257,7 +257,7 @@
     ],
     "requires": [],
     "label": "Ada",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i021",
@@ -270,7 +270,7 @@
     ],
     "requires": [],
     "label": "Neri",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i022",
@@ -283,7 +283,7 @@
     ],
     "requires": [],
     "label": "Tessa",
-    "detail": "Nome originale di esempio"
+    "detail": "Original example name"
   },
   {
     "id": "i023",
@@ -297,8 +297,8 @@
     "requires": [
       "shelter"
     ],
-    "label": "Mira, custode",
-    "detail": "Raddrizza ogni oggetto fuori posto. Vuole finire il turno senza guai. «Che cosa vi serve?»"
+    "label": "Mira, caretaker",
+    "detail": "Straightens every misplaced object. Wants to finish the shift without trouble. “What do you need?”"
   },
   {
     "id": "i024",
@@ -312,8 +312,8 @@
     "requires": [
       "negotiation"
     ],
-    "label": "Ada, mediatrice",
-    "detail": "Conta sulle dita le condizioni. Vuole un accordo chiaro. «Che cosa siete disposti a concedere?»"
+    "label": "Ada, mediator",
+    "detail": "Counts the terms on her fingers. Wants a clear agreement. “What are you willing to concede?”"
   },
   {
     "id": "i025",
@@ -327,8 +327,8 @@
     "requires": [
       "workshop"
     ],
-    "label": "Dorin, artigiano",
-    "detail": "Maniche rimboccate e un pollice fasciato. Vuole completare un ordine. «Posso farlo, ma non oggi.»"
+    "label": "Dorin, artisan",
+    "detail": "Rolled sleeves and a bandaged thumb. Wants to finish an order. “I can do it, but not today.”"
   },
   {
     "id": "i026",
@@ -342,8 +342,8 @@
     "requires": [
       "market"
     ],
-    "label": "Irene, addetta al banco",
-    "detail": "Riordina le ricevute. Vuole evitare un malinteso. «Vediamo insieme che cosa manca.»"
+    "label": "Irene, counter clerk",
+    "detail": "Sorts receipts. Wants to avoid a misunderstanding. “Let's see what's missing.”"
   },
   {
     "id": "i027",
@@ -357,8 +357,8 @@
     "requires": [
       "workshop"
     ],
-    "label": "Vela, tecnico",
-    "detail": "Appunta i guasti su un taccuino. Vuole evitare ritardi. «Prima mi serve una diagnosi.»"
+    "label": "Vela, technician",
+    "detail": "Notes faults in a notebook. Wants to avoid delays. “First I need a diagnosis.”"
   },
   {
     "id": "i028",
@@ -373,8 +373,8 @@
       "market",
       "workshop"
     ],
-    "label": "Il Filo di Rame",
-    "detail": "Bottega di riparazioni: attrezzi comuni, cinghie e minuteria; disponibilità e prezzi da confermare."
+    "label": "The Copper Thread",
+    "detail": "Repair shop: ordinary tools, straps and small hardware; confirm availability and prices."
   },
   {
     "id": "i029",
@@ -388,8 +388,8 @@
     "requires": [
       "market"
     ],
-    "label": "Banco 17",
-    "detail": "Emporio di quartiere: articoli ordinari e materiali di consumo; disponibilità e prezzi da confermare."
+    "label": "Stall 17",
+    "detail": "Neighborhood general store: everyday goods and consumables; confirm availability and prices."
   },
   {
     "id": "i030",
@@ -404,8 +404,8 @@
       "market",
       "workshop"
     ],
-    "label": "Officina Orbita",
-    "detail": "Ricambi ordinari e strumenti di manutenzione; compatibilità e prezzi da confermare."
+    "label": "Orbit Workshop",
+    "detail": "Ordinary spare parts and maintenance tools; confirm compatibility and prices."
   },
   {
     "id": "i031",
@@ -419,8 +419,8 @@
     "requires": [
       "market"
     ],
-    "label": "Banco delle Scorte",
-    "detail": "Piccolo punto vendita di beni comuni; scegliere le merci effettivamente disponibili e la valuta locale."
+    "label": "Supply Counter",
+    "detail": "Small shop for everyday goods; choose stock actually available and the local currency."
   },
   {
     "id": "i032",
@@ -434,8 +434,8 @@
     "requires": [
       "workshop"
     ],
-    "label": "Kit di manutenzione",
-    "detail": "Materiali di consumo per piccole riparazioni; nessun bonus meccanico implicito."
+    "label": "Maintenance kit",
+    "detail": "Consumables for minor repairs; no implied mechanical bonus."
   },
   {
     "id": "i033",
@@ -450,8 +450,8 @@
       "travel",
       "supplies"
     ],
-    "label": "Scorte da viaggio",
-    "detail": "Materiali ordinari da definire secondo ambiente e regole; quantità e costo da confermare."
+    "label": "Travel supplies",
+    "detail": "Ordinary materials defined by environment and rules; confirm quantity and cost."
   },
   {
     "id": "i034",
@@ -465,8 +465,8 @@
     "requires": [
       "market"
     ],
-    "label": "Contenitori riutilizzabili",
-    "detail": "Oggetti pratici per trasportare beni; capacità da definire."
+    "label": "Reusable containers",
+    "detail": "Practical containers for carrying goods; capacity to be defined."
   },
   {
     "id": "i035",
@@ -481,8 +481,8 @@
       "travel",
       "delay"
     ],
-    "label": "Ritardo alla partenza",
-    "detail": "Un ritardo plausibile rende utile scegliere tra aspettare o cercare un percorso alternativo; nessuna scadenza aggiunta."
+    "label": "Departure delay",
+    "detail": "A plausible delay makes waiting or taking another route a meaningful choice; no added deadline."
   },
   {
     "id": "i036",
@@ -497,8 +497,8 @@
       "weather",
       "shelter"
     ],
-    "label": "Cambio del tempo",
-    "detail": "Una variazione osservabile invita a decidere se proseguire o ripararsi; nessuna penalità automatica."
+    "label": "Changing weather",
+    "detail": "An observable change invites a choice between continuing and sheltering; no automatic penalty."
   },
   {
     "id": "i037",
@@ -511,8 +511,8 @@
     "requires": [
       "market"
     ],
-    "label": "Piccolo disguido al banco",
-    "detail": "Due richieste arrivano insieme; si può aspettare, negoziare o rinunciare."
+    "label": "Minor counter mix-up",
+    "detail": "Two requests arrive together; wait, negotiate or withdraw."
   },
   {
     "id": "i038",
@@ -526,8 +526,8 @@
       "transport",
       "delay"
     ],
-    "label": "Accesso temporaneamente occupato",
-    "detail": "Proposta: un passaggio già esistente richiede attesa o un accordo; non rendere impossibili le altre vie."
+    "label": "Temporarily occupied passage",
+    "detail": "Proposal: an existing passage requires waiting or agreement; do not make alternatives impossible."
   },
   {
     "id": "i039",
@@ -542,8 +542,8 @@
       "market",
       "supplies"
     ],
-    "label": "Voce sulle scorte",
-    "detail": "«Dicono che prossimamente sarà più difficile rifornirsi.» Verità non determinata: confermare prima di inserirla."
+    "label": "Supply rumor",
+    "detail": "“They say supplies will be harder to get soon.” Truth undetermined: confirm before adopting."
   },
   {
     "id": "i040",
@@ -558,8 +558,8 @@
       "travel",
       "delay"
     ],
-    "label": "Voce sul viaggio",
-    "detail": "«Ho sentito che qualcuno ha dovuto aspettare a lungo.» Verità non determinata: stabilire fonte, fatto e distorsione."
+    "label": "Travel rumor",
+    "detail": "“I heard someone had to wait a long time.” Truth undetermined: establish source, fact and distortion."
   },
   {
     "id": "i041",
@@ -573,8 +573,8 @@
     "requires": [
       "contact"
     ],
-    "label": "Voce sul contatto",
-    "detail": "«Pare che quella persona accetti di parlare solo su appuntamento.» Verità non determinata."
+    "label": "Contact rumor",
+    "detail": "“Apparently that person only talks by appointment.” Truth undetermined."
   },
   {
     "id": "i042",
@@ -588,8 +588,8 @@
     "requires": [
       "contact"
     ],
-    "label": "Aiuto logistico",
-    "detail": "Proposta di un favore concreto da parte di un soggetto in grado di concederlo; nessuna promessa o spesa già maturata."
+    "label": "Logistical help",
+    "detail": "Proposed practical favor from someone able to grant it; no promise or expenditure already incurred."
   },
   {
     "id": "i043",
@@ -603,8 +603,8 @@
     "requires": [
       "supplies"
     ],
-    "label": "Materiali utili",
-    "detail": "Proposta di materiali ordinari compatibili con le scorte effettive; nessun oggetto magico o premio ufficiale implicito."
+    "label": "Useful materials",
+    "detail": "Proposed ordinary materials consistent with actual stock; no implied magic item or official reward."
   },
   {
     "id": "i044",
@@ -619,8 +619,8 @@
       "negotiation",
       "authority"
     ],
-    "label": "Accesso concordato",
-    "detail": "Proposta di accesso legittimo da parte di chi può concederlo; non sostituisce una ricompensa già promessa."
+    "label": "Agreed access",
+    "detail": "Proposed lawful access from someone able to grant it; does not replace a promised reward."
   },
   {
     "id": "i045",
@@ -634,8 +634,8 @@
     "requires": [
       "delay"
     ],
-    "label": "Ritardo recuperabile",
-    "detail": "Se la causa e il tempo trascorso lo consentono, rivedi il piano senza spostare arbitrariamente la scadenza."
+    "label": "Recoverable delay",
+    "detail": "If cause and elapsed time permit, revise the plan without arbitrarily changing the deadline."
   },
   {
     "id": "i046",
@@ -650,8 +650,8 @@
       "damage",
       "workshop"
     ],
-    "label": "Riparazione necessaria",
-    "detail": "Se il danno accertato lo richiede, valuta riparazione o sostituzione; costo e tempi da definire secondo regole e stato."
+    "label": "Repair needed",
+    "detail": "If confirmed damage warrants it, consider repair or replacement; determine cost and time from rules and state."
   },
   {
     "id": "i047",
@@ -665,8 +665,8 @@
     "requires": [
       "negotiation"
     ],
-    "label": "Controproposta",
-    "detail": "Se il negoziatore ha autorità, propone una condizione alternativa; i PG possono rifiutare."
+    "label": "Counteroffer",
+    "detail": "If the negotiator has authority, they propose an alternative condition; PCs may decline."
   },
   {
     "id": "i048",
@@ -680,7 +680,7 @@
     "requires": [
       "authority"
     ],
-    "label": "Richiesta di spiegazioni",
-    "detail": "Se l’autorità conosce davvero l’accaduto e può intervenire, chiede chiarimenti; nessuna colpevolezza o sanzione automatica."
+    "label": "Request for an explanation",
+    "detail": "If an authority actually knows what happened and can intervene, they ask for clarification; no automatic guilt or sanction."
   }
 ]

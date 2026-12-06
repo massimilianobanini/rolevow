@@ -52,7 +52,7 @@ def load_catalog():
         need(len(raw)<=256000)
         return validate_catalog(json.loads(raw.decode('utf-8'),object_pairs_hook=unique_object))
     except (OSError,ValueError,UnicodeError,RecursionError):
-        raise Invalid('Catalogo non disponibile o non valido') from None
+        raise Invalid('Catalog unavailable or invalid') from None
 
 def propose(request):
     """Return original candidates only. Context tags are caller-confirmed, not inferred.
