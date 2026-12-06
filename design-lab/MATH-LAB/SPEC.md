@@ -1,0 +1,18 @@
+# DL-MATH-1 — specifica tecnica
+Utility Python 3 standard library, non mutante: recuperare insieme `TOOLS/math_lab.py` e `TOOLS/project_io.py` dalla stessa revisione. Per i soli calcoli non servono jsonschema o file SCHEMAS; per validare un progetto servono entrambi. Vedi `TOOLS/README.md`. CLI: `python design-lab/TOOLS/math_lab.py richiesta.json` (JSON di massimo 100 kB, output JSON, errori espliciti). Nessuna esecuzione di formule o codice da input. Non richiedere all'autore di eseguire il comando. Frazioni esatte e valori decimali approssimati; mantenere la frazione per i confronti. Nessun input con esponente o float per le probabilità: usare stringhe `1/2` o `0.5`, o interi 0/1. Gli input di probabilità hanno denominatore massimo 10^9.
+
+| kind | Input oltre kind | Risultato |
+|---|---|---|
+| dice | n, sides, target, bonus=0, mode=sum/max/min | distribuzione, successo ≥ soglia, media |
+| bands | dice (n,sides,bonus?,mode?), thresholds | probabilità di intervalli ordinati, estremo inferiore incluso |
+| opposed | a,b (specifiche dadi) | vittoria stretta, pareggio, sconfitta separati |
+| damage | dice, hit, armor=0 | media e distribuzione, mancato colpo=0, danno max(0,tiro-armatura), indipendenza tiro/colpo |
+| independent | probs (lista), k | probabilità di almeno k successi indipendenti anche con probabilità diverse |
+| conditional | initial, success, steps, transitions | distribuzione degli stati al termine di N passi; probabilità di trovarsi in uno stato successo |
+| monte_carlo | n,sides,target,bonus?,mode?,trials?,seed? | stima, n, seed, successi, intervallo Wilson nominale 95%, confronto esatto |
+| compare | a,b (specifiche dadi), targets | probabilità per soglia e differenza B−A |
+| resource | initial,delta,steps,cap? | traiettoria a delta costante, prima azione bloccata per risorsa insufficiente, indicatore delta positivo senza cap |
+
+Dadi 1–30, facce 2–100, bonus intero ±10000. Modalità max/min prendono solo il maggiore/minore; non sono keep-highest-k. Nessun critico, esplosione, rilancio o regola speciale implicita. Le soglie sono intere. Sfide indipendenti: 1–60 prove. Sfide condizionate: massimo 50 stati, 60 passi, somma delle transizioni uscenti esattamente 1 e denominatore comune massimo 10^9. Gli stati possono codificare risorse, difficoltà o esiti precedenti; nessuna decisione del giocatore automatica, ogni politica di scelta deve essere formalizzata separatamente. Per probabilità di aver raggiunto il successo entro N passi, rendere gli stati di successo assorbenti; in generale il risultato rappresenta la presenza nello stato di successo esattamente al passo N. Una fase temporale può essere codificata nello stato; nessun supporto generico di transizioni dipendenti dal tempo. Risorse: delta costante, cap facoltativo, niente costi indiretti; massimo 10000 passi. L'indicatore non dimostra cicli abusivi multi-azione. Simulazioni: massimo 200000 prove e 3 milioni di tiri, seed intero non negativo a 64 bit, Python random.Random; riportare versione Python per riproducibilità. Intervallo Wilson descrive incertezza campionaria in ipotesi Bernoulli indipendente, non errore del modello. Il laboratorio non usa il motore RC3 per simulare intere campagne e non garantisce bilanciamento.
+
+Esempio autonomo: `{"kind":"dice","n":2,"sides":6,"target":8}` restituisce una probabilità di successo esatta 5/12 e una media 7. Le regressioni riproducibili sono in `TESTS/test_math_lab.py`. Per esportazione evidenze usare JSON e, quando richiesto, CSV appiattito con intestazioni e versione del modello: generazione CSV automatica dedicata rinviata. Nessun dato del progetto viene modificato dall'utility.
