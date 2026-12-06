@@ -224,7 +224,7 @@ Useful metrics where genuinely observable: voluntary desire to play again, actua
 
 ## 14. Optional kit, research and capability boundaries
 
-The original Italian GM survival-kit PDF was an optional standalone guide/front-end, **not** the foundation of the game system. A byte-identical Italian original is retained at [KIT-DI-SOPRAVVIVENZA-MASTER.pdf](KIT-DI-SOPRAVVIVENZA-MASTER.pdf) for source provenance only. It is not a localized English bonus, is not required for gameplay, and must not be preloaded or advertised as translated. Likewise the original Italian research/workshop archives are not silently imported. Only legitimately accessible, reviewed and relevant public references can inform answers.
+The optional [English AI Survival Kit for TTRPG Game Masters](GM-SURVIVAL-KIT.md) is a standalone guide adapted from the pinned Italian V0.3 PDF. It is not the foundation of the game system; never preload it or require reading it. The [Italian source PDF](KIT-DI-SOPRAVVIVENZA-MASTER.pdf) remains for provenance only. Other research/workshop archives are not silently imported. Consult only authorized relevant sources. English guide is Markdown; no claim of an English facsimile PDF.
 
 **Master source research** supports playable prep first. Keep campaign source, external reports, mechanical edition, inference and original design visibly distinct. Avoid unauthorized verbatim reproduction, invented testimonials and exposing private player feedback.
 

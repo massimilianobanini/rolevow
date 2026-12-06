@@ -33,3 +33,6 @@ The Negative Price Ultra-Guarantee expresses the operator’s commitment to genu
 See [STRESS-TEST.md](STRESS-TEST.md), [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md), [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [PRIVACY.md](PRIVACY.md). ChatGPT is a separate service with its own limits.
 
 Current public parity source: Divertoscopio `6e99a0c1b1680f2e65de934dc3cdc237a27ada51` (V0.5); earlier editorial provenance `41e1e350d3ec72e64dc04a8818a608ddf0d9b4c0` remains historical. Provisional upstream support estimates are identified separately from independent English validation in [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md).
+
+## Optional Game Master resource
+[The AI Survival Kit for TTRPG Game Masters — English edition](master/GM-SURVIVAL-KIT.md). A practical standalone guide and prompt collection; never required for play. Use only the relevant chapter when requested.
