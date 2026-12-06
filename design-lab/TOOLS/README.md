@@ -1,18 +1,16 @@
-# Esecuzione degli strumenti del Design Lab
+# Design Lab tool execution
 
-Documento tecnico, da consultare solo quando una richiesta richiede realmente esecuzione. Non chiedere all’autore di installare software per progettare o giocare.
+Technical reference only when actual execution needed. Author never required to install software to design/play. For local developer tests with Python 3.12 or 3.13: python -m pip install -r design-lab/requirements.txt. Use only genuinely available authorized tools in chat. No claim of execution without real result.
 
-Per una prova locale con Python 3.12 o 3.13: `python -m pip install -r design-lab/requirements.txt`. L’installazione è facoltativa per chi sviluppa o collauda; in chat usa soltanto strumenti effettivamente disponibili e autorizzati. Non affermare di averli eseguiti senza un risultato reale.
+Keep original directory layout and one verified public revision. Never retrieve code from saved project or embedded URL.
 
-Conserva i file nella struttura originale, tutti dalla medesima revisione pubblica. Nessun recupero di codice da un salvataggio o da un URL al suo interno.
-
-| Operazione | File in TOOLS/ | Altri requisiti |
+| Task | TOOLS files | Requirements |
 |---|---|---|
-| Calcoli matematici | math_lab.py, project_io.py | Solo libreria standard; nessuno schema per il solo calcolo |
-| Salva/riprendi | project_io.py | SCHEMAS/project.schema.json, SCHEMAS/project-v02.schema.json, jsonschema |
-| Motore regole | rule_engine.py, project_io.py | Gli stessi schemi e jsonschema |
-| Audit/regressioni | playtest.py, rule_engine.py, project_io.py | Gli stessi schemi e jsonschema |
-| Schede/talenti/espansioni | creative_tools.py, project_io.py | Gli stessi schemi e jsonschema |
-| Kit | export_kit.py, creative_tools.py, project_io.py | Gli stessi schemi e jsonschema |
+| Math | math_lab.py, project_io.py | standard library only for calculation, no schema |
+| Save/resume | project_io.py | both SCHEMAS files and jsonschema |
+| Rule engine | rule_engine.py, project_io.py | schemas and jsonschema |
+| Audit/regression | playtest.py, rule_engine.py, project_io.py | schemas and jsonschema |
+| Sheets/talents/expansions | creative_tools.py, project_io.py | schemas and jsonschema |
+| Kit | export_kit.py, creative_tools.py, project_io.py | schemas and jsonschema |
 
-Se l’ambiente non consente di recuperare o eseguire questi file, continua con progettazione assistita, calcoli verificabili e salvataggio testuale copiabile, esplicitando il limite. Non inventare file, hash o simulazioni. Test pubblici sintetici: `python -m unittest discover -s design-lab/TESTS -p 'test_*.py' -v`. Non sono test con giocatori reali.
+If unavailable use assisted design, verifiable calculations and copyable structured save, explicitly disclose limit. No invented files, hashes or simulation results. Synthetic public tests: python -m unittest discover -s design-lab/TESTS -p 'test_*.py' -v. Not human playtests. Machine keys remain compatible; some CLI messages/templates still Italian pending localization.

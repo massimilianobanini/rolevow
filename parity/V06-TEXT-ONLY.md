@@ -8,3 +8,6 @@ Pinned public Divertoscopio source: 0d847fd6c5d4612ffd2a9c892231f64736cc8551. Ro
 - Gross-cap decision: €20 gross per calendar month and €100 gross cumulative phase fund per project, €1 net, fees included, no shared funds; prospective only, live terms and backends unchanged. Historical uncapped synthetic scenario is not authorized policy.
 - Narrative/CHASE: English operational instructions staged in CORE, PLAYER, MASTER, START-HERE, V0.4, router and both D&D adapters; independent actual play and dedicated regression review pending.
 - Outstanding: full semantic parity, complete English localization, remaining documentation dependency audit and regression review, legal/source review, monetary operational cutover, English actual play. No main merge until owner explicitly approves release.
+
+## Consolidation checkpoint
+Renderer files and APIs removed; retained numerical geometry regression verified on the previous checkpoint. Fast Master catalog localized (48 records), English memory search added and eight synthetic utility regressions. All fourteen Design Lab branches and index, UX, state, save/restore, tool instructions and four specialized entry routes now English. Detailed SPEC files, examples, creative/export/human test materials and CLI output localization remain. Actual tests must be checked for this commit. No live terms change or publication.
