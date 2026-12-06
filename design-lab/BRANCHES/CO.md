@@ -1,28 +1,28 @@
-# Combattimenti e conflitti — ramo CO
+# Combat and conflicts — branch CO
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Come vuoi risolvere un conflitto?
-Esempi: Duello rapido; tattica a turni; confronto senza combattimento.
+## In plain language
+How do you want to resolve conflict?
+Examples: A quick duel; turn-based tactics; a noncombat confrontation.
 
-## Cosa puoi progettare
-- iniziativa
-- turni
-- azioni
-- difese
-- ferite
-- armature
-- conflitti sociali
-- fuga
-- resa
-- battaglie
+## What you can design
+- initiative
+- turns
+- actions
+- defenses
+- injuries
+- armor
+- social conflicts
+- escape
+- surrender
+- battles
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Verifica parità, ordine, reazioni, limiti, opzioni senza attacco, fine conflitto e conseguenze. Testa assenza di azioni e combinazioni.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Verify ties, order, reactions, limits, nonattack options, conflict ending and consequences. Test no-action states and combinations.
 
-## Collegamenti possibili
-ME, PG, PO. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+ME, PG, PO. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

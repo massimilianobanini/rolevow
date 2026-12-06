@@ -1,25 +1,25 @@
-# Strumenti per giocare — ramo ST
+# Tools for play — branch ST
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Quale materiale aiuterebbe davvero a giocare?
-Esempi: Una scheda di una pagina; tre avversari; una scena pronta.
+## In plain language
+What material would actually help people play?
+Examples: A one-page sheet; three opponents; a ready-to-play scene.
 
-## Cosa puoi progettare
-- schede
-- bestiari
-- tabelle
-- generatori
-- avventure
-- guida Master
+## What you can design
+- sheets
+- bestiaries
+- tables
+- generators
+- adventures
+- GM guide
 - tutorial
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Ricava campi dalle regole approvate, usa nomi comprensibili, non inventare valori o divulgare segreti; schede private editabili.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Derive fields from approved rules, use clear names, do not invent values or reveal secrets; private editable sheets.
 
-## Collegamenti possibili
-PG, ME, DO. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+PG, ME, DO. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

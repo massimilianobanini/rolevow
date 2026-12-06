@@ -1,27 +1,27 @@
-# Narrazione e relazioni — ramo NA
+# Narrative and relationships — branch NA
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Quali scelte devono cambiare la storia?
-Esempi: Indizi con più accessi; legami che cambiano; dilemmi con costi incompatibili.
+## In plain language
+Which choices should change the story?
+Examples: Clues with multiple access routes; changing bonds; dilemmas with incompatible costs.
 
-## Cosa puoi progettare
-- legami
-- reputazione
-- indizi
-- misteri
-- paura
+## What you can design
+- bonds
+- reputation
+- clues
+- mysteries
+- fear
 - stress
-- dilemmi
-- conseguenze
-- autorità
+- dilemmas
+- consequences
+- authority
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Distingui fatti, interpretazioni e segreti; evita indizi essenziali bloccati da un solo tiro, coercizione narrativa e metriche emotive inventate.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Separate facts, interpretations and secrets; avoid essential clues blocked by one roll, narrative coercion and invented emotional metrics.
 
-## Collegamenti possibili
-ID, MO, ME. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+ID, MO, ME. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

@@ -1,25 +1,25 @@
-# Identità ed esperienza — ramo ID
+# Identity and experience — branch ID
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Che cosa vuoi che i giocatori provino?
-Esempi: Tensione con risorse limitate; meraviglia con scoperte; commedia con conseguenze inattese.
+## In plain language
+What do you want players to experience?
+Examples: Tension with limited resources; wonder through discoveries; comedy with unexpected consequences.
 
-## Cosa puoi progettare
-- esperienza
-- tono
-- pubblico
-- durata
-- numero di giocatori
-- autorità narrativa
-- finale
+## What you can design
+- experience
+- tone
+- audience
+- duration
+- player count
+- narrative authority
+- ending
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Definisci decisione significativa e criterio di fine scena; non confondere emozione desiderata con divertimento misurato.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Define meaningful decisions and scene-ending criteria; distinguish intended emotion from measured enjoyment.
 
-## Collegamenti possibili
-NA, ME. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+NA, ME. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

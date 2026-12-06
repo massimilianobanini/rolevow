@@ -1,27 +1,27 @@
-# Meccaniche fondamentali — ramo ME
+# Core mechanics — branch ME
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Cosa può fare un giocatore e come decidiamo cosa succede?
-Esempi: Un dado con esiti graduati; spendere risorse; scelta narrativa condivisa.
+## In plain language
+What can a player do and how do we decide what happens?
+Examples: A die with graded outcomes; spending resources; shared narrative choice.
 
-## Cosa puoi progettare
-- azioni
-- dadi
-- carte
-- risoluzione senza caso
-- difficoltà
-- tempo
-- costi
-- conseguenze
-- pareggi
+## What you can design
+- actions
+- dice
+- cards
+- resolution without randomness
+- difficulty
+- time
+- costs
+- consequences
+- ties
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Definisci input, guardie, ordine, costi, esito e fallback; usa RULE-ENGINE e MATH-LAB solo se pertinente.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Define inputs, guards, order, costs, results and fallback; use RULE-ENGINE and MATH-LAB only if pertinent.
 
-## Collegamenti possibili
-ID, CO, PO. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+ID, CO, PO. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

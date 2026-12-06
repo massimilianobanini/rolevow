@@ -1,25 +1,25 @@
-# Magia e poteri — ramo PO
+# Magic and powers — branch PO
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Che prezzo o limite dovrebbe avere un potere?
-Esempi: Perdere ricordi; consumare energia; ottenere un effetto con conseguenza narrativa.
+## In plain language
+What cost or limit should a power have?
+Examples: Lose memories; consume energy; achieve an effect with a narrative consequence.
 
-## Cosa puoi progettare
-- magia libera
-- incantesimi
-- risorse
-- rituali
-- superpoteri
-- tecnologia
-- effetti collaterali
+## What you can design
+- freeform magic
+- spells
+- resources
+- rituals
+- superpowers
+- technology
+- side effects
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Definisci bersagli, durata, costo, cumulabilità, interazioni e fallimenti; non monetizzare emozioni senza consenso.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Define targets, duration, cost, stacking, interactions and failure; do not turn emotions into resources without consent.
 
-## Collegamenti possibili
-ME, CO, PR. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+ME, CO, PR. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

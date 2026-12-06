@@ -1,27 +1,27 @@
-# Esplorazione e sopravvivenza — ramo ES
+# Exploration and survival — branch ES
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Quali decisioni rendono interessante esplorare?
-Esempi: Scegliere itinerari; gestire scorte; scoprire luoghi senza contatori.
+## In plain language
+Which choices make exploration interesting?
+Examples: Choose routes; manage supplies; discover places without counters.
 
-## Cosa puoi progettare
-- viaggi
-- mappe
-- ambienti
-- meteo
-- risorse
-- incontri
-- fame
-- sete
-- orientamento
+## What you can design
+- travel
+- textual maps
+- environments
+- weather
+- resources
+- encounters
+- hunger
+- thirst
+- navigation
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Se pertinenti definisci durata, consumo, percorsi, ritorno e rischi; mappa testuale se strumenti assenti; non caricare motore grafico senza bisogno.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. When relevant define duration, consumption, routes, return and risks; use textual maps or graphs. No graphical engine.
 
-## Collegamenti possibili
-MO, ME, EC. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+MO, ME, EC. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

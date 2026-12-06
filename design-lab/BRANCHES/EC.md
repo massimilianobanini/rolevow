@@ -1,25 +1,25 @@
-# Economia e gestione — ramo EC
+# Economy and management — branch EC
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Che cosa deve essere scarso e che cosa vale la pena ottenere?
-Esempi: Baratto; prezzi variabili; creazione di oggetti con materiali finiti.
+## In plain language
+What should be scarce, and what is worth obtaining?
+Examples: Barter; variable prices; crafting with finite materials.
 
-## Cosa puoi progettare
-- valute
-- mercato
-- scambi
+## What you can design
+- currencies
+- market
+- exchanges
 - crafting
-- inventario
-- organizzazioni
-- insediamenti
+- inventory
+- organizations
+- settlements
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Definisci fonti e pozzi di risorse, limiti, tempi, conversioni e cicli di scambio. Testa conservazione e abusi; niente economia obbligatoria.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Define resource sources and sinks, limits, time, conversion and exchange loops. Test conservation and exploitation; no mandatory economy.
 
-## Collegamenti possibili
-ME, MO, PR. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+ME, MO, PR. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

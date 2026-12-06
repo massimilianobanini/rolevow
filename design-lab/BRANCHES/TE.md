@@ -1,25 +1,25 @@
-# Test delle regole — ramo TE
+# Rule testing — branch TE
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Quale dubbio vuoi verificare?
-Esempi: Troppi fallimenti; talento dominante; scena che si blocca.
+## In plain language
+What uncertainty do you want to investigate?
+Examples: Too many failures; a dominant talent; a scene that stalls.
 
-## Cosa puoi progettare
-- probabilità
-- simulazioni
-- abusi
-- combinazioni
-- limiti
-- regressioni
-- test umani
+## What you can design
+- probability
+- simulations
+- exploits
+- combinations
+- limits
+- regressions
+- human tests
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Carica MATH-LAB o PLAYTEST in base al bisogno. Distingui ipotesi, test eseguito e feedback umano.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Use MATH-LAB or PLAYTEST as needed. Distinguish hypotheses, executed tests and human feedback.
 
-## Collegamenti possibili
-ME, PR, CO. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+ME, PR, CO. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

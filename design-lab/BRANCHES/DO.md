@@ -1,24 +1,24 @@
-# Manuali e documentazione — ramo DO
+# Manuals and documentation — branch DO
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Chi deve usare il materiale e per fare cosa?
-Esempi: Una pagina per iniziare; guida Master; scheda di riferimento.
+## In plain language
+Who needs to use the material, and for what?
+Examples: A one-page quickstart; a GM guide; a reference sheet.
 
-## Cosa puoi progettare
+## What you can design
 - quickstart
-- esempi
-- manuali
-- licenze
-- impaginazione
-- condivisione
+- examples
+- manuals
+- licenses
+- layout
+- sharing
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Usa solo regole approvate, distingui lacune, fonti e pubblico; non spacciare backup privato per export giocatore. Export avanzato RC7.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Use approved rules, distinguish gaps, sources and audience; never present a private backup as a player export. Advanced export RC7.
 
-## Collegamenti possibili
-ST, ME. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+ST, ME. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.

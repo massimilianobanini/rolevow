@@ -1,25 +1,25 @@
-# Progressione — ramo PR
+# Progression — branch PR
 
-Carica solo se pertinente. Nessun campo obbligatorio per tutti i GDR.
+Load only if relevant. No field is mandatory for every TTRPG.
 
-## In parole semplici
-Come vuoi che un personaggio cambi giocando?
-Esempi: Talenti a scelta; progresso narrativo; abilità che migliorano con l’uso.
+## In plain language
+How should characters change through play?
+Examples: Optional talents; narrative progress; skills improving through use.
 
-## Cosa puoi progettare
-- esperienza
-- livelli
-- talenti
-- alberi
-- apprendimento
-- reputazione
-- eredità
+## What you can design
+- experience
+- levels
+- talents
+- trees
+- learning
+- reputation
+- legacy
 
-## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Definisci criteri di accesso, costi, prerequisiti e alternative; verifica cicli e percorsi inaccessibili. Nessuna crescita numerica obbligatoria.
+## Internal procedure
+Start with what is already decided. Ask only a missing material datum; otherwise present a concrete proposal and playable example. Define access criteria, costs, prerequisites and alternatives; check cycles and unreachable paths. Numerical growth is not mandatory.
 
-## Collegamenti possibili
-PG, ME, EC. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.
+## Possible links
+PG, ME, EC. Consult only if an actual dependency exists; do not turn suggestions into prerequisites.
 
-## Uscita
-Distingui proposta, decisione approvata, lacuna ed esclusione. Mostra una sola azione successiva consigliata. Nessuna modifica in PLAY; prova isolata, approvazione esplicita e salvataggio secondo CORE e SAVE-AND-RESTORE.
+## Output
+Distinguish a proposal, approved decision, gap and exclusion. Show one recommended next action. No modification during PLAY; isolated trial, explicit approval and saving under CORE and SAVE-AND-RESTORE.
