@@ -11,3 +11,6 @@ Pinned public Divertoscopio source: 0d847fd6c5d4612ffd2a9c892231f64736cc8551. Ro
 
 ## Consolidation checkpoint
 Renderer files and APIs removed; retained numerical geometry regression verified on the previous checkpoint. Fast Master catalog localized (48 records), English memory search added and eight synthetic utility regressions. All fourteen Design Lab branches and index, UX, state, save/restore, tool instructions and four specialized entry routes now English. Detailed SPEC files, examples, creative/export/human test materials and CLI output localization remain. Actual tests must be checked for this commit. No live terms change or publication.
+
+## Subsequent consolidation — current candidate scope
+The historical pending lists above are superseded in part by V06-RELEASE-CHECKLIST.md. Design Lab specialist Markdown contracts, twelve prototypes, generated kit text and reviewed CLI messages were localized; compatibility with Italian Markdown saves is regression-tested. Brancalonia now has 24 indexed English companions (275 original seed IDs); 42 historical sections remain untranslated. The 33 adapter inventory and selected semantic comparisons are not exhaustive certification. Fast Master 1.0.1 hotfix behavior was compared against upstream. Human English actual play and full rights/dependency review remain open. No merge or guarantee activation authorized.
