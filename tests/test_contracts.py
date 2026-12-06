@@ -23,8 +23,16 @@ def menu(path):
     return s.split('**START OF CANONICAL PLAYER-VISIBLE TEXT**',1)[1].split('**END OF CANONICAL PLAYER-VISIBLE TEXT**',1)[0].strip()
 
 class TechnicalIntegrityTests(unittest.TestCase):
-    def test_01_pre_release_readme(self):
-        s=source('README.md'); self.assertIn('Pre-release',s); self.assertIn('not yet ready for public use',s)
+    def test_01_public_experimental_release_readme(self):
+        s=source('README.md')
+        self.assertIn('Public V0.6 — experimental technical playtest',s)
+        self.assertIn('not yet ready for public use as a validated product',s)
+        self.assertIn('No independent English human actual-play results are claimed',s)
+        self.assertNotIn('remains a candidate until owner approval',s)
+        gate=source('parity/V06-RELEASE-CHECKLIST.md')
+        self.assertIn('Owner authorized public release',gate)
+        self.assertIn('Publication is not certification',gate)
+        self.assertIn('NOT ACTIVE',source('guarantee/ACTIVATION-1.1.md'))
 
     def test_02_public_test_status(self):
         s=source('README.md')
