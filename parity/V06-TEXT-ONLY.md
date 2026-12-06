@@ -1,0 +1,9 @@
+# RoleVow V0.6 — development checkpoint, NOT RELEASED
+
+Pinned public Divertoscopio source: 0d847fd6c5d4612ffd2a9c892231f64736cc8551. RoleVow parent 985c8cf1cb4498352a03add725b0743e217371ee. Owner requested text-only gameplay, Fast Master Live and complete Design Lab. No new graphics3d imports, no graphical rendering offered in the candidate entry routes. Keep textual dungeon descriptions, movement, distance, reach and cover. Existing PEE implementation, viewer and graphical tests require dependency audit and removal of rendering-specific components before release; do not misrepresent removal as already complete. Brand assets and functional non-map menus remain.
+
+## Status
+- Fast Master: 17 upstream paths present (8 condensed English contracts, 7 unchanged Python utilities, original JSON catalog and utility README). Entry routes updated to Flash and selective module use. Full semantic/English output review, dedicated utility tests, graphics metadata cleanup and English actual play pending.
+- Design Lab: all 57 upstream paths staged. Entry START, ROUTER, CORE and DESIGN-TREE localized; remaining specialist contracts, examples, tool messages and tests preserve original source pending English localization. Stable schema/protocol keys remain unchanged. Dedicated synthetic workflow added, outcome must be verified; no universal rules engine or human playtest claim.
+- Gross-cap decision: €20 gross per calendar month and €100 gross cumulative phase fund per project, €1 net, fees included, no shared funds; prospective only, live terms and backends unchanged. Historical uncapped synthetic scenario is not authorized policy.
+- Outstanding: narrative/CHASE integration, full semantic parity, complete English localization, text-only dependency cleanup and regression review, legal/source review, monetary operational cutover, English actual play. No main merge until owner explicitly approves release.

@@ -1,22 +1,22 @@
-# Albero delle possibilità
+# Design tree — optional exploration
 
-Mostra inizialmente quattro gruppi comprensibili (idea e mondo; regole e personaggi; prova e materiali; il tuo progetto), con un esempio pertinente. I 14 titoli sono disponibili quando l’utente chiede l’albero completo o espande i gruppi, mai una lista obbligatoria. Espandi solo su richiesta. Per ogni nodo mostra stato (aperto, proposta, deciso, escluso), dipendenze reali, prossimo passo; non inventare percentuali di completezza. L'autore può creare nuovi rami. Le dipendenze sotto sono suggerimenti, non prerequisiti universali.
+Show four intuitive groups first (idea/world; rules/characters; testing/materials; your project). Give relevant example. Fourteen areas on request, not compulsory checklist. Expand only selected branch, show actual status/dependencies/next step, no invented completion percentage. New branches allowed. Dependencies are suggestions, not universal requirements.
 
-| ID | Area | Sottoalbero esplorabile | Dipendenze tipiche |
+| ID | Area | Topics | Typical dependencies |
 |---|---|---|---|
-| ID | Identità ed esperienza | genere, tono, pubblico, emozioni, durata, numero di giocatori, autorità narrativa, con/senza Master, fine scena | nessuna |
-| ME | Meccaniche fondamentali | dadi/carte/token/nessuna casualità, difficoltà, successi parziali, costi, azioni, tempo, conseguenze, pareggi | ID |
-| PG | Personaggi | creazione, caratteristiche, abilità, classi, origini, talenti, difetti, legami, scheda | ID, ME |
-| PR | Progressione | esperienza, livelli, alberi, apprendimento, reputazione, ricompense, eredità | PG, ME |
-| CO | Conflitti | iniziativa, azioni, attacchi, difese, ferite, armature, conflitti narrativi e sociali, battaglie | ME, PG se presenti |
-| PO | Poteri | magia, mana, rituali, poteri liberi, superpoteri, tecnologia, effetti collaterali | ME, CO se presente |
-| MO | Mondo | geografia, culture, storia, politica, fazioni, ecosistemi, calendari, lingue | ID |
-| EC | Economia | valute, mercato, commercio, crafting, inventario, organizzazioni, insediamenti | ME, MO se presente |
-| NA | Narrazione e relazioni | legami, reputazione, indizi, misteri, paura, stress, dilemmi, conseguenze | ID, ME |
-| ES | Esplorazione | viaggi, mappe, ambienti, meteo, risorse, sopravvivenza | ME, MO se presente |
-| ST | Strumenti | schede, bestiario, tabelle, generatori, avventura, guida Master, tutorial | rami utilizzati |
-| TE | Test | probabilità, simulazioni, abusi, combinazioni, limiti, regressioni, test umani | regole da provare |
-| DO | Documentazione | quickstart, manuali, esempi, licenze, impaginazione, condivisione | regole approvate |
-| PJ | Progetto | salvataggio, backup, versioni, roadmap, varianti, espansioni, collaborazione | stato esistente |
+| ID | Identity and experience | Genre, tone, audience, emotions, duration, players, narrative authority, GM optional, scene end | none |
+| ME | Core mechanics | Dice/cards/tokens/no randomness, difficulty, partial success, costs, actions, time, ties | ID |
+| PG | Characters | Creation, attributes, skills, classes, origins, talents, flaws, bonds, sheet | ID, ME |
+| PR | Progression | XP, levels, trees, learning, reputation, rewards, legacy | PG, ME |
+| CO | Conflicts | Initiative, actions, attack, defense, harm, armor, narrative/social conflict, battles | ME, PG if present |
+| PO | Powers | Magic, mana, rituals, freeform powers, technology, side effects | ME, CO if present |
+| MO | World | Geography, culture, history, politics, factions, ecosystems, calendars, languages | ID |
+| EC | Economy | Currency, trade, crafting, inventory, organizations, settlements | ME, MO if present |
+| NA | Narrative and relationships | Bonds, reputation, clues, mysteries, fear, stress, dilemmas, consequences | ID, ME |
+| ES | Exploration | Travel, textual locations, weather, resources, survival | ME, MO if present |
+| ST | Tools | Sheets, bestiary, tables, generators, adventure, GM guide, tutorial | used branches |
+| TE | Testing | Probability, simulation, exploits, combinations, boundaries, regressions, human trials | rules to test |
+| DO | Documentation | Quickstart, manuals, examples, licenses, layout, sharing | approved rules |
+| PJ | Project | Save, backup, versions, roadmap, variants, expansions, collaboration | existing state |
 
-I rami descrivono argomenti progettabili, non funzioni software già eseguibili. In RC6 ogni ramo ha una guida dedicata in BRANCHES/ (indice BRANCHES/INDEX.json). Mostra al massimo 3–5 sottovoci pertinenti alla volta; «mostrami tutto» le espande. Usa esempi prima dei termini tecnici, una scelta successiva raccomandata. Non caricare tutti i file. Per schede, talenti ed espansioni consulta CREATIVE-TOOLS.md. Il calcolo e i test sono disponibili solo nei modelli supportati e se eseguibili. Comandi naturali: «Apri il ramo magia», «Mostrami le alternative», «Escludi il combattimento», «Che cosa manca per provare?», «Torna al progetto». Escludere una componente con dipendenze approvate richiede anteprima e consenso.
+Specialist branch files are guides, not automatically executable engines. Show at most 3–5 useful subtopics at a time; expand all only on request. Examples before jargon, recommend one next step. Natural requests "Open magic", "Show alternatives", "Exclude combat", "What do I need to try it?", "Return to project". Excluding a component with approved dependents needs preview and consent. Use BRANCHES/INDEX.json and selected guide, never all. Creative tools only on request, calculations only when actually possible. Textual exploration retained, no graphics engine.

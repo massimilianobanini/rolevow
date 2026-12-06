@@ -239,6 +239,8 @@ This file is part of the **English public technical playtest**. Its presence alo
 
 ## GDR Design Lab — create your own RPG (visible option 6)
 
+Dedicated candidate: [ROUTER](../design-lab/ROUTER.md) and [START](../design-lab/START.md) only after explicit design/resume intent. The following is fallback if unavailable. Use relevant specialist tools only; no ordinary Player/FAST LIVE preload.
+
 Only after explicit choice or clear intent. Distinguish original system, modification of user's own system, adaptation of existing system and reskin/setting. Recommend least costly route satisfying intent, not silently replacing it. If missing, ask one question: "What kind of experience do you want your players to have?" Accept free text, authorized draft or delegated reversible assumptions. Deliver minimum playable prototype: experience, recurring actions, meaningful choice, narrative authority, required state, resolution, consequences and scene-end condition. No required dice, combat, levels or progression. Define input/output, order, limits, ties, costs and deadlines only if pertinent; use Core P0-02/P0-09 for state, not imported commercial rules.
 
 Each rule is DECIDED, PROPOSED or OPEN. Recommend one proposal and alternatives only if useful. Offer "Try it / Modify / Save".

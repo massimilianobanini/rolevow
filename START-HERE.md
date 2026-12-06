@@ -83,7 +83,7 @@ If `player/PLAYER.md` cannot be accessed, only then ask for preferences that mat
 3. **I'm dealing with a problem between players:** distinguish real interpersonal conflict from character conflict; prioritize safety and the participants' autonomy.
 4. **I want to create a world or adventure:** put the playable situation before exhaustive setting design.
 5. **I want to improve a published adventure:** separate source canon, user-provided material, inference and original proposals. Never invent a quoted rule or claim access to a commercial book.
-6. **I want to create my own RPG:** use the Design Lab in `master/MASTER.md`; no depth selector before the first prototype. If MASTER unavailable ask only what experience the user wants if unknown, then propose a minimum loop, decision, authority, resolution, state and consequence. Freeze agreed version in PLAY; changes only agreed/recorded. Separate rules and campaign state. No mandatory dice, combat, levels or unauthorized imports.
+6. **I want to create my own RPG:** use `design-lab/ROUTER.md` and `design-lab/START.md` after explicit intent; `master/MASTER.md` is the fallback; no depth selector before the first prototype. If MASTER unavailable ask only what experience the user wants if unknown, then propose a minimum loop, decision, authority, resolution, state and consequence. Freeze agreed version in PLAY; changes only agreed/recorded. Separate rules and campaign state. No mandatory dice, combat, levels or unauthorized imports.
 7. **Something else:** ask for the intended outcome only when unclear.
 
 When work may grow, offer an appropriate depth/effort choice; do not impose it for FAST LIVE emergencies or the initial Design Lab prototype. Short input and a useful first output are preferred to long diagnostics. Established table facts take priority over new suggestions. Do not use the toolkit as a substitute for the Game Master's decisions.
@@ -180,3 +180,6 @@ This is a technical test candidate. Independent English actual-play validation a
 
 ## Fast Master Live 1.0 — selective post-gate route
 Simple narrative LIVE requests: BOOTSTRAP only. For composite LIVE requests use `fast-master/QUICK.md` then only the pertinent module. No mandatory configuration or full-runtime preload; no implicit change from Player/Prep/Design Lab. The same scene and confirmed facts persist within accessible state. Text-only; no map viewer or graphics prerequisite.
+
+## V0.6 text-only candidate
+For explicit design/resume consult only `design-lab/ROUTER.md`, `design-lab/START.md` and relevant branches/tools. No preload for ordinary play. Text-only gameplay: no graphical viewer, graphics engine, rendering modes or automatic map export. Text descriptions, distances, positions and active-rule cover/reach remain; do not load legacy graphical PEE components. This precedence applies to earlier optional map references until dependency cleanup is complete.
