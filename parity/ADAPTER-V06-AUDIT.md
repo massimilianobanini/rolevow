@@ -45,3 +45,6 @@ Brancalonia: English V0.63 operational guide (57 intent rows), 12-block digest a
 Master kit: English Markdown adaptation of the 13-page public V0.3 PDF (16 numbered chapters); no translated PDF layout. Source PDF remains untouched.
 
 This report is development evidence, not a release approval. Main remains unchanged until owner authorization. No guarantee activation or monetary policy change.
+
+## Subsequent V0.6 candidate localization checkpoint
+Added six V0.60–V0.61 English companions, retaining all 72 source seed IDs and source hashes. Twelve companions cover 147 source seeds across V0.60–V0.63; 54 indexed historical sections still lack static English companions. Original corpus remains unchanged. Full semantic and legal review remain open.
