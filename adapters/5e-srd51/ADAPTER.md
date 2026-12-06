@@ -178,3 +178,6 @@ These are **cumulative**, not “fight counts.” A legitimately overcome threat
 ## English candidate limitations and release gate
 
 This document is an English **draft** and its coverage is not a performance rating. The more-tested Italian 2014 experience does **not** establish any numerical confidence for RoleVow. Higher-level progression, complex spells, crowded fights, lengthy campaigns and human use remain unvalidated in this English candidate. Player-facing confidence must come from a future reviewed `SYSTEM-SUPPORT.md`, not an inherited Italian percentage. Do not call RoleVow production-ready or guarantee enjoyment, accuracy or money-back compensation. Before any public release, review `THIRD-PARTY-NOTICES.md`, `LICENSE-DOCS.md`, `LEGAL-CLAIMS.md`, `PRIVACY.md`, relative references, the full runtime, clean-room English tests and the mandatory release gates.
+
+## Pursuits — 2014 / SRD 5.1 on demand
+When a chase subsystem is needed use [CHASE](../../protocols/CHASE.md), 2014 section. Preserve current actions/movement/conditions/resources/rolls; count actually resolved Dashes once. No 2024 effects, interpretation or errata. Optional DMG 2014 procedure not automatically in SRD; if adopted verify needed permitted source (CORE 9), else GM outcome/agreed non-RAW ruling. No proprietary table or preload.

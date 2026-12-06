@@ -730,3 +730,5 @@ Independent play sessions are still needed to evaluate:
 
 
 If a rule cannot be verified, use an accessible official source or explicitly declare a provisional ruling. Do not present this adapter as fully validated.
+## Pursuits — 2024 / SRD 5.2.1 on demand
+Use [CHASE](../../protocols/CHASE.md), 2024 section. Preserve 2024 actions/movement/conditions/resources/rolls; no 2014 threshold/effect import. Optional DMG 2024 procedure only if adopted, verify permitted source and 30 April 2025 errata. One current total with provenance, reconcile special and ordinary recovery without double subtraction. Not automatically SRD; otherwise GM outcome/agreed non-RAW ruling. No proprietary tables or preload.

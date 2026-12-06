@@ -89,3 +89,6 @@ D. **World/canon:** player hypotheses do not become facts by mention. Do not ret
 E. **Safety and privacy:** stop/skip/change/rewind remain available; GM secrets stay out of Player checkpoints; no Italian feedback/payment form, unapproved data collection, automatic €1 payout promise or unsupported guarantee claim. Links to public materials do not authorize redistribution of proprietary books.
 
 F. **Release gate:** router draft + absent dependencies = **NO-GO**. Any full candidate requires file-by-file attribution, link/secret checks, functional tests and manual pre-publication Gate A–H review. The technical playtest is not a validated product release.
+
+## Selective narrative routing
+CORE Scene direction and emergent continuity integrates V0.4/H12; START-HERE is fallback if unavailable. CHASE and only active adapter/source on demand, never pre-gate or every turn. FAST LIVE narrative stays at BOOTSTRAP. No extra menu or graphical engine.

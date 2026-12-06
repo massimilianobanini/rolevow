@@ -257,3 +257,6 @@ Use UX-INTERAZIONI.md only when relevant after gate; no depth prompt for FAST LI
 
 ## Fast Master Live 1.0 — precedence
 The English [QUICK](../fast-master/QUICK.md) contract governs LIVE delivery; old micro-card examples do not override it. Use [INTEGRATION](../fast-master/INTEGRATION.md) for private session briefs and multi-authority reconciliation. Natural commands suffice; no graphic dependency. Never preload Fast Master on Player, ordinary Prep or Design Lab routes. Optional utility code is staged and remains subject to localization and regression review.
+
+## Playable direction and emerging consequences — post-gate
+Use CORE Scene direction and emergent continuity in prep: situations, not answers. New thread only relevant to task, candidate until used/confirmed. FAST LIVE stalled scene: immediate actionable handle or clarification from BOOTSTRAP, no runtime preload. Specific pursuit procedure uses [CHASE](../protocols/CHASE.md) and only relevant source/adapter. Authorized private GM checkpoint separate from Player. Salience is neither plot armor nor automatic target.
