@@ -120,6 +120,36 @@
       "file": "culture-en/VOCI-0.57.md",
       "source_sha256": "a666a25019f53a7f4ab80a37da7f35e652dcb89d6263b6daa4d45b1d5a7d5fad",
       "status": "english-companion"
+    },
+    "BORGHI:0.54": {
+      "file": "culture-en/BORGHI-0.54.md",
+      "source_sha256": "dadf5756d771b5adb9008351356f56410d1ef16af06da5cd93060d2f99527941",
+      "status": "english-companion"
+    },
+    "BORGHI:0.55": {
+      "file": "culture-en/BORGHI-0.55.md",
+      "source_sha256": "7d5d0dd2c3b66e14f857d3c5381cc398ab1bbb56cc2274c9105968baedcf0c85",
+      "status": "english-companion"
+    },
+    "BOTTEGHE:0.54": {
+      "file": "culture-en/BOTTEGHE-0.54.md",
+      "source_sha256": "c86e0274e2dc70d3a9e376273d78838a075fabc01251e0c6f6c5626e408187b3",
+      "status": "english-companion"
+    },
+    "BOTTEGHE:0.55": {
+      "file": "culture-en/BOTTEGHE-0.55.md",
+      "source_sha256": "334353441ee4fd8430efcdbc2a5df4b33847d222f36a3827c5a0329500357185",
+      "status": "english-companion"
+    },
+    "VOCI:0.54": {
+      "file": "culture-en/VOCI-0.54.md",
+      "source_sha256": "f7e6829ced737069f4160d7725b2125cdeff3589d69a8e6d0f832fd531867247",
+      "status": "english-companion"
+    },
+    "VOCI:0.55": {
+      "file": "culture-en/VOCI-0.55.md",
+      "source_sha256": "89752d2e8c80f3811b448b622ff1fb1553ae757e4ef42332b2290b9663b7f4e4",
+      "status": "english-companion"
     }
   }
 }
