@@ -29,19 +29,19 @@ class AdapterConsolidation(unittest.TestCase):
         source=json.loads(read(base+"SECTION-INDEX-V063.json"))
         en=json.loads(read(base+"culture-en/INDEX.json"))["sections"]
         self.assertEqual(len(source),66)
-        self.assertEqual(len(en),54)
+        self.assertEqual(len(en),59)
         ids=[]
         for key,row in en.items():
             self.assertEqual(row["source_sha256"],source[key]["sha256"])
             r=source[key]
             data=(ROOT/(base+r["file"])).read_bytes()[r["start_byte"]:r["end_byte"]]
             self.assertEqual(hashlib.sha256(data).hexdigest(),row["source_sha256"])
-            original=set(re.findall(r"^\| (C(?:4[6789]|5[0-9]|6[0123])-\d+) \|",data.decode("utf-8"),re.M))
-            english=re.findall(r"^\| (C(?:4[6789]|5[0-9]|6[0123])-\d+) \|",read(base+row["file"]),re.M)
+            original=set(re.findall(r"^\| (C(?:4[456789]|5[0-9]|6[0123])-\d+) \|",data.decode("utf-8"),re.M))
+            english=re.findall(r"^\| (C(?:4[456789]|5[0-9]|6[0123])-\d+) \|",read(base+row["file"]),re.M)
             self.assertEqual(set(english),original)
             ids.extend(english)
-        self.assertEqual(len(ids),595)
-        self.assertEqual(len(set(ids)),595)
+        self.assertEqual(len(ids),627)
+        self.assertEqual(len(set(ids)),627)
         audit=json.loads(read("parity/ADAPTER-V06-AUDIT.json"))
         self.assertEqual(len(audit["culture"]),10)
         for row in audit["culture"]:
