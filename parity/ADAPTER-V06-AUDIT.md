@@ -60,3 +60,5 @@ Subsequent: six V0.52–V0.53 companions (80 original seed IDs); cumulative 36 c
 Subsequent: six V0.50–V0.51 companions (70 original seed IDs); cumulative 42 companions, 503 seeds, 24 historical sections without static companion.
 
 Subsequent: six V0.48–V0.49 companions (48 original seed IDs); cumulative 48 companions, 551 seeds, 18 historical sections without static companion.
+
+Subsequent: six V0.46–V0.47 companions (44 original seed IDs); cumulative 54 companions, 595 seeds, 12 historical sections without static companion.
