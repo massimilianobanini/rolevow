@@ -1,6 +1,6 @@
 # RoleVow — GAME MASTER ENTRY FLOW
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 >
 > Adapted for RoleVow's initial English scope from the public Divertoscopio `master/MASTER.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf` (source blob `c6e089fccbf3d9b0727182a22a2d5eec269b7837`). Preserve applicable original copyright, attribution and modification notices before any release. This is a scoped adaptation, not a certified verbatim translation.
 >
@@ -34,7 +34,7 @@ The Game Master can change route without repeating onboarding. Ask for preparati
 
 If the issue is missing, ask only: **“What's happening at your table, in one sentence?”** If an immediate improvisational answer needs no outside rule or source, use BOOTSTRAP directly, without loading this file or the full runtime. If this document has already been loaded, still answer immediately; do not restart the menu.
 
-Default: **2–4 brief points, around 50–100 words** for one incident. An unexpected settlement with several NPCs can merit **120–250 words** in scan-friendly micro-cards. These are usability targets, not hard caps when accuracy or personal safety needs more. Put what the GM can **say or do now** first, followed by at most three distinct optional consequences or approaches. No technical preamble, encyclopedic lore, unnecessary tables or compulsory quest hooks. Ask at most one clarification if it changes the answer materially.
+Default LIVE: Flash ≤30 content words; Quick ≤80; Composed ≤250; In-depth on request. No minimum, only selected level, exceptions for precision, safety and explicit quantity. First usable line; simple request needs only a name/value/line, whole scene Now + two distinct interactive handles if useful. No mandatory quest or extra menu. Tension 0–4 changes proposals, not established facts; categories and encounters follow QUICK. Prep has no LIVE word budget. Ask at most one material clarification. The detailed micro-cards below are optional fields, not mandatory Flash output. Consult [Fast Master QUICK](../fast-master/QUICK.md) and only the relevant specialized file (MEMORY, RULES, COMBAT, IMPROVISE, PACING, RECOVERY, INTEGRATION) after gate.
 
 **Six internal response engines — 16 recognizable situations.** Classify the real intent rather than matching a keyword; do not show the classification menu to the GM. Combine two engines briefly for a genuinely mixed incident.
 
@@ -224,7 +224,7 @@ Useful metrics where genuinely observable: voluntary desire to play again, actua
 
 ## 14. Optional kit, research and capability boundaries
 
-The original Italian GM survival-kit PDF was an optional standalone guide/front-end, **not** the foundation of the game system. A byte-identical Italian original is retained at [KIT-DI-SOPRAVVIVENZA-MASTER.pdf](KIT-DI-SOPRAVVIVENZA-MASTER.pdf) for source provenance only. It is not a localized English bonus, is not required for gameplay, and must not be preloaded or advertised as translated. Likewise the original Italian research/workshop archives are not silently imported. Only legitimately accessible, reviewed and relevant public references can inform answers.
+The optional [English AI Survival Kit for TTRPG Game Masters](GM-SURVIVAL-KIT.md) is a standalone guide adapted from the pinned Italian V0.3 PDF. It is not the foundation of the game system; never preload it or require reading it. The [Italian source PDF](KIT-DI-SOPRAVVIVENZA-MASTER.pdf) remains for provenance only. Other research/workshop archives are not silently imported. Consult only authorized relevant sources. English guide is Markdown; no claim of an English facsimile PDF.
 
 **Master source research** supports playable prep first. Keep campaign source, external reports, mechanical edition, inference and original design visibly distinct. Avoid unauthorized verbatim reproduction, invented testimonials and exposing private player feedback.
 
@@ -239,6 +239,8 @@ This file is part of the **English public technical playtest**. Its presence alo
 
 ## GDR Design Lab — create your own RPG (visible option 6)
 
+Dedicated candidate: [ROUTER](../design-lab/ROUTER.md) and [START](../design-lab/START.md) only after explicit design/resume intent. The following is fallback if unavailable. Use relevant specialist tools only; no ordinary Player/FAST LIVE preload.
+
 Only after explicit choice or clear intent. Distinguish original system, modification of user's own system, adaptation of existing system and reskin/setting. Recommend least costly route satisfying intent, not silently replacing it. If missing, ask one question: "What kind of experience do you want your players to have?" Accept free text, authorized draft or delegated reversible assumptions. Deliver minimum playable prototype: experience, recurring actions, meaningful choice, narrative authority, required state, resolution, consequences and scene-end condition. No required dice, combat, levels or progression. Define input/output, order, limits, ties, costs and deadlines only if pertinent; use Core P0-02/P0-09 for state, not imported commercial rules.
 
 Each rule is DECIDED, PROPOSED or OPEN. Recommend one proposal and alternatives only if useful. Offer "Try it / Modify / Save".
@@ -251,3 +253,10 @@ Compare same case with controlled assumptions and random results on request; sim
 On request save MY-RPG.md (stable ID/version/status, quickstart, canonical procedures, minimum sheet, original example, gaps, changelog, sources/credits). Separate CAMPAIGN-SAVE.md (ID/version, state, pending decision, preferences, role-filtered view). If file creation unavailable, provide copyable text; do not claim write. Resume verifies ID/version and missing decisive facts. No forced upload/account, automatic publication, synchronization or centralization. Use permitted sources only, no commercial ruleset reconstruction. No guarantee of originality, balance or commercial viability. Optional depth only after prototype, no new mandatory menu.
 
 Use UX-INTERAZIONI.md only when relevant after gate; no depth prompt for FAST LIVE or Design Lab first prototype.
+
+
+## Fast Master Live 1.0.1 — precedence
+The English [QUICK](../fast-master/QUICK.md) contract governs LIVE delivery; old micro-card examples do not override it. Use [INTEGRATION](../fast-master/INTEGRATION.md) for private session briefs and multi-authority reconciliation. Natural commands suffice; no graphic dependency. Never preload Fast Master on Player, ordinary Prep or Design Lab routes. Optional utility code is staged and remains subject to localization and regression review.
+
+## Playable direction and emerging consequences — post-gate
+Use CORE Scene direction and emergent continuity in prep: situations, not answers. New thread only relevant to task, candidate until used/confirmed. FAST LIVE stalled scene: immediate actionable handle or clarification from BOOTSTRAP, no runtime preload. Specific pursuit procedure uses [CHASE](../protocols/CHASE.md) and only relevant source/adapter. Authorized private GM checkpoint separate from Player. Salience is neither plot armor nor automatic target.

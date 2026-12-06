@@ -2,7 +2,7 @@
   "source_repository": "massimilianobanini/divertoscopio",
   "source_commit": "6e99a0c1b1680f2e65de934dc3cdc237a27ada51",
   "roleVow_baseline": "920858c70b6084b0d5cf31743012e34a90861455",
-  "scope": "All 361 pinned public upstream blobs now have an existing candidate target; reference-only and condensed ports, legacy files and activation gates are not proof of semantic, licensing or production parity.",
+  "scope": "Historical 361-source inventory; graphics-only files intentionally excluded by owner in V0.6. Retained paths are not proof of semantic parity.",
   "files": [
     {
       "source": ".github/workflows/landing-pages.yml",
@@ -1682,7 +1682,7 @@
       "source": "modules/PEE.md",
       "source_blob": "bddc520e0ff8fbfbe64914f71b1582c5434cc1dd",
       "target": "modules/PEE.md",
-      "status": "english-staged-review-required"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/integrita/engine.py",
@@ -1694,19 +1694,19 @@
       "source": "modules/pee/pee.py",
       "source_blob": "159bd0f2362b5cef9830f25046f4db529693b18a",
       "target": "modules/pee/pee.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/CONTRATTO.md",
       "source_blob": "46828af6c7dc9af2385b91e0295fbbefe6d70c8e",
       "target": "modules/pee_v04d/CONTRATTO.md",
-      "status": "english-staged-review-required"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/__init__.py",
       "source_blob": "33b48ef98555f44850574e21ac3357be99efe4a3",
       "target": "modules/pee_v04d/pee/__init__.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/action_budget.py",
@@ -1730,13 +1730,13 @@
       "source": "modules/pee_v04d/pee/altitude_engine.py",
       "source_blob": "07840bb0135e4b6afc1d1d73e1f2bc1069be23c4",
       "target": "modules/pee_v04d/pee/altitude_engine.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/altitude_renderer.py",
       "source_blob": "64475d3e5bdc3565b40670de5e6442fb4555e00b",
       "target": "modules/pee_v04d/pee/altitude_renderer.py",
-      "status": "english-renderer-staged-review-browser-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/area_effect.py",
@@ -1778,7 +1778,7 @@
       "source": "modules/pee_v04d/pee/combat_session.py",
       "source_blob": "91ba87cbf101081864e891387035c336aed790c5",
       "target": "modules/pee_v04d/pee/combat_session.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/content.py",
@@ -1850,7 +1850,7 @@
       "source": "modules/pee_v04d/pee/effect_renderer.py",
       "source_blob": "bf97d8a9fba6f59813db91f65d477f9a5c4f7c22",
       "target": "modules/pee_v04d/pee/effect_renderer.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/effect_shapes.py",
@@ -1868,7 +1868,7 @@
       "source": "modules/pee_v04d/pee/engine.py",
       "source_blob": "1eaaa7a2b1ab1c9c71724c43539677eb8afa98b8",
       "target": "modules/pee_v04d/pee/engine.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/environment.py",
@@ -1886,7 +1886,7 @@
       "source": "modules/pee_v04d/pee/environment_symbols.py",
       "source_blob": "34159c08c0c56b0ab353d1c3a374b6b02aea8101",
       "target": "modules/pee_v04d/pee/environment_symbols.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/feature_catalog.py",
@@ -1904,7 +1904,7 @@
       "source": "modules/pee_v04d/pee/fog_renderer.py",
       "source_blob": "f42c070dcd18cdda54ec709077628da9ad671a6c",
       "target": "modules/pee_v04d/pee/fog_renderer.py",
-      "status": "english-renderer-staged-review-browser-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/geometry_math.py",
@@ -1946,7 +1946,7 @@
       "source": "modules/pee_v04d/pee/legacy.py",
       "source_blob": "159bd0f2362b5cef9830f25046f4db529693b18a",
       "target": "modules/pee_v04d/pee/legacy.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/line_of_sight.py",
@@ -1976,7 +1976,7 @@
       "source": "modules/pee_v04d/pee/neutral_export.py",
       "source_blob": "3b257a6b7f8e3a6fa1c93091a81357858b850147",
       "target": "modules/pee_v04d/pee/neutral_export.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/observation_cleanup.py",
@@ -1994,13 +1994,13 @@
       "source": "modules/pee_v04d/pee/player_engine.py",
       "source_blob": "33ac26d23fcd32543d5fe0f930bd525a261e7521",
       "target": "modules/pee_v04d/pee/player_engine.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/player_html.py",
       "source_blob": "18738bf4d8cf5f5f995f0e07bf6267571a7e451c",
       "target": "modules/pee_v04d/pee/player_html.py",
-      "status": "english-renderer-staged-review-browser-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/player_path.py",
@@ -2012,7 +2012,7 @@
       "source": "modules/pee_v04d/pee/player_renderer.py",
       "source_blob": "a70714d71efb489487490eff77776e200113c9de",
       "target": "modules/pee_v04d/pee/player_renderer.py",
-      "status": "english-renderer-staged-review-browser-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/player_view.py",
@@ -2048,19 +2048,19 @@
       "source": "modules/pee_v04d/pee/renderer.py",
       "source_blob": "28aec943d49987560d6551cb92987444a62c6740",
       "target": "modules/pee_v04d/pee/renderer.py",
-      "status": "english-renderer-staged-review-browser-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/scene_combat.py",
       "source_blob": "519797d3cbe7d17aee88f20ff46707b953818d10",
       "target": "modules/pee_v04d/pee/scene_combat.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/scene_next.py",
       "source_blob": "1b57d8b0a7e6fcf738391867826072722e51c957",
       "target": "modules/pee_v04d/pee/scene_next.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/scene_regions.py",
@@ -2072,7 +2072,7 @@
       "source": "modules/pee_v04d/pee/session_authority.py",
       "source_blob": "719601c3f8cad4a3d8b659e76b0c660480dbadb4",
       "target": "modules/pee_v04d/pee/session_authority.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/spatial.py",
@@ -2114,7 +2114,7 @@
       "source": "modules/pee_v04d/pee/tactical_scene.py",
       "source_blob": "7a6b6b8ba3d68a077e69832e3ca060b0fa361363",
       "target": "modules/pee_v04d/pee/tactical_scene.py",
-      "status": "upstream-code-staged-localization-pending"
+      "status": "text-only-adapted-review-required"
     },
     {
       "source": "modules/pee_v04d/pee/terrain.py",
@@ -2132,7 +2132,7 @@
       "source": "modules/pee_v04d/pee/viewer_controls.py",
       "source_blob": "9df61f39604cf16d4ed39c7c230cad95ffdc2229",
       "target": "modules/pee_v04d/pee/viewer_controls.py",
-      "status": "english-renderer-staged-review-browser-pending"
+      "status": "excluded-by-owner-no-graphics"
     },
     {
       "source": "modules/pee_v04d/pee/vision3d.py",

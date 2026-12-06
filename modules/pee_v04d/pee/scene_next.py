@@ -48,7 +48,6 @@ class SceneNext(TacticalScene):
             if a.get('master') is not True:raise ValueError('solo Master')
             return deepcopy(self.s.get('budgets',{}).get(a['actor']))
         if name=='player_json':return load('neutral_export').player(self.query('view',observer=a['observer']))
-        if name=='player_html':return load('player_html').render(self.query('view',observer=a['observer']),a)
         return super().query(name,**a)
     def snapshot(self):return canonical({'version':VERSION,'config':self.config,'events':self.events,'state':self.s})
     @classmethod

@@ -1,6 +1,6 @@
-# RoleVow — Known limitations and readiness (V0.5.1)
+# RoleVow — Known limitations and readiness (V0.6 candidate)
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Scoped adaptation of Divertoscopio `KNOWN-LIMITATIONS.md`, public commit `08814049a1d655d7ac31028b28239a67b08fe7cf`. Italian test evidence cannot be reused as proof that RoleVow works in English.
 
 ## Current status: PUBLIC TECHNICAL TEST, NOT VALIDATED
@@ -39,7 +39,7 @@ The design objective is more enjoyable play with less unnecessary friction; *fun
 
 ## 3. Game Master assistance
 
-The seven-intention Game Master menu includes an urgent **FAST LIVE** output contract: usually 50–100 words for a single issue, or 120–250 for a more involved unexpected location. These are guidance for the *shape of the answer*, not guaranteed response latency or usability. Rule disputes, real-person safety concerns and legal-source questions may require slower, verified handling. The English Master toolbox and pattern index are **included in this test candidate as condensed drafts**; independent source-parity and usability reviews remain OPEN before they can be described as validated. The optional Italian educational Master PDF is not an English-language deliverable. The Design Lab (option 6) is a public technical prototype path, not independently validated.
+The seven-intention Game Master menu includes an urgent **FAST LIVE** output contract: Flash ≤30 content words by default; Quick ≤80, Composed ≤250, In-depth as needed. No minimum; exceptions for explicit quantity, precision or safety. These are guidance for the *shape of the answer*, not guaranteed response latency or usability. Rule disputes, real-person safety concerns and legal-source questions may require slower, verified handling. The English Master toolbox and pattern index are **included in this test candidate as condensed drafts**; independent source-parity and usability reviews remain OPEN before they can be described as validated. The original Italian Master PDF is retained; the optional English Markdown GM Survival Kit is an adaptation, not a layout-identical PDF. The Design Lab (option 6) is a public technical prototype path, not independently validated.
 
 If asked to improve a published adventure, distinguish the official reference (when actually read), existing campaign canon, secondary player reports, a model's inference and original suggestions. Do not promise exact room-by-room reproduction without the pertinent lawful source.
 
@@ -87,3 +87,6 @@ The RoleVow English programme is **ACTIVE since 19 November 2026 (Europe/Rome)**
 ## V0.5.1 consolidation scope
 
 All 33 quickstarts are available as experimental entry paths, not as evidence of full system emulation. [Catalog](CATALOGO-GDR.md), [support matrix](SYSTEM-SUPPORT.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md) govern actual modes. The optional PEE and integrity modules load only after gate and real need. Brancalonia's indexed original culture and the Master PDF remain partly or wholly Italian; no complete localization, rules fidelity or legal approval is asserted. The candidate 1.1 financial policy is not active. The actual published [terms](guarantee/TERMS.md) remain unchanged.
+
+## V0.6 candidate spatial scope
+The map rendering engine and viewer are intentionally excluded. Optional numerical geometry, known-view data and text descriptions remain. No automatic 3D, SVG, HTML or VTT map. Landing and ordinary functional interfaces are not gameplay maps.

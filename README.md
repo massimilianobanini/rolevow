@@ -4,7 +4,7 @@
 
 **Play your role, now it's your roll. Our vow? To make you say wow.**
 
-> **Status: Pre-release — V0.5.1 public technical playtest.** The source is available for controlled tests; it is not yet ready for public use as a validated product.
+> **Status: Pre-release — V0.6 technical playtest candidate.** The source is available for controlled tests; it is not yet ready for public use as a validated product.
 
 RoleVow is the English-language edition of [Divertoscopio](https://github.com/massimilianobanini/divertoscopio), an AI-assisted tool for existing tabletop RPGs, not a new ruleset. No independent English human actual-play results are claimed.
 
@@ -20,7 +20,7 @@ https://github.com/massimilianobanini/rolevow
 Let's begin.
 ```
 
-If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The public technical playtest includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Create my own RPG for the Design Lab. The Daggerheart adapter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
+If the repository cannot be read, open [BOOTSTRAP.md](BOOTSTRAP.md) and supply its text; do not treat a fallback as full validation. Select Player or Game Master. The public technical playtest includes 33 scoped game entry paths and one optional family overlay; D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and unofficial experimental Daggerheart™ are the prominent paths. See [catalog](CATALOGO-GDR.md), [game choice guide](QUALE-GDR-SCEGLIERE.md) and [support matrix](SYSTEM-SUPPORT.md). Not every profile supports autonomous play. Game Masters can select Fast Master Live for immediate help during play or Create my own RPG for the experimental Design Lab. RoleVow offers text-only play; no graphical map engine or viewer. The V0.6 branch remains a candidate until owner approval. See [release checklist](parity/V06-RELEASE-CHECKLIST.md). The Daggerheart adapter was refined based on player feedback documented in Divertoscopio, not independent RoleVow English validation. Hosted groups use one human host and one chat; no separate private player channels.
 
 ## Negative Price Ultra-Guarantee
 
@@ -32,4 +32,7 @@ The Negative Price Ultra-Guarantee expresses the operator’s commitment to genu
 
 See [STRESS-TEST.md](STRESS-TEST.md), [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md), [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md), [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [PRIVACY.md](PRIVACY.md). ChatGPT is a separate service with its own limits.
 
-Current public parity source: Divertoscopio `6e99a0c1b1680f2e65de934dc3cdc237a27ada51` (V0.5); earlier editorial provenance `41e1e350d3ec72e64dc04a8818a608ddf0d9b4c0` remains historical. Provisional upstream support estimates are identified separately from independent English validation in [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md).
+Pinned V0.6 parity source: Divertoscopio `0d847fd6c5d4612ffd2a9c892231f64736cc8551` (Fast Master Live 1.0.1); previous V0.5 source `6e99a0c1b1680f2e65de934dc3cdc237a27ada51` remains historical; earlier editorial provenance `41e1e350d3ec72e64dc04a8818a608ddf0d9b4c0` remains historical. Provisional upstream support estimates are identified separately from independent English validation in [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md).
+
+## Optional Game Master resource
+[The AI Survival Kit for TTRPG Game Masters — English edition](master/GM-SURVIVAL-KIT.md). A practical standalone guide and prompt collection; never required for play. Use only the relevant chapter when requested.

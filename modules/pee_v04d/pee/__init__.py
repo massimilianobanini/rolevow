@@ -1,5 +1,5 @@
 """PEE: legacy API remains independent of optional features."""
-from .legacy import Dungeon, canonical, render_svg
+from .legacy import Dungeon, canonical
 
 def __getattr__(name):
     if name == 'Engine':

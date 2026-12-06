@@ -1,6 +1,6 @@
 # RoleVow — START HERE
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > English adaptation of Divertoscopio `START-HERE.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `1c542e908b98407e68d29ef6419e0e15e499d1af`. Review against the complete Italian source before requesting publication.
 
 **RoleVow is not a new tabletop RPG ruleset.** It is an AI-assisted tool for starting, playing, preparing and continuing games using existing tabletop RPG systems. The expanded test candidate targets **ChatGPT**, **Solo and one-host Hosted Group**, D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0), plus Game Master assistance. All remain NOT INDEPENDENTLY ENGLISH GAMEPLAY VALIDATED.
@@ -28,7 +28,7 @@ To start, open a new ChatGPT conversation, paste `https://github.com/massimilian
 4. **Information:** a general first Information request is answered directly from BOOTSTRAP. A specific question opens the gate and calls for relevant documents only, **not** the full gameplay runtime.
 5. **After the Player/Game Master gate:** read this `START-HERE.md`, then `RUNTIME-HOTFIX-V0.3.2.md` (the router), follow its declared dependency order, then `core/CORE.md` and the pertinent `player/PLAYER.md` **or** `master/MASTER.md`. Read situational protocols, optional libraries, and **only the adapter for the selected system and edition** as needed. Do not load every system or library file by default.
 6. **Do not quietly remove runtime requirements:** the Italian reference router includes `RUNTIME-HOTFIX-V0.3.2-BASE.md`, V0.3.3, V0.3.4, V0.3.5, V0.3.6, `RUNTIME-V0.4-CANDIDATE.md`, and `V0.4-CANDIDATE.md`. All seven English runtime dependencies are **present as test drafts in this release candidate**. V0.4 is still a candidate and **not independently validated in English**. Full release remains blocked pending source-fidelity and functional regression testing, not by a missing runtime file.
-7. **Master FAST LIVE exception:** if the Game Master describes a situation that needs a short narrative idea, deliver the answer immediately from BOOTSTRAP (normally 2–4 points / 50–100 words; larger locations may need more), without reopening menus. If they request exact rules or canon, verify the appropriate source and disclose limitations. Never pretend a quick brainstorm is verified canon.
+7. **Master FAST LIVE exception:** if the Game Master describes a situation that needs a short narrative idea, deliver the answer immediately from BOOTSTRAP (Flash ≤30 content words by default; Quick ≤80, Composed ≤250, In-depth on request; exceptions for precision, safety and explicit quantity), without reopening menus. If they request exact rules or canon, verify the appropriate source and disclose limitations. Never pretend a quick brainstorm is verified canon.
 
 ## B. MENU FALLBACK — WHEN BOOTSTRAP CANNOT BE READ
 
@@ -83,7 +83,7 @@ If `player/PLAYER.md` cannot be accessed, only then ask for preferences that mat
 3. **I'm dealing with a problem between players:** distinguish real interpersonal conflict from character conflict; prioritize safety and the participants' autonomy.
 4. **I want to create a world or adventure:** put the playable situation before exhaustive setting design.
 5. **I want to improve a published adventure:** separate source canon, user-provided material, inference and original proposals. Never invent a quoted rule or claim access to a commercial book.
-6. **I want to create my own RPG:** use the Design Lab in `master/MASTER.md`; no depth selector before the first prototype. If MASTER unavailable ask only what experience the user wants if unknown, then propose a minimum loop, decision, authority, resolution, state and consequence. Freeze agreed version in PLAY; changes only agreed/recorded. Separate rules and campaign state. No mandatory dice, combat, levels or unauthorized imports.
+6. **I want to create my own RPG:** use `design-lab/ROUTER.md` and `design-lab/START.md` after explicit intent; `master/MASTER.md` is the fallback; no depth selector before the first prototype. If MASTER unavailable ask only what experience the user wants if unknown, then propose a minimum loop, decision, authority, resolution, state and consequence. Freeze agreed version in PLAY; changes only agreed/recorded. Separate rules and campaign state. No mandatory dice, combat, levels or unauthorized imports.
 7. **Something else:** ask for the intended outcome only when unclear.
 
 When work may grow, offer an appropriate depth/effort choice; do not impose it for FAST LIVE emergencies or the initial Design Lab prototype. Short input and a useful first output are preferred to long diagnostics. Established table facts take priority over new suggestions. Do not use the toolkit as a substitute for the Game Master's decisions.
@@ -177,3 +177,12 @@ Useful metrics to test later: Time to First Play (first actionable player decisi
 ## F. PRE-PUBLISH QUALITY CONTRACT
 
 This is a technical test candidate. Independent English actual-play validation and final release evidence are still required.
+
+## Fast Master Live 1.0.1 — selective post-gate route
+Simple narrative LIVE requests: BOOTSTRAP only. For composite LIVE requests use `fast-master/QUICK.md` then only the pertinent module. No mandatory configuration or full-runtime preload; no implicit change from Player/Prep/Design Lab. The same scene and confirmed facts persist within accessible state. Text-only; no map viewer or graphics prerequisite.
+
+## V0.6 text-only candidate
+For explicit design/resume consult only `design-lab/ROUTER.md`, `design-lab/START.md` and relevant branches/tools. No preload for ordinary play. Text-only gameplay: no graphical viewer, graphics engine, rendering modes or automatic map export. Text descriptions, distances, positions and active-rule cover/reach remain; use only the optional numerical spatial reference if necessary. Rendering-specific components have been removed.
+
+## Narrative and pursuit fallback — post-gate
+If CORE unavailable: give knowable context, actionable handle and material stakes before next decision. No new stimulus while PC already acts, no forced conflict. Beginner brief preventive help, expert material information without imposed suggestions. OOC pause not IC waiting; no time/rolls for clarification. Preserve PC_KNOWN and intervention windows. After material resolved effects consider indirect consequences even for ignored actors without mandatory plot/revenge/reward. CANDIDATE and CANON distinct from thread lifecycle; confirmed facts cannot be discarded. Reactivate only on relevant trigger, no forced coincidence/retcon or global replay. Player checkpoints filter revealing metadata too; authorized GM state separate. Do not invent missing secrets. CHASE on demand only; if missing use known rules or explicitly agreed non-RAW fallback, no edition import or new menu.

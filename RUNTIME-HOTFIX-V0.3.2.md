@@ -1,6 +1,6 @@
 # RoleVow — RUNTIME HOTFIX ROUTER V0.3
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 >
 > Adaptation of the public Italian Divertoscopio `RUNTIME-HOTFIX-V0.3.2.md` at commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `05bddbfa8b257c7d220aae747ea4461b02c6cdfe`. Preserve the original project's required copyright, source and change attribution when released. This router does **not** replace the seven runtime contracts it references.
 
@@ -36,7 +36,7 @@ For an ordinary Player session or substantial Game Master task, after `START-HER
 6. **`RUNTIME-V0.4-CANDIDATE.md`** — V0.4 candidate entrypoint.
 7. **`V0.4-CANDIDATE.md`** — the actual contract for **ten** core candidate capabilities plus **four research-only** supplements. **The V0.4 candidate is not loaded merely because the entrypoint was read.** Its rules and validation status must come from this full file.
 
-**Current public status:** all seven named English runtime dependencies are present and linked in the V0.5.1 public technical playtest. Their presence does not establish semantic equivalence, runtime fetch availability or independent actual-play validation.
+**Current public status:** all seven named English runtime dependencies are present and linked in the V0.6 technical playtest candidate. Their presence does not establish semantic equivalence, runtime fetch availability or independent actual-play validation.
 
 **Order of work after the gate:**
 
@@ -63,7 +63,7 @@ If `START-HERE.md` is accessible but a required contract cannot be fetched, neve
 
 If the full files are accessible and reviewed, use the actual files instead. Do not claim that a mere heading or shortened summary equals the full rules. Explain an access limitation to the person only when it materially affects mechanics, reliability, play continuity or a request they made. Do not restart onboarding because a dependency failed to load. Capture the missing filename and impact in the private release test report.
 
-## 4. System adapter routing — public V0.5.1 scope
+## 4. System adapter routing — V0.6 candidate scope
 
 Once `active_system` is established, use **only** the matching adapter; never silently swap editions:
 
@@ -89,3 +89,6 @@ D. **World/canon:** player hypotheses do not become facts by mention. Do not ret
 E. **Safety and privacy:** stop/skip/change/rewind remain available; GM secrets stay out of Player checkpoints; no Italian feedback/payment form, unapproved data collection, automatic €1 payout promise or unsupported guarantee claim. Links to public materials do not authorize redistribution of proprietary books.
 
 F. **Release gate:** router draft + absent dependencies = **NO-GO**. Any full candidate requires file-by-file attribution, link/secret checks, functional tests and manual pre-publication Gate A–H review. The technical playtest is not a validated product release.
+
+## Selective narrative routing
+CORE Scene direction and emergent continuity integrates V0.4/H12; START-HERE is fallback if unavailable. CHASE and only active adapter/source on demand, never pre-gate or every turn. FAST LIVE narrative stays at BOOTSTRAP. No extra menu or graphical engine.

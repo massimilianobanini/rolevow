@@ -1,4 +1,5 @@
-"""Synthetic RV-TERMS-1.1 gate; no I/O, no live eligibility or payment authority.
+"""HISTORICAL REJECTED uncapped scenario; superseded 2026-12-06.
+Do not use as active or candidate monetary policy. No I/O or payment authority.
 
 Counts represent reconciled RoleVow qualified claims (not gross euro spend).
 Legacy RV-TERMS-1.0 claims stay on their version-specific path.

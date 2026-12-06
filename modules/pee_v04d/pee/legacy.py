@@ -122,24 +122,3 @@ class Dungeon:
             obj.apply(event['id'],event['op'],**event['args'])
         if canonical(obj.s)!=canonical(record['state']):raise ValueError('stato non coerente')
         return obj
-
-def render_svg(view):
-    """Read-only map of the player-visible grid. No secret/full snapshot input."""
-    from html import escape
-    if not view['rooms'] or any('rect' not in r for r in view['rooms']):raise ValueError('griglia necessaria')
-    coords={r['id']:r['rect'] for r in view['rooms']}
-    xs=[r[0] for r in coords.values()];ys=[r[1] for r in coords.values()]
-    scale=26; ox=min(xs)-1;oy=min(ys)-1
-    w=(max(xs)-ox+4)*scale;h=(max(ys)-oy+4)*scale
-    center=lambda r:((r[0]-ox+1.5)*scale,(r[1]-oy+1.5)*scale)
-    lines=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Mappa delle stanze note">',f'<rect width="{w}" height="{h}" fill="#f5f1e8"/>']
-    for d in view['doors']:
-        if d['a'] in coords and d['b'] in coords:
-            x,y=center(coords[d['a']]);xx,yy=center(coords[d['b']]);color='#b45309' if d['locked'] else '#64748b'
-            lines.append(f'<path d="M{x} {y} L{xx} {yy}" stroke="{color}" stroke-width="12"/>')
-    for rid,r in coords.items():
-        x,y=(r[0]-ox)*scale,(r[1]-oy)*scale;fill='#c5d9c4' if rid==view['current'] else '#ffffff'
-        lines.append(f'<rect x="{x}" y="{y}" width="{r[2]*scale}" height="{r[3]*scale}" fill="{fill}" stroke="#344054" stroke-width="2"/>')
-        lines.append(f'<text x="{x+39}" y="{y+34}" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182230">{escape(rid)}</text>')
-        if rid==view['current']:lines.append(f'<text x="{x+39}" y="{y+52}" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182230">Gruppo</text>')
-    lines.append('</svg>');return '\n'.join(lines)

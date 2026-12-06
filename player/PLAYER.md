@@ -1,6 +1,6 @@
 # RoleVow — PLAYER ENTRY FLOW
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **V0.6 TECHNICAL PLAYTEST CANDIDATE — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Adapted from Divertoscopio `player/PLAYER.md`, public commit `08814049a1d655d7ac31028b28239a67b08fe7cf` (source blob `7016aeb9a8ec1e418456d93555b9293007be0dee`). English V1 technical scope: ChatGPT, Solo and hosted-multiplayer, D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1, and Daggerheart™ (unofficial experimental adapter, SRD 2.0); Daggerheart distribution remains legally blocked pending review. Original prose/prompt material is licensed under CC BY 4.0 subject to the source repository's exclusions and third-party notices. This file is an adapted working draft, not a proof of functional equivalence.
 
 ## PURPOSE, AUTHORITY, AND LOADING
@@ -164,3 +164,6 @@ An OOC question asking for clarification, item lists, rules, or known names paus
 ## RELEASE CHECKS FOR THIS FILE
 
 Block release if: the PLAY NOW player-visible block differs byte-for-byte from `BOOTSTRAP.md` or `START-HERE.md`; any unsupported system or unvalidated platform transport appears as proven; dice consent is implicitly granted; an Italian payout/feedback URL appears; personal or internal data leak; source/edition attribution is lost; a rule is invented; the interface refers to unpublished RoleVow files as already present; or the user-visible content slips back into Italian. Test clean-room Player start, first choice, first die, lost-source fail-soft, checkpoint resume, error correction and stop/skip. **Prepared ≠ validated; no GitHub publication before gates A–H and exact authorization.**
+
+## Playable scenes and adaptive assistance — post-gate
+Apply CORE Scene direction and emergent continuity. Information before choice, not a menu. Beginner early nonexclusive examples when useful; expert freedom and material clarification only. Do not interrupt ongoing intent with new stimulus. Distinguish explicit IC waiting from OOC pause/clarification; respect PC_KNOWN. Player checkpoint contains only knowable state and safe metadata, no secrets or assumed external save. Promote salient elements by actual play or autonomous causal relevance without plot armor. CHASE only on demand under CORE.

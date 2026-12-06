@@ -1,12 +1,14 @@
-﻿> **PUBLIC TEST CANDIDATE RC-EN-0.9 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
-> Upstream: massimilianobanini/divertoscopio@08814049a1d655d7ac31028b28239a67b08fe7cf, adapters/5e-srd521/ADAPTER.md, blob 572c454b6eb2e5efd741a0e90d8b051c1d385e97. Scope: D&D 2024 / SRD 5.2.1. No import of Italian reliability scores or monetary guarantee.
+﻿> **PUBLIC TEST CANDIDATE V0.6 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> Upstream: massimilianobanini/divertoscopio@08814049a1d655d7ac31028b28239a67b08fe7cf, adapters/5e-srd521/ADAPTER.md, blob 572c454b6eb2e5efd741a0e90d8b051c1d385e97. Scope: D&D 2024 / SRD 5.2.1. No import of Italian reliability scores; any separate guarantee is governed by RoleVow's published terms.
 
 
 # CANDIDATE — SYSTEM ADAPTER: 5E / SRD 5.2.1
 
 
-**Status:** PUBLIC TECHNICAL TEST RC-EN-0.9 / NOT ENGLISH ACTUAL-PLAY VALIDATED.
+**Status:** PUBLIC TECHNICAL TEST V0.6 / NOT ENGLISH ACTUAL-PLAY VALIDATED.
 
+
+V0.6 comparison: pinned upstream `0d847fd6c5d4612ffd2a9c892231f64736cc8551`. Use [QUICKSTART.md](QUICKSTART.md) after the gate when needed.
 
 ## Scope
 
@@ -35,7 +37,7 @@ Official SRD page: https://www.dndbeyond.com/srd
 This repository does **not** republish commercial Player's Handbook, Dungeon Master's Guide, Monster Manual, adventures, setting books, artwork, maps, or other non-SRD proprietary text.
 
 
-When exact execution depends on material outside SRD 5.2.1, use a legally available source just-in-time.
+When exact execution depends on material outside SRD 5.2.1, use CORE 9 and its active authorized source level. Offer specific legitimate user-selected sources or relevant authorized material; never require a manual upload or switch editions automatically.
 
 
 ---
@@ -75,7 +77,7 @@ For a scoped mechanical question, use:
 2. the most specific active procedure for the exact adventure / feature / spell / item / stat block / subsystem;
 3. current SRD 5.2.1 rule, including errata already incorporated into that SRD version;
 4. a current official erratum or official Sage Advice ruling when it resolves a current-rule ambiguity not already reflected in the active SRD text;
-5. transparent provisional ruling if the exact rule cannot be verified without unacceptable interruption.
+5. transparent provisional ruling explicitly agreed by the table if the exact rule cannot be verified; preserve valid state and record scope; do not label it RAW.
 
 
 Keep provenance distinct:
@@ -681,7 +683,7 @@ If an edge case blocks play and the exact rule cannot be verified quickly:
 
 
 1. state the uncertainty;
-2. make a bounded provisional ruling;
+2. agree on a bounded provisional ruling before resolving;
 3. record it;
 4. continue;
 5. verify later;
@@ -706,7 +708,7 @@ It must **not** contain or reconstruct proprietary text from commercial rulebook
 If play depends on such a source:
 
 
-- use a copy legally provided/accessible to the user;
+- use authorized, lawfully processable, relevant material under CORE 9; possession alone does not establish processing or redistribution rights;
 - keep exact proprietary mechanics in the live session/context;
 - do not copy that commercial corpus back into this repository.
 
@@ -730,3 +732,5 @@ Independent play sessions are still needed to evaluate:
 
 
 If a rule cannot be verified, use an accessible official source or explicitly declare a provisional ruling. Do not present this adapter as fully validated.
+## Pursuits — 2024 / SRD 5.2.1 on demand
+Use [CHASE](../../protocols/CHASE.md), 2024 section. Preserve 2024 actions/movement/conditions/resources/rolls; no 2014 threshold/effect import. Optional DMG 2024 procedure only if adopted, verify permitted source and 30 April 2025 errata. One current total with provenance, reconcile special and ordinary recovery without double subtraction. Not automatically SRD; otherwise GM outcome/agreed non-RAW ruling. No proprietary tables or preload.

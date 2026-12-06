@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ID",
+    "title": "Identity and experience",
+    "group": "Idea and world",
+    "topics": [
+      "experience",
+      "tone",
+      "audience",
+      "duration",
+      "player count",
+      "narrative authority",
+      "ending"
+    ],
+    "file": "BRANCHES/ID.md"
+  },
+  {
+    "id": "MO",
+    "title": "World and setting",
+    "group": "Idea and world",
+    "topics": [
+      "places",
+      "cultures",
+      "history",
+      "factions",
+      "politics",
+      "ecology",
+      "calendar",
+      "languages"
+    ],
+    "file": "BRANCHES/MO.md"
+  },
+  {
+    "id": "ME",
+    "title": "Core mechanics",
+    "group": "Rules and characters",
+    "topics": [
+      "actions",
+      "dice",
+      "cards",
+      "resolution without randomness",
+      "difficulty",
+      "time",
+      "costs",
+      "consequences",
+      "ties"
+    ],
+    "file": "BRANCHES/ME.md"
+  },
+  {
+    "id": "PG",
+    "title": "Characters",
+    "group": "Rules and characters",
+    "topics": [
+      "attributes",
+      "abilities",
+      "classes",
+      "origins",
+      "flaws",
+      "bonds",
+      "sheets",
+      "guided creation"
+    ],
+    "file": "BRANCHES/PG.md"
+  },
+  {
+    "id": "PR",
+    "title": "Progression",
+    "group": "Rules and characters",
+    "topics": [
+      "experience",
+      "levels",
+      "talents",
+      "trees",
+      "learning",
+      "reputation",
+      "legacy"
+    ],
+    "file": "BRANCHES/PR.md"
+  },
+  {
+    "id": "CO",
+    "title": "Combat and conflicts",
+    "group": "Rules and characters",
+    "topics": [
+      "initiative",
+      "turns",
+      "actions",
+      "defenses",
+      "injuries",
+      "armor",
+      "social conflicts",
+      "escape",
+      "surrender",
+      "battles"
+    ],
+    "file": "BRANCHES/CO.md"
+  },
+  {
+    "id": "PO",
+    "title": "Magic and powers",
+    "group": "Rules and characters",
+    "topics": [
+      "freeform magic",
+      "spells",
+      "resources",
+      "rituals",
+      "superpowers",
+      "technology",
+      "side effects"
+    ],
+    "file": "BRANCHES/PO.md"
+  },
+  {
+    "id": "EC",
+    "title": "Economy and management",
+    "group": "Rules and characters",
+    "topics": [
+      "currencies",
+      "market",
+      "exchanges",
+      "crafting",
+      "inventory",
+      "organizations",
+      "settlements"
+    ],
+    "file": "BRANCHES/EC.md"
+  },
+  {
+    "id": "NA",
+    "title": "Narrative and relationships",
+    "group": "Rules and characters",
+    "topics": [
+      "bonds",
+      "reputation",
+      "clues",
+      "mysteries",
+      "fear",
+      "stress",
+      "dilemmas",
+      "consequences",
+      "authority"
+    ],
+    "file": "BRANCHES/NA.md"
+  },
+  {
+    "id": "ES",
+    "title": "Exploration and survival",
+    "group": "Rules and characters",
+    "topics": [
+      "travel",
+      "textual maps",
+      "environments",
+      "weather",
+      "resources",
+      "encounters",
+      "hunger",
+      "thirst",
+      "navigation"
+    ],
+    "file": "BRANCHES/ES.md"
+  },
+  {
+    "id": "ST",
+    "title": "Tools for play",
+    "group": "Testing and materials",
+    "topics": [
+      "sheets",
+      "bestiaries",
+      "tables",
+      "generators",
+      "adventures",
+      "GM guide",
+      "tutorial"
+    ],
+    "file": "BRANCHES/ST.md"
+  },
+  {
+    "id": "TE",
+    "title": "Rule testing",
+    "group": "Testing and materials",
+    "topics": [
+      "probability",
+      "simulations",
+      "exploits",
+      "combinations",
+      "limits",
+      "regressions",
+      "human tests"
+    ],
+    "file": "BRANCHES/TE.md"
+  },
+  {
+    "id": "DO",
+    "title": "Manuals and documentation",
+    "group": "Testing and materials",
+    "topics": [
+      "quickstart",
+      "examples",
+      "manuals",
+      "licenses",
+      "layout",
+      "sharing"
+    ],
+    "file": "BRANCHES/DO.md"
+  },
+  {
+    "id": "PJ",
+    "title": "Your project",
+    "group": "Your project",
+    "topics": [
+      "saving",
+      "backup",
+      "versions",
+      "roadmap",
+      "variants",
+      "expansions",
+      "collaboration"
+    ],
+    "file": "BRANCHES/PJ.md"
+  }
+]

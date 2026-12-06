@@ -55,7 +55,7 @@ class SpatialSession:
         self.commands.append(deepcopy(command));self.receipts[event_id]=(sig,deepcopy(result));return deepcopy(result)
     def player_output(self,observer,name='view',*,master=False,**options):
         if master is not True:raise ValueError('il Master deve autorizzare il destinatario')
-        if name not in ('view','map','player_html','player_json','measure','route','aoe','tactical_preview'):raise ValueError('output non destinato al giocatore')
+        if name not in ('view','player_json','measure','route','aoe','tactical_preview'):raise ValueError('output non destinato al giocatore')
         self._verify_authority()
         return self.scene.query(name,observer=observer,**options)
     def player_view(self,observer,*,master=False):

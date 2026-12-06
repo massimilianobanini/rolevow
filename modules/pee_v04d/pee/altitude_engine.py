@@ -10,7 +10,7 @@ OPS.update({k:'environment_features' for k in ('feature_set','feature_remove','f
 
 class AltitudeEngine(PlayerEngine):
     def __init__(self,seed):
-        super().__init__(seed);self._v4_baseline=PlayerEngine.snapshot(self);self._v4_start=0;self._v4_cache={}
+        super().__init__(seed);self._v4_baseline=PlayerEngine.snapshot(self);self._v4_start=0
     @classmethod
     def migrate(cls,snapshot):
         old=PlayerEngine.restore(snapshot);obj=cls(old.seed);obj.s=deepcopy(old.s);obj.events=deepcopy(old.events);obj.receipts=deepcopy(old.receipts)
@@ -52,16 +52,6 @@ class AltitudeEngine(PlayerEngine):
             if 'environment_v4' in self.s:r['errors']+=load('environment_features').audit(self.s)
             return r
         if name=='player_view':return self.project(args)
-        if name=='player_map' and ('altimetry' in self.s or 'environment_v4' in self.s):
-            v=self.project(args);opts=load('player_renderer').options(args)
-            if 'route_target' in args: v['route']=load('player_path').query(self.s,'player_path',{'group':args['group'],'target':args['route_target'],'vertical':args.get('vertical',False)})
-            # Unobserved elements cannot change the graphic or force the advanced renderer.
-            if not (v.get('elevations') or v.get('environment') or any('height_tag' in a for a in v.get('actors',[]))):return super().query(name,**args)
-            key=canonical([v,opts]);cached=self._v4_cache.get(key)
-            if cached is not None:return cached
-            svg=load('altitude_renderer').draw(v,opts)
-            if len(self._v4_cache)>=8:self._v4_cache.pop(next(iter(self._v4_cache)))
-            self._v4_cache[key]=svg;return svg
         return super().query(name,**args)
     def snapshot(self):return canonical({'version':VERSION,'baseline':json.loads(self._v4_baseline),'events':self.events[self._v4_start:],'state':self.s})
     @classmethod

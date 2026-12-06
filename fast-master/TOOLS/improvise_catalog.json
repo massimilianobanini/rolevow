@@ -1,0 +1,686 @@
+[
+  {
+    "id": "i001",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Mira Copper",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i002",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Dorin Emberstone",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i003",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Tessa Greenelm",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i004",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Nerio Veilshore",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i005",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Alba Mulberry",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i006",
+    "kind": "name",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Briar Sevenbridges",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i007",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Irene Serra",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i008",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Dario Riva",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i009",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Marta Neri",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i010",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Luca Valli",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i011",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ada Costa",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i012",
+    "kind": "name",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Nora Fabbri",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i013",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Vela Nadir",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i014",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ivo Quasar",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i015",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ada Kepler",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i016",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Nox Sidera",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i017",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Mira Vettore",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i018",
+    "kind": "name",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Taro Zenith",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i019",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Mira",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i020",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Ada",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i021",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Neri",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i022",
+    "kind": "name",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [],
+    "label": "Tessa",
+    "detail": "Original example name"
+  },
+  {
+    "id": "i023",
+    "kind": "npc",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "shelter"
+    ],
+    "label": "Mira, caretaker",
+    "detail": "Straightens every misplaced object. Wants to finish the shift without trouble. “What do you need?”"
+  },
+  {
+    "id": "i024",
+    "kind": "npc",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "negotiation"
+    ],
+    "label": "Ada, mediator",
+    "detail": "Counts the terms on her fingers. Wants a clear agreement. “What are you willing to concede?”"
+  },
+  {
+    "id": "i025",
+    "kind": "npc",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "workshop"
+    ],
+    "label": "Dorin, artisan",
+    "detail": "Rolled sleeves and a bandaged thumb. Wants to finish an order. “I can do it, but not today.”"
+  },
+  {
+    "id": "i026",
+    "kind": "npc",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Irene, counter clerk",
+    "detail": "Sorts receipts. Wants to avoid a misunderstanding. “Let's see what's missing.”"
+  },
+  {
+    "id": "i027",
+    "kind": "npc",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "workshop"
+    ],
+    "label": "Vela, technician",
+    "detail": "Notes faults in a notebook. Wants to avoid delays. “First I need a diagnosis.”"
+  },
+  {
+    "id": "i028",
+    "kind": "shop",
+    "setting": "fantasy",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market",
+      "workshop"
+    ],
+    "label": "The Copper Thread",
+    "detail": "Repair shop: ordinary tools, straps and small hardware; confirm availability and prices."
+  },
+  {
+    "id": "i029",
+    "kind": "shop",
+    "setting": "modern",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Stall 17",
+    "detail": "Neighborhood general store: everyday goods and consumables; confirm availability and prices."
+  },
+  {
+    "id": "i030",
+    "kind": "shop",
+    "setting": "science-fiction",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market",
+      "workshop"
+    ],
+    "label": "Orbit Workshop",
+    "detail": "Ordinary spare parts and maintenance tools; confirm compatibility and prices."
+  },
+  {
+    "id": "i031",
+    "kind": "shop",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Supply Counter",
+    "detail": "Small shop for everyday goods; choose stock actually available and the local currency."
+  },
+  {
+    "id": "i032",
+    "kind": "goods",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "workshop"
+    ],
+    "label": "Maintenance kit",
+    "detail": "Consumables for minor repairs; no implied mechanical bonus."
+  },
+  {
+    "id": "i033",
+    "kind": "goods",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "travel",
+      "supplies"
+    ],
+    "label": "Travel supplies",
+    "detail": "Ordinary materials defined by environment and rules; confirm quantity and cost."
+  },
+  {
+    "id": "i034",
+    "kind": "goods",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Reusable containers",
+    "detail": "Practical containers for carrying goods; capacity to be defined."
+  },
+  {
+    "id": "i035",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "travel",
+      "delay"
+    ],
+    "label": "Departure delay",
+    "detail": "A plausible delay makes waiting or taking another route a meaningful choice; no added deadline."
+  },
+  {
+    "id": "i036",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "weather",
+      "shelter"
+    ],
+    "label": "Changing weather",
+    "detail": "An observable change invites a choice between continuing and sheltering; no automatic penalty."
+  },
+  {
+    "id": "i037",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light"
+    ],
+    "requires": [
+      "market"
+    ],
+    "label": "Minor counter mix-up",
+    "detail": "Two requests arrive together; wait, negotiate or withdraw."
+  },
+  {
+    "id": "i038",
+    "kind": "event",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "tense"
+    ],
+    "requires": [
+      "transport",
+      "delay"
+    ],
+    "label": "Temporarily occupied passage",
+    "detail": "Proposal: an existing passage requires waiting or agreement; do not make alternatives impossible."
+  },
+  {
+    "id": "i039",
+    "kind": "rumor",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "market",
+      "supplies"
+    ],
+    "label": "Supply rumor",
+    "detail": "“They say supplies will be harder to get soon.” Truth undetermined: confirm before adopting."
+  },
+  {
+    "id": "i040",
+    "kind": "rumor",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "travel",
+      "delay"
+    ],
+    "label": "Travel rumor",
+    "detail": "“I heard someone had to wait a long time.” Truth undetermined: establish source, fact and distortion."
+  },
+  {
+    "id": "i041",
+    "kind": "rumor",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "contact"
+    ],
+    "label": "Contact rumor",
+    "detail": "“Apparently that person only talks by appointment.” Truth undetermined."
+  },
+  {
+    "id": "i042",
+    "kind": "reward",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "contact"
+    ],
+    "label": "Logistical help",
+    "detail": "Proposed practical favor from someone able to grant it; no promise or expenditure already incurred."
+  },
+  {
+    "id": "i043",
+    "kind": "reward",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "supplies"
+    ],
+    "label": "Useful materials",
+    "detail": "Proposed ordinary materials consistent with actual stock; no implied magic item or official reward."
+  },
+  {
+    "id": "i044",
+    "kind": "reward",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "negotiation",
+      "authority"
+    ],
+    "label": "Agreed access",
+    "detail": "Proposed lawful access from someone able to grant it; does not replace a promised reward."
+  },
+  {
+    "id": "i045",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "delay"
+    ],
+    "label": "Recoverable delay",
+    "detail": "If cause and elapsed time permit, revise the plan without arbitrarily changing the deadline."
+  },
+  {
+    "id": "i046",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "damage",
+      "workshop"
+    ],
+    "label": "Repair needed",
+    "detail": "If confirmed damage warrants it, consider repair or replacement; determine cost and time from rules and state."
+  },
+  {
+    "id": "i047",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "negotiation"
+    ],
+    "label": "Counteroffer",
+    "detail": "If the negotiator has authority, they propose an alternative condition; PCs may decline."
+  },
+  {
+    "id": "i048",
+    "kind": "consequence",
+    "setting": "generic",
+    "tones": [
+      "neutral",
+      "light",
+      "tense"
+    ],
+    "requires": [
+      "authority"
+    ],
+    "label": "Request for an explanation",
+    "detail": "If an authority actually knows what happened and can intervene, they ask for clarification; no automatic guilt or sanction."
+  }
+]

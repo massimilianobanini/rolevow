@@ -1,0 +1,439 @@
+{
+  "upstream_commit": "0d847fd6c5d4612ffd2a9c892231f64736cc8551",
+  "reviewed_candidate_commit": "9c8dc3f8cae075b39f3eda2eb35d4be7937e66bb",
+  "scope": "Inventory, quickstart and selected operational procedure review; not line-by-line semantic certification or actual-play validation.",
+  "profiles": [
+    {
+      "id": "5e-srd51",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "1fd3908a2aff0719a42ab6edc3d1b7592e6ae327",
+      "source_quickstart": "7d33726031173e472a50b0a8256f062772d9476a",
+      "reviewed_adapter": "02d50443459b52a1766f978ad503dbc2d73daf66",
+      "reviewed_quickstart": "71adf0d95aed38d381c9bc0cd199cc8ceb4cb284",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "5e-srd521",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "3be32089a8eef563bc1c0e421b1dab9da38608e7",
+      "source_quickstart": "141144b308a53957003784ddc5512db7c06159e0",
+      "reviewed_adapter": "c23ec47f20e8e40327befd8634452becb020524e",
+      "reviewed_quickstart": "dbb37c86c661a6eb9404ac302ec04cd8c04a774d",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "7th-sea-2e",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "bc35267ee54c256ccd8d48227479569390776b89",
+      "source_quickstart": "f377fe86ab763fe884fb304ac30313dfc0c7d89d",
+      "reviewed_adapter": "296e67cc423a233d02ec5f4fe3867e7f63718121",
+      "reviewed_quickstart": "b5ab6e33f24050863fb700c8880778c18d865ffb",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "alice-is-missing-2020",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "dbcc2416a14b31dde9b44786e721997e95f840e9",
+      "source_quickstart": "067e523f84e156c442006f022bfc636133fa6c6c",
+      "reviewed_adapter": "e9305292db462dcf7f1e7cbf1bbb7572fee81564",
+      "reviewed_quickstart": "445ba15030b01e2fb7a71f4a02fc61b020e28886",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "avventura-pulp-esplosiva",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "106845fa15e3274420ebb37bf8e8398a8046f14d",
+      "source_quickstart": "91ab269e97e3b5bf69c77314c5875149cacf5d1f",
+      "reviewed_adapter": "b0349e5e4c394586d55549f385e57513626ae9e7",
+      "reviewed_quickstart": "7539493fa3ccb7f4607c7b1d7e992ed1895731c3",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "blades-in-the-dark",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "b3c238a057dd972b89c55b46366de9ae3ec6a6aa",
+      "source_quickstart": "55a632a3882ee53a0e1ea1f01bc19218df3fb423",
+      "reviewed_adapter": "ba45398e15f918a36ee8a1a122952c31b82d4284",
+      "reviewed_quickstart": "ac1592dfb05e69611d194492e12f0d2f9ecf1076",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "brancalonia-5e2014",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "dc9e49af104afa0d8a0fa458a8be4970bdec0d25",
+      "source_quickstart": "f2b67557221f17b71bac905b9a98193f7804edd7",
+      "reviewed_adapter": "e91c1aa69055d6380e3a914e577b4554d228501a",
+      "reviewed_quickstart": "3eb5d63983dd103523c3f9a632b768e60f9971c7",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "call-of-cthulhu-7e",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "315471f77c099cdad889b0dcd72e4375166da945",
+      "source_quickstart": "fb1aba39eed275ef79d887779e80af37205ded63",
+      "reviewed_adapter": "c45b7ddbc9e29af557f9c3688850ec5915b5a00a",
+      "reviewed_quickstart": "b3be6b6378506fe80877a38d5cb78a725e1cdbfb",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "cyberpunk-red",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "1582d3e7c7ee8cbbec08e05559d8f00d92847205",
+      "source_quickstart": "d310832ae55accc86cb62f85704a5b96689b6209",
+      "reviewed_adapter": "e04c7207477b591291eed60dc2dbc605bb806666",
+      "reviewed_quickstart": "a894663404d54850af17ad16f186c9421b88d8ad",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "dh-srd20",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "7c6fc5f8f55fd4800c864313aa74a3461ab844fb",
+      "source_quickstart": "77400696053148aaae52a40cf4fc55d92d1bdca2",
+      "reviewed_adapter": "5ea2bec1ef4dbfe96c6e1224bbfce353dcad0b5c",
+      "reviewed_quickstart": "1732e67d371b767b1a504b6d416dfeac3b209313",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "draw-steel",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "01348c67d2732d0fa005d7e6b1a7941fa45e9ea9",
+      "source_quickstart": "859895e315d9bff4ac1af0702d2830ccb13864b1",
+      "reviewed_adapter": "52c172bb5b27ea005f8d8b436937ad8ffd8762cf",
+      "reviewed_quickstart": "c9fcac21cfdae47165bae6506b5c11bbbe3cbdf4",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "dread-tower",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "905c60ff35b2e4111054e5060356439b573fbbdf",
+      "source_quickstart": "b77abe46347d74e635a900e9d02ba5ee63ead1bc",
+      "reviewed_adapter": "40c6414ff8be569e31738751a5b1257abded0a96",
+      "reviewed_quickstart": "4ec658bd625ae0d41db39d8a8a321e431147feed",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "dungeonslayers-35",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "6ed31780ddc9666c99bf9e93d7f0e23cd6bc20f5",
+      "source_quickstart": "0c3cdfffd9799cdf3fd8d98f607fdca081529770",
+      "reviewed_adapter": "452d4571ecc550c02a638aedd3b20a34ff6f007e",
+      "reviewed_quickstart": "e2d3d5065622e24c8113cafa67b86b24c4bbf765",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "dungeonslayers-4",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "b83ea416b4761efbc887dd4fb04f45b29a39833b",
+      "source_quickstart": "7cf29a3ec5d0aaf4484c861598a5827ff119e517",
+      "reviewed_adapter": "867371fa135bfdf498ea81ad39ee6d55e70259c4",
+      "reviewed_quickstart": "b39e773aa739ec9e3eea241a3496bd35cb26cbb4",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "fiasco-classic",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "76402a87d307a6c7dc7e164c3d140deb63b47c3e",
+      "source_quickstart": "cdfd06a27a6d423cdec1feafa6b1c551d60233a9",
+      "reviewed_adapter": "52cf5fa0686e6693da247b80b5e4267f88159bbf",
+      "reviewed_quickstart": "50346f0a9ac738204d650ea86486e333aa974be0",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "four-against-darkness",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "d4df38fb4c6aa81540c5762bc3a8fac9ba3658e2",
+      "source_quickstart": "b23b9341845afffffc7b9c8f65fa8ef52d468910",
+      "reviewed_adapter": "af0dca87552c1b5e4b8151dfce155f0b74b2ebdf",
+      "reviewed_quickstart": "6cc794ca56c786f2e126000ce2a6d12f54c51c10",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "kids-on-bikes-1e",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "cd945b67061819e2abddbf6361080187107033a4",
+      "source_quickstart": "db78bb1b1fbc23b0db92dcbc098a9cc6b968ee2a",
+      "reviewed_adapter": "ce37b10c56a01738fb4516baa2d60440a79b62cf",
+      "reviewed_quickstart": "227fa81830704c84da17257238dc4b86e6511e59",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "kids-on-brooms-2020",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "778743863dfb967fc392fe8f7e61fcc4c9cd3060",
+      "source_quickstart": "990db28a23d2c59981459ba0bd75d373d171cf94",
+      "reviewed_adapter": "6a7805880979a0dd29c4ba729d6c568eed6f4b57",
+      "reviewed_quickstart": "bec3942f9a0cea1dd3046e8ddec4a383882bbd2e",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "l5r-5e-2018",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "5e39265b0b7f262a780a25afda066a725b143da9",
+      "source_quickstart": "24ca19073bab1f0de0afbf3ae7ed06a24929cd31",
+      "reviewed_adapter": "9a476076ecbf9ec30722ca6e808d8dd904864166",
+      "reviewed_quickstart": "20cb163ff0cd44afba88d6f0d4d522c245d1706d",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "lex-arcana",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "1831a5ba57baf850ebdc32026885bd24bfe3e452",
+      "source_quickstart": "f0b24da9579473a7660bc5295d360025f0a99c0f",
+      "reviewed_adapter": "df9f7cebebaae3083c1112224c235ec261561f3f",
+      "reviewed_quickstart": "4c8585d9a2a7e485a2cd161c53f9150316e4141c",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "mausritter",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "4e9fb22c52dbe7b11d7a2e3ed5d4294f7f54e88c",
+      "source_quickstart": "f4c386c09d7f4d9e98ac79b648b414df65c8902a",
+      "reviewed_adapter": "02400b69ccc0824e3d7127a60d0c749409bf8745",
+      "reviewed_quickstart": "2d08cc2a9726adf90676aafef836fe743926de99",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "mork-borg",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "a2aab68f71c66793c8a86daec51b823cdd348792",
+      "source_quickstart": "67e4c076c6b98b464845fada8c7d1e9c49ccde7b",
+      "reviewed_adapter": "84715f0e706c86a6b4523534c49c31e1abafa116",
+      "reviewed_quickstart": "c39967acca30cec3d7bb1edccea03e7b6cc02704",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "not-the-end",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "fcb65d2548fe53ff7cde8a1c2cb988e1f621a698",
+      "source_quickstart": "465140ca7e5da0377a7a0b863299b1ec12c1fff2",
+      "reviewed_adapter": "f841ea1c803f0309d0069d3dcc2a64a98bb36a23",
+      "reviewed_quickstart": "9446f163dad61fca6f67c94ea15059466fdc1cb1",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "numenera",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "df0d32ea966651b235598c34492d0d274eb1520f",
+      "source_quickstart": "2883d2e334f524f6c8732e5a245fae8181cfac1b",
+      "reviewed_adapter": "21bce810b538afef75e52ba8a52e4e492b73ea22",
+      "reviewed_quickstart": "987e3567265da8dfcf3d7f00605f34a349d81b44",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "pasion-de-las-pasiones-quickstart",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "34791372305b274364cf5624adc0ce26fea9b0a8",
+      "source_quickstart": "44909f1222d262450a97f2532b91297767fb461a",
+      "reviewed_adapter": "4e009fcbb3d4c553a31e69577700fa219892cbfc",
+      "reviewed_quickstart": "6f9683b028fc0145e3c63a6a3906bdab80d1c56a",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "passione-e-tradimenti",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "9d246c993c8798c130d6cf75106dcbe739aa5ff3",
+      "source_quickstart": "dcd9a92191b57e0eebacb362df5969d5df20c373",
+      "reviewed_adapter": "1872dc6239ad123f34788b10f15f97d833d963d2",
+      "reviewed_quickstart": "5a904fb925b19538b8e26f626f5cd7b816240d9e",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "sine-requie",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "90d750550a293083596da0d6cf61074c3b03f499",
+      "source_quickstart": "87b7b5d4cdb36c28c29bbc8248252de982ab80e1",
+      "reviewed_adapter": "366691761828d329aa51f3123aa9bbb1c722e797",
+      "reviewed_quickstart": "da29786ac6050886940c21533a44a201de6565b3",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "swade",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "b1fa417eea01aeec8b347697a364fe402e60fda4",
+      "source_quickstart": "56ed4aacb549f93b195e60971bfadcedac532e52",
+      "reviewed_adapter": "02cfd16f701444becd20d1bc88179ce99b959733",
+      "reviewed_quickstart": "35f2791471cd684cbb61d8eb9c69103484811fff",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "symbaroum-original",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "c3781f8af1e88fc1104d7f8fc5b1c98850037c5e",
+      "source_quickstart": "a4238ddccae6b04d73b2ccc309fc0beb27374aef",
+      "reviewed_adapter": "a70cf204236273ad61bbd0c1e27df7f4487ac94d",
+      "reviewed_quickstart": "2938a7eac4665380c3b91eb28c87e4609fd7a0f9",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "tattica-eroica",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "0c86a6597bc47deb1c7887b1c50fe39546832ee4",
+      "source_quickstart": "c7b99d43b7e106935ecc3e070106e47bbf0b3d36",
+      "reviewed_adapter": "12f8267bc0a3671b8b4ad391dbead24bf3e776ab",
+      "reviewed_quickstart": "9c7faf3597f66c1d3e9ea97b8bbdb78e2fb1b4de",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "teens-in-space-2019",
+      "mode": "conditional",
+      "upstream_mode": "conditional",
+      "source_adapter": "62c6bdcfd0894c10c5d67cd7dd7d99cc7ba4e60e",
+      "source_quickstart": "596e1ec8fb7d098c60f129d688d688115d8dd2f7",
+      "reviewed_adapter": "914be2519bd707cccd18f7e1e24879e0c17a1635",
+      "reviewed_quickstart": "dc251a99d344498834acce33e348febd7e6fa005",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "ten-candles",
+      "mode": "assist",
+      "upstream_mode": "assist",
+      "source_adapter": "251bf554a54eb4213e541bdcd6a9c761d98b8ab9",
+      "source_quickstart": "c0e3565f9404c2e0bfd131e2ddd3143bf48001bb",
+      "reviewed_adapter": "02c268a38af2cb217823236d003e1881fcab4e9b",
+      "reviewed_quickstart": "2b2e7d4551db650a081a2013e8e92b4daf33dbbc",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    },
+    {
+      "id": "yellow-king-rpg",
+      "mode": "play",
+      "upstream_mode": "play",
+      "source_adapter": "1be970fc0ed289fa4c1cb7441070789cbe5a7511",
+      "source_quickstart": "20d2e3d6813e020678458bf6f25c2db77ae138a2",
+      "reviewed_adapter": "3af5223ea535e733013e8baa048a269e69a237f3",
+      "reviewed_quickstart": "72ab05140c437edb4fbf24a255d8aaf0ca4f7653",
+      "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
+      "actual_play": "not-validated"
+    }
+  ],
+  "overlay": {
+    "id": "family-mixed-age",
+    "source_adapter": "8dd364485fa4ddd926c17580b0ff400f6fa91eed",
+    "reviewed_adapter": "3f6e06a29fbc6e5f09eb78b40bf8063d58c122a4"
+  },
+  "culture": [
+    {
+      "path": "adapters/brancalonia-5e2014/culture/BORGHI.md",
+      "source_blob": "39d68b3c9831504304eaca6861f109ee069872b4",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/BOTTEGHE.md",
+      "source_blob": "8df8cf67da236b94b28111fafc741613a257617d",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/COMMEDIA.md",
+      "source_blob": "cd37210c6e6e5f25f66404d96187bc65ff2f2685",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/FOLKLORE.md",
+      "source_blob": "6472d88b4c4741ca1072b7d41e800e84f79f0021",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/GIUSTIZIA.md",
+      "source_blob": "5e521bffdfb660ea903c0d336ad3db75e14ffe43",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/MARE-E-CANTI.md",
+      "source_blob": "e77c817223011e28f119b572f87f77a8c48747d4",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/PESAURO.md",
+      "source_blob": "2f0921e1e9f7355d0dac06dcbafd3c44f4db9ac7",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/TERRITORI.md",
+      "source_blob": "aedc216b7621b17bd66b716e51dfd721eb0e2900",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/VIAGGI.md",
+      "source_blob": "036641e254c7a8e0bb1e640c0580e453cb41e249",
+      "byte_identical": true
+    },
+    {
+      "path": "adapters/brancalonia-5e2014/culture/VOCI.md",
+      "source_blob": "b190d99f6d2bb05df62325442efe6e493f8e89de",
+      "byte_identical": true
+    }
+  ],
+  "review_round": {
+    "base": "f221efeb6267ca278ef1b97e8728a9094ac0ba3e",
+    "scope": "Targeted comparison of adapter contracts, not complete line-by-line or supplementary-file equivalence. Corrected stale 2014 routing, source scope, Daggerheart procedure details, Brancalonia English companion routing, Mausritter continuity and Yellow King terminology.",
+    "changed_adapters": [
+      "5e-srd51",
+      "5e-srd521",
+      "brancalonia-5e2014",
+      "dh-srd20",
+      "mausritter",
+      "yellow-king-rpg"
+    ]
+  }
+}
