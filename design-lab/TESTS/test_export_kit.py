@@ -21,16 +21,16 @@ class ExportKit(unittest.TestCase):
    data=b'\n'.join(z.read(n) for n in z.namelist());self.assertNotIn(b'Dato privato',data);self.assertNotIn(b'Solo Master',data);self.assertNotIn(b'Il mare',data);self.assertNotIn(b'PROGETTO.json',z.namelist());self.assertNotIn(b'Conseguenza narrativa',data)
  def test_player_private_field(self):self.s['sheets'][0]['fields'].append('secret');self.reject()
  def test_master_private_field(self):
-  self.s['audience']='master';self.s['sheets'][0]['fields'].append('secret');r=self.review();self.assertIn('Dato privato',r['files']['03-Schede.txt']);self.assertIn('RISERVATO',r['files']['00-Leggimi.txt'])
+  self.s['audience']='master';self.s['sheets'][0]['fields'].append('secret');r=self.review();self.assertIn('Dato privato',r['files']['03-Sheets.txt']);self.assertIn('CONFIDENTIAL',r['files']['00-Readme.txt'])
  def test_proposed_rule(self):self.s['rules'].append('b');self.reject()
  def test_unknown_rule(self):self.s['rules']=['unknown'];self.reject()
  def test_duplicate_rule(self):self.s['rules']=['a','a'];self.reject()
  def test_dependency(self):
   self.p['decisions'].append(dict(id='dep',area='ME',status='DECISA',text='Seconda regola',depends_on=['a']));self.s['sheets']=[];self.s['rules']=['dep'];self.reject()
  def test_dependency_selected(self):
-  self.p['decisions'].append(dict(id='dep',area='ME',status='DECISA',text='Seconda regola',depends_on=['a']));self.s['sheets']=[];self.s['rules']=['a','dep'];self.assertIn('Seconda regola',self.review()['files']['01-Regole-rapide.txt'])
+  self.p['decisions'].append(dict(id='dep',area='ME',status='DECISA',text='Seconda regola',depends_on=['a']));self.s['sheets']=[];self.s['rules']=['a','dep'];self.assertIn('Seconda regola',self.review()['files']['01-Quick-rules.txt'])
  def test_master_slot(self):self.s['drafts']=[{'slot':'master_adventure','text':'Segreto'}];self.reject()
- def test_master_slot_ok(self):self.s['audience']='master';self.s['drafts']=[{'slot':'master_adventure','text':'Segreto'}];self.assertIn('09-Avventura-Master-RISERVATA.txt',self.review()['files'])
+ def test_master_slot_ok(self):self.s['audience']='master';self.s['drafts']=[{'slot':'master_adventure','text':'Segreto'}];self.assertIn('09-GM-adventure-CONFIDENTIAL.txt',self.review()['files'])
  def test_bad_audience(self):self.s['audience']='all';self.reject()
  def test_empty(self):self.s.update(rules=[],sheets=[],drafts=[]);self.reject()
  def test_empty_field(self):self.s['sheets'][0]['fields']=[];self.reject()
@@ -52,7 +52,7 @@ class ExportKit(unittest.TestCase):
   r=self.review();self.p['sections']['campaign'][0]['content']='Altro'
   with self.assertRaises(p.Invalid):e.make(self.p,r,r['review_sha256'])
  def test_tampered_preview(self):
-  r=self.review();r['files']['00-Leggimi.txt']='alterato'
+  r=self.review();r['files']['00-Readme.txt']='alterato'
   with self.assertRaises(p.Invalid):e.make(self.p,r,r['review_sha256'])
  def test_changed_selection(self):
   r=self.review();r['selection']['title']='Altro'
@@ -72,6 +72,6 @@ class ExportKit(unittest.TestCase):
  def test_reject_legacy(self):
   from test_validate import BASE
   with self.assertRaises(p.Invalid):e.preview(BASE,self.s)
- def test_version_in_output(self):self.assertIn(self.p['rules_version'],self.review()['files']['01-Regole-rapide.txt'])
+ def test_version_in_output(self):self.assertIn(self.p['rules_version'],self.review()['files']['01-Quick-rules.txt'])
  def test_private_ids_not_in_output(self):
   r=self.review();text='\n'.join(r['files'].values());self.assertNotIn(self.p['project_id'],text);self.assertNotIn(r['project_sha256'],text)

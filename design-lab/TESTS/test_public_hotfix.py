@@ -10,14 +10,14 @@ TOOLS=pathlib.Path(__file__).resolve().parents[1]/'TOOLS'
 class Hotfix(unittest.TestCase):
     def test_empty_regression_rejected(self):
         q,s=fixture();q=r.install(q,s,consent=True)
-        with self.assertRaisesRegex(p.Invalid,'almeno un caso'): t.regress(q,[])
+        with self.assertRaisesRegex(p.Invalid,'At least one regression case'): t.regress(q,[])
     def test_regression_budget(self):
         q,s=fixture();q=r.install(q,s,consent=True)
-        with patch.object(t,'MAX_WORK',1), self.assertRaisesRegex(p.Invalid,'suddividi'): t.regress(q,cases())
+        with patch.object(t,'MAX_WORK',1), self.assertRaisesRegex(p.Invalid,'split'): t.regress(q,cases())
     def test_blank_sheet_value(self):
         q=current();m=material(q);m['fields'].append(dict(id='note',label='Note',type='text',value='  ',private=False));q=c.add(q,m,True);original=p.canonical(q)
         sel={'audience':'players','title':'Faro','rules':[],'sheets':[{'id':'m','fields':['note'],'title':'Custode'}],'drafts':[]}
-        view=e.preview(q,sel);self.assertIn('Note: Da definire',view['files']['03-Schede.txt']);self.assertEqual(original,p.canonical(q))
+        view=e.preview(q,sel);self.assertIn('Note: To be defined',view['files']['03-Sheets.txt']);self.assertEqual(original,p.canonical(q))
     def test_control_in_sheet_still_rejected(self):
         q=current();m=material(q);m['fields'].append(dict(id='note',label='Note',type='text',value='\x0b',private=False));q=c.add(q,m,True)
         sel={'audience':'players','title':'Faro','rules':[],'sheets':[{'id':'m','fields':['note'],'title':'Custode'}],'drafts':[]}
@@ -33,12 +33,12 @@ class Hotfix(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             folder=pathlib.Path(d);shutil.copyfile(TOOLS/'project_io.py',folder/'project_io.py');f=folder/'q.json';f.write_bytes(p.canonical(current()))
             out=subprocess.run([sys.executable,'-S',str(folder/'project_io.py'),'check',str(f)],cwd=d,capture_output=True,text=True,timeout=20)
-            self.assertEqual(out.returncode,1);self.assertIn('manca jsonschema',out.stderr);self.assertNotIn('Traceback',out.stderr)
+            self.assertEqual(out.returncode,1);self.assertIn('jsonschema missing',out.stderr);self.assertNotIn('Traceback',out.stderr)
     def test_missing_schema_clean_error(self):
         with tempfile.TemporaryDirectory() as d:
             folder=pathlib.Path(d)/'TOOLS';folder.mkdir();shutil.copyfile(TOOLS/'project_io.py',folder/'project_io.py');f=folder/'q.json';f.write_bytes(p.canonical(current()))
             out=subprocess.run([sys.executable,str(folder/'project_io.py'),'check',str(f)],cwd=d,capture_output=True,text=True,timeout=20)
-            self.assertEqual(out.returncode,1);self.assertIn('Schema del progetto non disponibile',out.stderr);self.assertNotIn('Traceback',out.stderr)
+            self.assertEqual(out.returncode,1);self.assertIn('Project schema unavailable',out.stderr);self.assertNotIn('Traceback',out.stderr)
 class CLIJourney(unittest.TestCase):
     def test_all_six_tools_in_clean_directory(self):
         with tempfile.TemporaryDirectory() as d:

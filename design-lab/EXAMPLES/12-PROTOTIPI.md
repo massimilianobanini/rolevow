@@ -1,39 +1,39 @@
-# Dodici prototipi originali candidati al collaudo RC9
+# Twelve original candidate prototypes for RC9 testing
 
-Bozze testuali, non giochi completi o già collaudati. Ogni esempio propone una prima scena, una decisione, risoluzione e fine. L'autore può cambiarli prima di approvarli. Nessun esempio viene caricato senza richiesta. Non attribuire voti di divertimento o rivendicare originalità assoluta.
+Text drafts, not complete or validated games. Each example proposes a first scene, decision, resolution and ending. Authors may change them before approval. Never load an example unsolicited. Do not assign fun scores or claim absolute originality.
 
-## 1. Le torri di sale — fantasy tattico
-Due eroi, una guida, tre turni per aprire un portale. Ogni eroe ha 3 energia e 3 salute. A turno scegli muovere verso il portale (un tratto), proteggere un alleato (1 energia, annulla la prossima ferita) oppure colpire il guardiano (1 energia, toglie 1 dei suoi 2 punti). Il guardiano infligge 1 ferita al più vicino dopo ogni turno di squadra, pareggio scelto dalla guida prima delle azioni. Due tratti raggiungono il portale; si apre senza costo aggiuntivo quando il guardiano è sconfitto e almeno un eroe ancora attivo è presente. Fine al terzo turno o apertura; salute zero impedisce azioni. Test: protezione cumulabile? Dichiararla non cumulabile per questa prova.
+## 1. The salt towers — tactical fantasy
+Two heroes, one GM, three turns to open a portal. Each hero has 3 energy and 3 health. On their turn, move toward the portal (one segment), protect an ally (1 energy, cancels next wound) or strike the guardian (1 energy, removes 1 of its 2 points). The guardian inflicts 1 wound on the nearest hero after each team turn; GM settles ties before actions. Two segments reach the portal; it opens at no extra cost once the guardian is defeated and at least one active hero is present. End at third turn or opening; zero health prevents actions. Test: can protection stack? Declare nonstacking for this test.
 
-## 2. Ultima frequenza — horror
-Una guida e due operatori devono inviare un segnale prima di quattro tentativi. Ogni operatore ha 2 calma. Scegli trasmettere (d6: 4–6 ottieni un progresso, altrimenti perdi 1 calma) oppure aiutare (restituisci 1 calma all'altro fino a 2; consuma un tentativo). Alternarsi; a calma zero non trasmetti. Due progressi salvano il segnale. Fine dopo quattro tentativi, successo o entrambi a zero. Test: tensione senza blocco inatteso.
+## 2. Last frequency — horror
+One GM and two operators must send a signal within four attempts. Each operator has 2 calm. Choose transmit (d6: 4–6 gain one progress, otherwise lose 1 calm) or help (restore 1 calm to the other up to 2; consumes an attempt). Alternate; zero calm prevents transmission. Two progress saves the signal. End after four attempts, success or both at zero. Test: tension without unexpected deadlock.
 
-## 3. Archivio delle ombre — investigazione
-Guida e investigatori, tre luoghi: ingresso, registro, officina. La prima visita a ciascun luogo dà un indizio certo (non contare due volte lo stesso indizio): chiave prestata, orario incoerente, sigillo rotto. Si può cercare altro o interrogare un sospetto; la guida deve fornire un indizio pertinente oppure dichiarare che non ce n'è, mai negare gli indizi essenziali. Il sospetto ha usato la chiave e alterato il registro; la soluzione deve citare almeno due indizi coerenti. Fine dopo una spiegazione coerente o tre visite e un confronto finale; dichiarare eventuali indizi mancanti senza inventarli. Test: interpretazioni alternative e accessi multipli.
+## 3. Archive of shadows — investigation
+GM and investigators, three places: entrance, register, workshop. First visit to each gives a certain clue (do not double-count): borrowed key, inconsistent time, broken seal. They can look further or question a suspect; GM gives a relevant clue or says none exists, never withholds essential clues. Suspect used the key and altered the register; solution must cite at least two consistent clues. End after a coherent explanation or three visits and a final confrontation; disclose missing clues without inventing them. Test: alternative interpretations and multiple access routes.
 
-## 4. La fiera delle invenzioni — commedia
-Tre autori senza guida fissa. A turno inventa un oggetto, il vicino propone un effetto collaterale buffo, il terzo decide fra due esiti plausibili. Si può dire «passo» senza penalità. Dopo tre turni (anche se qualcuno passa), ogni autore può raccontare come un effetto ha salvato la fiera, se ne esiste uno; altrimenti chiudete la scena senza obbligo di inventare un oggetto. Test: autorità a rotazione, umorismo non imposto su persone reali.
+## 4. The invention fair — comedy
+Three authors without fixed GM. On a turn invent an object, the next proposes a funny side effect, the third chooses between two plausible outcomes. Anyone can pass without penalty. After three turns (including passes), each author may tell how an effect saved the fair, if one exists; otherwise end the scene without requiring another invention. Test: rotating authority, no humor imposed on real people.
 
-## 5. Orbita interrotta — fantascienza
-Equipaggio con 5 energia comune e 0 riparazioni. Ogni turno scegliere riparare (2 energia, +1 riparazione) o diagnosi (1 energia, rende la prossima riparazione gratuita; non disponibile se una diagnosi è già attiva). Tre turni, vittoria con due riparazioni; impossibilità di agire significa fine. Test: risorse condivise e strategia alternativa.
+## 5. Interrupted orbit — science fiction
+Crew with 5 shared energy and 0 repairs. Each turn choose repair (2 energy, +1 repair) or diagnosis (1 energy, next repair free; unavailable while a diagnosis is already active). Three turns, win with two repairs; inability to act ends play. Test: shared resources and alternative strategy.
 
-## 6. Il faro delle cento notti — survival e cooperazione
-Sei scorte, luce zero. Ogni notte spendi 1–3 scorte e aggiungi altrettanta luce; non puoi spendere più delle scorte. Tre notti, obiettivo luce almeno 5, oppure fine anticipata se non puoi agire. I giocatori concordano la spesa; se non raggiungono accordo, spendono 1. Test: esaurimento legittimo e decisioni significative.
+## 6. The lighthouse of a hundred nights — survival and cooperation
+Six supplies, zero light. Each night spend 1–3 supplies and add equal light; cannot spend more than available. Three nights, objective at least 5 light, or end early if unable to act. Players agree spending; if no agreement, spend 1. Test: legitimate exhaustion and meaningful decisions.
 
-## 7. Il consiglio delle tre isole — politica
-Tre delegati, una guida, due turni di proposta. In ciascun turno ogni delegato dispone di un’azione e può dare al massimo un voto; i voti ripartono da zero nel turno successivo. Ogni delegato ha 2 favori; può offrire un favore a un altro, che può rifiutare, o votare un progetto. Un progetto passa con due voti distinti nello stesso turno; favori trasferiti solo se accettati, mai negativi. Fine dopo due turni; se nessuna maggioranza, nessuna legge. Test: accordi, pareggio e autorità.
+## 7. Council of three islands — politics
+Three delegates, one GM, two proposal rounds. Each round each delegate has one action and at most one vote; votes reset each new round. Each delegate has 2 favors; may offer one to another who can refuse, or vote for a project. A project passes with two distinct votes in the same round; favors transfer only when accepted, never negative. End after two rounds; if no majority, no law. Test: agreements, ties and authority.
 
-## 8. Il ponte dei debiti — senza dadi
-Due viaggiatori con 3 promesse ciascuno, guida. Per attraversare uno dei due ostacoli scegli pagare 1 promessa oppure accettare una conseguenza narrativa concordata. Ogni ostacolo ha una sola scelta per viaggiatore. Chi non accetta nessuna opzione torna indietro. Fine quando entrambi hanno attraversato o rinunciato. Test: nessun tiro imposto e rifiuto legittimo.
+## 8. Bridge of debts — diceless
+Two travelers with 3 promises each, GM. At each of two obstacles choose to pay 1 promise or accept an agreed narrative consequence. One choice per obstacle per traveler. A traveler accepting neither turns back. End when both have crossed or withdrawn. Test: no imposed rolls, legitimate refusal.
 
-## 9. Stazioni alla deriva — senza Master
-Tre narratori, quattro scene. A turno uno descrive un luogo, il successivo presenta due problemi non contraddittori, il terzo sceglie quale affrontare e quale conseguenza accettare. Le decisioni approvate non si riscrivono. Dissenso: scartare la proposta e usare un problema già concordato; se manca, chiudere la scena. Fine quarta scena. Test: autorità distribuita, consenso, blocchi.
+## 9. Drifting stations — GM-less
+Three narrators, four scenes. In turn one describes a place, the next presents two noncontradictory problems, the third chooses which to face and which consequence to accept. Do not rewrite approved decisions. Disagreement: discard proposal and use a previously agreed problem; if none, end the scene. End fourth scene. Test: distributed authority, consent, deadlocks.
 
-## 10. Posta dei venti — carte
-Un giocatore e una guida, mazzo finito di quattro carte: due Vento e due Calma, mescolato. A ogni turno pesca senza reinserimento; puoi consegnare subito (Vento: 2 punti, Calma: 0) o conservare la carta (quando si forma una coppia conservata, vale subito 1 punto e si scarta). Dopo quattro pescate senza reinserimento, vittoria con almeno 3 punti. Test: esaurimento mazzo, scelta, conteggio.
+## 10. Wind post — cards
+One player and one GM, finite shuffled deck: two Wind, two Calm. Each turn draw without replacement; deliver immediately (Wind: 2 points, Calm: 0) or retain card (a formed retained pair immediately earns 1 point and is discarded). After four draws without replacement, win with at least 3 points. Test: deck exhaustion, choice, accounting.
 
-## 11. Officina del quartiere — gestionale
-Due gestori con 4 monete e 2 materiali condivisi. Tre turni: compra materiale (2 monete per 1), costruisci (1 materiale per 1 oggetto), vendi (1 oggetto per 3 monete). Una azione a turno; nessun saldo negativo; nessuna vendita senza oggetto. Obiettivo 7 monete o più a fine terzo turno. Test: ricavi, costi, impossibilità di risorse infinite nel limite.
+## 11. Neighborhood workshop — management
+Two operators with 4 shared coins and 2 materials. Three turns: buy material (2 coins for 1), build (1 material for 1 object), sell (1 object for 3 coins). One action per turn; no negative balance or sale without object. Objective at least 7 coins at end of third turn. Test: revenue, costs, no infinite resources within bound.
 
-## 12. Una lettera mai spedita — narrativo minimalista
-Due giocatori interpretano due amici, tre scambi ciascuno. A ogni scambio scegli dire una verità o porre una domanda; l'altro può rispondere, non rispondere o cambiare argomento. Una guida facoltativa tiene il conteggio. Nessun dado, punteggio o vittoria. Fine quando entrambi hanno fatto tre scambi o uno chiede di fermarsi. Test: libertà di scelta e fine concordata.
+## 12. A letter never sent — minimalist narrative
+Two players portray two friends, three exchanges each. Each exchange choose to speak a truth or ask a question; the other can answer, decline or change subject. Optional facilitator counts. No dice, score or victory. End when both have made three exchanges or one asks to stop. Test: freedom of choice and agreed ending.

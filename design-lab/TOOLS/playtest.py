@@ -18,7 +18,7 @@ def require_predicates(spec, predicates):
     r.need(len({p['id'] for p in predicates})==len(predicates),'ID controllo duplicato')
 
 def predicate(spec,state,expr):
-    v=r.evaluate(expr,r.env_for(spec,state,{})); r.need(v in (0,1),'Controllo non booleano'); return bool(v)
+    v=r.evaluate(expr,r.env_for(spec,state,{})); r.need(v in (0,1),'Non-boolean check'); return bool(v)
 
 def call(spec,state,action,inputs):
     # Separate intentional guard/input rejection from a calculation/effect failure.
@@ -44,13 +44,13 @@ def action_work(spec):
 
 def validate_cases(spec,cases):
     ids=set()
-    r.need(bool(r.seq(cases,MAX_CASES)),'Serve almeno un caso di regressione')
+    r.need(bool(r.seq(cases,MAX_CASES)),'At least one regression case required')
     for c in cases:
         r.shape(c,{'id','steps'}); k=r.ident(c['id']); r.need(k not in ids,'ID caso duplicato'); ids.add(k)
         steps=r.seq(c['steps'],MAX_STEPS); r.need(bool(steps),'Caso vuoto')
         for s in steps:
             r.shape(s,{'action','inputs','expect'}); r.ident(s['action']); r.mapping(s['inputs'],16)
-            e=s['expect']; r.shape(e,{'status','state'}); r.need(e['status'] in ('ok','blocked','invalid-input','unknown-action','rule-error'),'Esito atteso non valido')
+            e=s['expect']; r.shape(e,{'status','state'}); r.need(e['status'] in ('ok','blocked','invalid-input','unknown-action','rule-error'),'Invalid expected outcome')
             r.mapping(e['state']); r.need(set(e['state'])==set(spec['fields']),'Serve lo stato atteso completo')
             for k,v in e['state'].items(): r.integer(v)
     io.canonical(cases)
@@ -59,7 +59,7 @@ def regress(project,cases):
     spec=r.get_spec(project); validate_cases(spec,cases); result=[]
     derived_cost,costs=action_work(spec)
     work=sum(derived_cost+sum(costs.get(s['action'],1) for s in c['steps']) for c in cases)
-    r.need(work<=MAX_WORK,'Regressione troppo estesa: suddividi i casi in gruppi più piccoli')
+    r.need(work<=MAX_WORK,'Regression too large: split cases into smaller batches')
     for c in cases:
         state=r.initial(spec); rows=[]; first=None
         for i,s in enumerate(c['steps']):
@@ -73,7 +73,7 @@ def regress(project,cases):
 
 def compare(before,after,cases):
     lineage=after.get('lineage',{}) or {}
-    r.need(before['project_id']==after['project_id'] or (lineage.get('kind')=='fork' and lineage.get('project_id')==before['project_id'] and lineage.get('sha256')==io.digest(io.canonical(before))),'Progetti non collegati: confronto non autorizzato')
+    r.need(before['project_id']==after['project_id'] or (lineage.get('kind')=='fork' and lineage.get('project_id')==before['project_id'] and lineage.get('sha256')==io.digest(io.canonical(before))),'Unrelated projects: comparison not authorized')
     a,b=regress(before,cases),regress(after,cases); changes=[]
     for x,y in zip(a['cases'],b['cases']):
         label='regression' if x['passed'] and not y['passed'] else 'fixed' if y['passed'] and not x['passed'] else 'unchanged-pass' if x['passed'] else 'still-failing'
@@ -99,7 +99,7 @@ def choices(spec):
 
 def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempts=10000):
     spec=r.get_spec(project); require_predicates(spec,invariants); require_predicates(spec,terminal)
-    r.need(type(depth) is int and 0<=depth<=32,'Profondità fuori limite')
+    r.need(type(depth) is int and 0<=depth<=32,'Depth out of bounds')
     r.need(type(max_states) is int and 1<=max_states<=2048,'Numero stati fuori limite')
     r.need(type(max_attempts) is int and 1<=max_attempts<=MAX_ATTEMPTS,'Numero tentativi fuori limite')
     inputs,sampled=choices(spec); start=r.initial(spec); key=lambda s:tuple(sorted(s.items()))
@@ -142,9 +142,9 @@ def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempt
             if len(seen)>=max_states: limits.add('state-budget'); continue
             seen.add(k); paths[k]=path+[move]; edges[key(state)].append((k,move)); q.append((new,paths[k]))
         if fully_inspected and available==0:
-            if not terminal: record('possible-no-modeled-action' if sampled else 'no-modeled-action','non classificato',state,path)
-            elif not sampled: record('nonterminal-dead-end','nessuna azione valida',state,path)
-            else: record('possible-dead-end','campione di input',state,path)
+            if not terminal: record('possible-no-modeled-action' if sampled else 'no-modeled-action','unclassified',state,path)
+            elif not sampled: record('nonterminal-dead-end','no valid action',state,path)
+            else: record('possible-dead-end','input sample',state,path)
     # Report one reproducible multi-action cycle, without assuming that repetition is a defect.
     color={}; found=False
     for node in paths:
@@ -171,17 +171,17 @@ def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempt
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('project'); p.add_argument('request'); p.add_argument('--compare-with'); p.add_argument('--output'); a=p.parse_args()
     try:
-        project=io.read(a.project); request=io.parse_file(a.request); r.need(type(request) is dict and request.get('format')==FORMAT,'Richiesta non valida')
+        project=io.read(a.project); request=io.parse_file(a.request); r.need(type(request) is dict and request.get('format')==FORMAT,'Invalid request')
         cmd=request.get('kind')
         if cmd=='regression':
             r.shape(request,{'format','kind','cases'}); out=compare(project,io.read(a.compare_with),request['cases']) if a.compare_with else regress(project,request['cases'])
         elif cmd=='audit':
             r.shape(request,{'format','kind','invariants','terminal','depth','max_states','max_attempts'}); r.need(a.compare_with is None,'Confronto disponibile solo per casi di regressione'); out=audit(project,**{k:v for k,v in request.items() if k not in ('format','kind')})
-        else: raise r.Invalid('Tipo di test non supportato')
+        else: raise r.Invalid('Unsupported test type')
         raw=io.canonical(out)
         if a.output: io.write_new(a.output,raw)
         else: print(raw.decode())
     except (ValueError,OSError,TypeError,KeyError,RecursionError) as e:
-        print('Test non eseguito: '+str(e),file=sys.stderr); return 2
+        print('Test not performed: '+str(e),file=sys.stderr); return 2
     return 0
 if __name__=='__main__': sys.exit(main())

@@ -58,7 +58,7 @@ class RandomStress(unittest.TestCase):
  def test_approval_is_snapshot(self):
   q=current();sel={'audience':'players','title':'Faro','rules':['a'],'sheets':[],'drafts':[]};view=e.preview(q,sel)
   for i in range(40):
-   altered=copy.deepcopy(view);altered['files']['00-Leggimi.txt']+='modifica '+str(i);self.assertRaises(p.Invalid,e.make,q,altered,view['review_sha256'])
+   altered=copy.deepcopy(view);altered['files']['00-Readme.txt']+='modifica '+str(i);self.assertRaises(p.Invalid,e.make,q,altered,view['review_sha256'])
 
 class WorkLimits(unittest.TestCase):
  def test_rule_count(self):

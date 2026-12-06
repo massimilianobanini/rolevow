@@ -19,7 +19,7 @@ class Persistence(unittest.TestCase):
  def test_migration(self):
   original=copy.deepcopy(BASE);q=p.migrate(BASE);self.assertEqual(BASE,original);self.assertEqual(q['decisions'],BASE['decisions']);self.assertEqual(q['rules_version'],BASE['rules_version']);self.assertEqual(q['revision'],BASE['revision']+1);self.assertTrue(q['resume']['warnings']);self.assertEqual(q['lineage']['sha256'],p.digest(p.canonical(BASE)))
  def test_migration_play(self):
-  q=copy.deepcopy(BASE);q['mode']='PLAY';self.assertIn('non riprendere',p.migrate(q)['resume']['warnings'][-1])
+  q=copy.deepcopy(BASE);q['mode']='PLAY';self.assertIn('do not resume',p.migrate(q)['resume']['warnings'][-1])
  def test_migration_double(self):
   with self.assertRaises(p.Invalid): p.migrate(current())
  def test_md_roundtrip(self): self.assertEqual(p.read_md(p.make_md(current())),current())
@@ -84,4 +84,14 @@ class Persistence(unittest.TestCase):
  def test_invalid_shape(self):
   for q in [None,[],{'schema_version':[]},{'schema_version':'0.2'}]:
    with self.subTest(q=q),self.assertRaises(p.Invalid): p.validate(q)
+# Verify old Italian Markdown save remains readable after English localization.
+class EnglishLocalizationCompatibility(unittest.TestCase):
+ def test_legacy_markdown(self):
+  q=current(); raw=p.make_md(q)
+  self.assertIn(b"RoleVow",raw)
+  legacy=raw.replace(p.INTRO.encode(),p.LEGACY_INTRO.encode(),1)
+  self.assertEqual(p.read_md(legacy),q)
+  self.assertEqual(p.read_md(raw),q)
+
+
 if __name__=='__main__': unittest.main()
