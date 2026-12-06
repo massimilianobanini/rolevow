@@ -5,14 +5,13 @@ import sys
 import unittest
 from pathlib import Path
 from copy import deepcopy
-from xml.etree import ElementTree as ET
+import json
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'modules/pee_v04d'))
 from pee import SceneCombat
-from pee.player_html import render
-from pee.fog_renderer import draw
-from pee.legacy import Dungeon, render_svg
+from pee.legacy import Dungeon
+from pee import CombatSession, Engine, PlayerEngine, AltitudeEngine
 
 class PEEParityTests(unittest.TestCase):
     def test_three_topologies_replay_secrecy_readonly(self):
@@ -32,10 +31,11 @@ class PEEParityTests(unittest.TestCase):
                 private.apply('obs2', 'observe_precise', authorized=True, id='A')
                 self.assertEqual(private.query('view', observer='A'), view)
                 before = deepcopy(view)
-                ET.fromstring(draw(view, {}))
-                html = render(view, {})
+                data = private.query('player_json', observer='A')
+                self.assertEqual(json.loads(data)['view'], before)
+                self.assertEqual(private.query('view',observer='A'),before)
+                self.assertNotIn('SECRET_SYNTHETIC', data)
                 self.assertEqual(view, before)
-                self.assertNotIn('SECRET_SYNTHETIC', html)
 
     def test_legacy_replay_visibility_and_mode(self):
         d = Dungeon(7)
@@ -47,8 +47,31 @@ class PEEParityTests(unittest.TestCase):
             d.apply('discover','discover',group='party',door=a['door'])
         self.assertNotIn(a['room'], [r['id'] for r in d.view('party')['rooms']])
         d.apply('grid','mode',mode='grid')
-        ET.fromstring(render_svg(d.view('party')))
+        self.assertNotIn(a['room'], [r['id'] for r in d.view('party')['rooms']])
         self.assertEqual(d.snapshot(), Dungeon.restore(d.snapshot()).snapshot())
         d.apply('discover2','discover',group='party',door=a['door'],authorized=True)
         d.apply('move','move',group='party',door=a['door'])
         self.assertEqual(d.view('party')['current'],a['room'])
+
+
+    def test_removed_graphics_queries_fail_closed(self):
+        scene=SceneCombat(kind='square',size=1.5,unit='m')
+        scene.apply('c','cell_set',authorized=True,at=[0,0,0],height_m=0)
+        scene.apply('a','actor_set',authorized=True,id='A',label='Explorer',at=[0,0,0],height_m=0)
+        scene.apply('o','observe_precise',authorized=True,id='A')
+        before=scene.snapshot()
+        session=CombatSession(before,master=True)
+        for query in ('map','player_map','player_html','effect_map','effects_map','threat_map'):
+            with self.subTest(query=query):
+                with self.assertRaises(ValueError):
+                    scene.query(query,observer='A')
+                with self.assertRaises(ValueError):
+                    session.player_output('A',query,master=True)
+                self.assertEqual(scene.snapshot(),before)
+        for cls in (Engine,PlayerEngine,AltitudeEngine):
+            instance=cls(7)
+            before=instance.snapshot()
+            for query in ('map','player_map','player_html'):
+                with self.assertRaises(ValueError):
+                    instance.query(query,group='party')
+                self.assertEqual(instance.snapshot(),before)

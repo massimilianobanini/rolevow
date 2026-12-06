@@ -10,7 +10,6 @@ sys.path.insert(0,str(ROOT/"modules/pee_v04d"))
 from pee import SceneCombat
 from pee.grid_profiles import neighbors,measure
 from pee.effect_shapes import Shape
-from pee.player_html import render
 from guarantee.manual_gate_v11 import decide_v11
 from guarantee.manual_gate import decide
 
@@ -86,7 +85,7 @@ class GeometryStress(unittest.TestCase):
         baseline=s.query("view",observer="A")
         s.apply("effect","effect_add",authorized=True,id="SECRET_EFFECT_ID",owner="A",label="SECRET_EFFECT_LABEL",effect={"shape":"sphere","origin_m":[1.5,1.5,1],"radius_m":2},duration_ticks=2,secret=True)
         self.assertEqual(s.query("view",observer="A"),baseline)
-        self.assertNotIn("SECRET_EFFECT",render(s.query("view",observer="A"),{}))
+        self.assertNotIn("SECRET_EFFECT",s.query("player_json",observer="A"))
         with self.assertRaises(ValueError):
             s.query("effect_state")
         before=s.snapshot()

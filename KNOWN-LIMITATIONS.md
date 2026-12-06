@@ -87,3 +87,6 @@ The RoleVow English programme is **ACTIVE since 19 November 2026 (Europe/Rome)**
 ## V0.5.1 consolidation scope
 
 All 33 quickstarts are available as experimental entry paths, not as evidence of full system emulation. [Catalog](CATALOGO-GDR.md), [support matrix](SYSTEM-SUPPORT.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md) govern actual modes. The optional PEE and integrity modules load only after gate and real need. Brancalonia's indexed original culture and the Master PDF remain partly or wholly Italian; no complete localization, rules fidelity or legal approval is asserted. The candidate 1.1 financial policy is not active. The actual published [terms](guarantee/TERMS.md) remain unchanged.
+
+## V0.6 candidate spatial scope
+The map rendering engine and viewer are intentionally excluded. Optional numerical geometry, known-view data and text descriptions remain. No automatic 3D, SVG, HTML or VTT map. Landing and ordinary functional interfaces are not gameplay maps.

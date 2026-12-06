@@ -200,7 +200,7 @@ Absolute response latency depends on the platform. The controllable target is to
 
 ## Optional V0.5 modules — post-gate only
 
-Do not preload the map engine, integrity journal, artifact protocol or tests to show any opening menu. After the first playable choice, keep maps, distances and spatial relationships textual. No graphical viewer, rendering or graphics-engine loading; do not offer graphic modes. Existing geometry code is legacy pending dependency audit; use textual authoritative state and verified active rules. Use `modules/INTEGRITA.md` only for relevant verifiable state, and `modules/EMP.md` only for a supported artifact-dependent system. Never claim capabilities that are not actually available. Ordinary narration needs none of these. Follow Core's single-authority contract.
+Do not preload the map engine, integrity journal, artifact protocol or tests to show any opening menu. After the first playable choice, keep maps, distances and spatial relationships textual. No graphical viewer, rendering or graphics-engine loading; do not offer graphic modes. Optional numerical geometry remains for material spatial needs only; rendering code is removed. Use textual authoritative state and verified active rules. Use `modules/INTEGRITA.md` only for relevant verifiable state, and `modules/EMP.md` only for a supported artifact-dependent system. Never claim capabilities that are not actually available. Ordinary narration needs none of these. Follow Core's single-authority contract.
 
 ## Contextual help and family overlay
 
