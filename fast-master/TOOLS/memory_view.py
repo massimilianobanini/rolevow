@@ -20,7 +20,7 @@ MAX_CHARS = 2_000_000
 def need(ok):
     if not ok:
         # Never echo an unreviewed private value.
-        raise Invalid('Proiezione o richiesta non valida')
+        raise Invalid('Invalid projection or request')
 
 
 def ident(x):
@@ -75,7 +75,7 @@ def visible(row, viewer=None, private_master=False):
 
 
 # RC9.4: lexical retrieval only. No hidden records, no fuzzy identity merges.
-STOPWORDS = frozenset('il lo la i gli le un uno una di del della dei delle da dal al alla ai alle con in nel nella su sul per che quello quella quelli quelle quel come si chiamava'.split())
+STOPWORDS = frozenset('il lo la i gli le un uno una di del della dei delle da dal al alla ai alle con in nel nella su sul per che quello quella quelli quelle quel come si chiamava the a an of from to at in on for that those this these what was were is are his her their name called'.split())
 MAX_QUERY_WORDS = 12
 
 
