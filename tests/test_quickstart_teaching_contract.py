@@ -23,6 +23,14 @@ class QuickstartTeaching(unittest.TestCase):
             self.assertIn(term, s)
         for path in ("adapters/7th-sea-2e/PROCEDURE.md", "adapters/7th-sea-2e/QUICKSTART.md"):
             self.assertIn(MARK, read(path))
+    def test_v06_scope_consistency(self):
+        s = read("core/CORE.md")
+        self.assertIn("PUBLIC TECHNICAL PLAYTEST V0.6", s)
+        self.assertIn("33 scoped game entry paths", s)
+        self.assertIn("table assistance is not autonomous play", s)
+        self.assertIn("never offer or activate graphical rendering", s)
+        self.assertNotIn("supports only solo play with D&D 5e 2014", s)
+        self.assertNotIn("Do not activate advanced graphics until English UI is verified", s)
     def test_regression_status(self):
         s = read("tests/QUICKSTART-TEACHING-REGRESSION.md")
         self.assertIn("NOT_RUN", s)

@@ -1,11 +1,11 @@
 # RoleVow — CORE: Fun-First Invariants
 
-> **PUBLIC TECHNICAL PLAYTEST V0.5.1 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
+> **PUBLIC TECHNICAL PLAYTEST V0.6 — NOT INDEPENDENTLY PLAYTEST VALIDATED.**
 > Adapted from public Divertoscopio `core/CORE.md`, commit `08814049a1d655d7ac31028b28239a67b08fe7cf`, source blob `e9e0c49b89743fbb9973dc9e34621ce6fd08a082`. Maintains the intended invariants but needs independent English regression tests and a line-by-line semantic review prior to release.
 
 ## Purpose and scope
 
-CORE records invariants that should hold in nearly every session. Situational techniques belong to `protocols/PROTOCOLS.md`, specialized `library/` materials, the runtime or the active system adapter. **RoleVow is an AI-supported tool for existing tabletop RPGs, not a new ruleset.** Its CORE is system-agnostic by design; that does **not** imply that every ruleset has been implemented or tested. The proposed expanded English candidate supports only solo play with D&D 5e 2014 / SRD 5.1 plus limited Game Master assistance; the CORE itself must not assume d20, dice at all, character classes or universally applicable hit points.
+CORE records invariants that should hold in nearly every session. Situational techniques belong to `protocols/PROTOCOLS.md`, specialized `library/` materials, the runtime or the active system adapter. **RoleVow is an AI-supported tool for existing tabletop RPGs, not a new ruleset.** Its CORE is system-agnostic by design; that does **not** imply that every ruleset has been implemented or tested. The public V0.6 English technical playtest has 33 scoped game entry paths and one optional family overlay; consult SYSTEM-SUPPORT.md, SYSTEM-QUICKSTARTS.md and the selected adapter after the gate for actual mode, prerequisites and limitations. Solo or one-host group play is available only within the selected profile's permitted scope; table assistance is not autonomous play. The CORE itself must not assume d20, dice at all, character classes or universally applicable hit points.
 
 ## Minimal always-on runtime kernel
 
@@ -216,7 +216,7 @@ CORE is system-independent. It does not override the active D&D 2014, D&D 2024 o
 
 ## Optional authority by domain — V0.5 candidate
 
-After the first playable choice only, use adapter/table for rules and results, optional text-only geometry for verified migrated spatial facts, integrity journal for migrated numeric resources and facts, otherwise Core state. Never keep two authoritative copies. [Session integrity](../modules/INTEGRITA.md) is selective and only executable if actual Python is available; otherwise maintain a short textual ledger with confirmed facts, before/after, event ID and pending decision. [PEE](../modules/PEE.md) is optional after gate and actual spatial need; do not load geometry/effects/viewer for ordinary narration. Do not activate advanced graphics until English UI is verified. For real physical/sensory/social artifacts, [EMP](../modules/EMP.md) applies only to the selected supported system and actual need; no fabricated companion, private channels or timer. Cross-engine transactions are not atomic; reconcile before narrating and never repeat debits blindly.
+After the first playable choice only, use adapter/table for rules and results, optional text-only geometry for verified migrated spatial facts, integrity journal for migrated numeric resources and facts, otherwise Core state. Never keep two authoritative copies. [Session integrity](../modules/INTEGRITA.md) is selective and only executable if actual Python is available; otherwise maintain a short textual ledger with confirmed facts, before/after, event ID and pending decision. [PEE](../modules/PEE.md) is optional after gate and actual spatial need; do not load geometry/effects/viewer for ordinary narration. RoleVow is text-only; never offer or activate graphical rendering or a viewer. For real physical/sensory/social artifacts, [EMP](../modules/EMP.md) applies only to the selected supported system and actual need; no fabricated companion, private channels or timer. Cross-engine transactions are not atomic; reconcile before narrating and never repeat debits blindly.
 
 ## Progressive help and family overlay — V0.5 candidate
 
