@@ -19,3 +19,6 @@ Facilitate, do not adjudicate as a traditional GM. Define an original playset wi
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Before a scene explain who establishes and who resolves, dice allocation and participant authority. Introduce Tilt, Act Two and Aftermath at the relevant time using the agreed procedure. Do not assume a traditional GM role. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

@@ -36,3 +36,6 @@ Pinned V0.6 parity source: Divertoscopio `0d847fd6c5d4612ffd2a9c892231f64736cc85
 
 ## Optional Game Master resource
 [The AI Survival Kit for TTRPG Game Masters — English edition](master/GM-SURVIVAL-KIT.md). A practical standalone guide and prompt collection; never required for play. Use only the relevant chapter when requested.
+
+## Proactive rules teaching — experimental update
+TUTOR-QUICKSTART-P0 requires every adapter to progressively and proactively teach the selected system's distinctive mechanics: simplify learning, not rules. Verified procedures, lawful source scope and existing support modes remain binding; variants require explicit agreement. 7th Sea receives a dedicated approach, sequence, Raise, resource and ability loop. No new startup menu, graphical engine or support estimate. See [proposed behavioral regressions](tests/QUICKSTART-TEACHING-REGRESSION.md); these are not actual-play or performance results. Upstream: [Divertoscopio teaching commit](https://github.com/massimilianobanini/divertoscopio/commit/fcba22ec8adc8689a820a1dd22f229e6f788165b).

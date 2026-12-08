@@ -19,3 +19,6 @@ Create original school, calendar, subjects, students, teachers and rivalries. Sh
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Explain stat dice, magic modifiers, intent and scope of magic, Adversity Tokens, Lucky Break and strengths only according to verified data. Flag spendable resources before rolling; do not import the Bikes Powered Character. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

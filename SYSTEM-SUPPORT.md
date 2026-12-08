@@ -99,3 +99,6 @@ Dungeonslayers 3.5 EN 2009 and Dungeonslayers 4 EN 2012 are separate NC-SA modul
 7th Sea uses second-edition Core, not 1e, 3e or Khitai. Load the extended PROCEDURE.md selectively after the gate for actual creation, Raise, sequence, duel, Wound, Story or ship questions; no full catalog or pre-gate reading.
 
 All 33 upstream game profiles now have English candidate entry paths; Family & Mixed Age is a separate overlay. The four final adapters are condensed operational ports, not a fully validated line-by-line translation. Brancalonia has English companions for all 66 indexed cultural sections; the original Italian and unindexed specialist sources remain available for selective interpretation. Use current mode and source scope; no new numerical support claim without release gates.
+
+## TUTOR-QUICKSTART-P0 — universal routing constraint
+Every registered profile, discovered system and Family & Mixed Age overlay uses the post-gate CORE teaching contract: know, apply and proactively teach verified distinctive mechanics before decisions and within relevant windows. Experience changes guidance, not the ruleset. The active adapter's hook is a trigger reminder, not a new rules source. Modes, rights, percentages and material prerequisites remain unchanged. Do not load other adapters.

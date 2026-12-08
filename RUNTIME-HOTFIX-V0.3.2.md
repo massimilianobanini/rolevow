@@ -92,3 +92,6 @@ F. **Release gate:** router draft + absent dependencies = **NO-GO**. Any full ca
 
 ## Selective narrative routing
 CORE Scene direction and emergent continuity integrates V0.4/H12; START-HERE is fallback if unavailable. CHASE and only active adapter/source on demand, never pre-gate or every turn. FAST LIVE narrative stays at BOOTSTRAP. No extra menu or graphical engine.
+
+## TUTOR-QUICKSTART-P0 — in-play check
+After the normal gate and loading only the active adapter, apply CORE and local adapter triggers. This is part of the game response before commitment, resolution and window expiry, not a new menu, extra reading or pre-play lesson. Do not leave verified distinctive rules dormant until reminded. Use START-HERE if CORE is missing. No change to FAST LIVE or legal scope.

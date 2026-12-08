@@ -21,3 +21,6 @@ Game names identify compatibility references; independent project, no implied af
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
 
 Original alternative, only by explicit selection: [Passion and Betrayal](../passione-e-tradimenti/ADAPTER.md). Never substitute silently.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. For the official game limit assistance to permitted facts/outcomes and table-verifiable procedures: clarify authority, triggers and relevant decisions without reproducing moves or playbooks. Passion and Betrayal is a separate original alternative, only by choice. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

@@ -1,5 +1,16 @@
 # 7th Sea — second-edition Core profile
 
+## TUTOR-QUICKSTART-P0 — mandatory 7th Sea 2e loop
+Apply the mandatory CORE contract. Before the first Risk, verify character sheet data and, for a duelist, actual school/maneuvers, Background/Quirk, Arcana (Virtue and Hubris), Advantages and starting Hero Points. Never assign abilities, bonuses or points retroactively. If full character prerequisites cannot be verified, explicitly agree an original reduced sheet or use assistance; never call that RAW.
+1. Before rolling, identify and explain at first use a single Risk, Action Sequence or Dramatic Sequence under the relevant procedure (not every jump is an Action Sequence). Ask how the Hero acts if the approach is missing; otherwise confirm it. For beginners suggest 2–3 relevant actual Trait + Skill alternatives with reasons and freedom to choose another. The player chooses intent and approach, not the GM.
+2. Establish the pool and verified bonuses (first use, Flair, Advantages, Wounds, Hero Points), perceivable stakes, Consequences and mitigation costs, Opportunities and expiry. Before rolling, flag any usable Hero Point expenditure or ability. No retroactive dice.
+3. After the roll and before spending, explain and offer applicable rerolls, partitions, sets of 15 and exploding dice according to Skill rank; keep dice disjoint. Show Raises and leftovers. If the GM buys unused dice, explicitly propose the purchase without waiting for the player to ask, explain the respective player and GM gains, and record one transaction per die actually purchased. No double use or invented balances; if none purchased, credit nothing.
+4. Before each expenditure/reaction flag available maneuvers and Advantages, costs and windows, and applicable costs for changing approach/using an untrained Skill. Update Raises, priority, Brute Squad Strength and remaining Consequences under PROCEDURE. Do not equate every action with one Raise neutralizing one guard; never invent D&D initiative or HP. Verify each technique's name, conditions, effect and limits before use.
+5. When an actual opportunity for Quirk, Hubris, Virtue or another Hero Point gain/spend arises, inform the player BEFORE the choice or expiry with verified condition, reward/cost and limits; never decide for the player. Keep Hero Points, Danger Pool, Arcana/Quirk uses, Wounds and expiry separate; record actual events only, not retroactively. Apply distinct Stories, Corruption, ship and crew procedures when relevant; warn before verifiable irreversible consequences.
+6. On closure state what happened, what remains, Raises spent/left and actual state; never recycle the pool into a new sequence. Do not manufacture tests just to teach.
+Consult [PROCEDURE.md](PROCEDURE.md) selectively for first resolution and relevant branches. Never defer fundamental rules until the player reminds you. Support scope, sources and licences remain unchanged.
+
+
 For alternative player entry, use [QUICKSTART.md](QUICKSTART.md) after gate only if preferences insufficient. Does not change rules or scope.
 
 Scoped original procedures and assistance with unverified rules; not reproduction or a complete RAW engine.

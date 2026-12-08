@@ -19,3 +19,6 @@ Assist the human facilitator; do not replace participants or generate official c
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English port from Divertoscopio public V0.5. Candidate table-assistance only; no independent English actual-play validation.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Before the appropriate phase, explain facilitator roles, authority, channels, silence, actual timer, privacy and limitations. During silent play do not interrupt with tutorials or impersonate participants; use permitted data only outside prohibited intervention windows. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

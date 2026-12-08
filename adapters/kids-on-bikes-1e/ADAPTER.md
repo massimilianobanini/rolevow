@@ -19,3 +19,6 @@ Build town and mystery together: fictional age, relationships, motivations, fear
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Explain stat dice, thresholds, applicable explosions, Adversity Tokens and authority over the Powered Character before decisions. Explain group assistance and owner consent. Do not import Brooms mechanics. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

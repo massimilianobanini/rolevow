@@ -47,3 +47,6 @@ Game names identify compatibility references; independent project, no implied af
 ## Module terms
 
 Consult [LICENSE-NOTICE.md](LICENSE-NOTICE.md) before distribution/reuse; general licence does not extend NC-SA rights. Apply verified procedures; for gaps use permitted sources or agreed ruling. English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Teach checks, check values, outcomes, talents, combat and resources under version 4; show relevant options before rolling without importing 3.5 rules. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

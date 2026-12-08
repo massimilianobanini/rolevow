@@ -19,3 +19,6 @@ Create crew and shared ship, roles, goals, components, section owners and resour
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Teach stat dice, resolution, adversity resources and ship/crew procedures when relevant and verified. Do not import abilities from other Kids-family profiles. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

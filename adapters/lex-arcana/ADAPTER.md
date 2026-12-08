@@ -19,3 +19,6 @@ If only Lex Arcana is named, ask whether Classic Quickstarter (polyhedral dice p
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. After explicit Classic or V selection, teach Peritia, dice allocation and difficulty or d20 and bonuses respectively; Fate, degrees, tempus, defenses and spells only under the active version and source. Never mix procedures. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

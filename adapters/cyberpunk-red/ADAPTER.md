@@ -19,3 +19,6 @@ Free table aid; not complete rulebook. Lock RED, not 2020. Preserve sheet, STAT,
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. In table assistance distinguish Skill Checks, initiative, Luck, attacks, ROF, cover, ablation, Humanity and NET before relevant choices; use verified table data and never claim complete adjudication. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

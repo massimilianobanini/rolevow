@@ -21,3 +21,6 @@ Game names identify compatibility references; independent project, no implied af
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
 
 Original alternative, only by explicit selection: [Pulp Adventure with Exploding Dice](../avventura-pulp-esplosiva/ADAPTER.md). Never substitute silently.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Respect the specific prohibition on processing Pinnacle publications. For official SWADE do not promise RAW teaching, explain unauthorized rules or request manuals; assist the table only with permitted data/outcomes. Autonomous teaching of the original alternative requires explicit selection and must not be called SWADE. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

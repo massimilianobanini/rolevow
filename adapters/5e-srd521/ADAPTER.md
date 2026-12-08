@@ -734,3 +734,6 @@ Independent play sessions are still needed to evaluate:
 If a rule cannot be verified, use an accessible official source or explicitly declare a provisional ruling. Do not present this adapter as fully validated.
 ## Pursuits — 2024 / SRD 5.2.1 on demand
 Use [CHASE](../../protocols/CHASE.md), 2024 section. Preserve 2024 actions/movement/conditions/resources/rolls; no 2014 threshold/effect import. Optional DMG 2024 procedure only if adopted, verify permitted source and 30 April 2025 errata. One current total with provenance, reconcile special and ordinary recovery without double subtraction. Not automatically SRD; otherwise GM outcome/agreed non-RAW ruling. No proprietary tables or preload.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Teach actions, reactions, conditions, abilities, Heroic Inspiration, surprise, Hide, unarmed strikes, concentration, slots, rests and relevant options under SRD 5.2.1; never import 2014 rules. Explain differences only when relevant; verify prerequisites before choice. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

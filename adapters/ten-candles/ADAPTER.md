@@ -19,3 +19,6 @@ Before starting state that this is tragic horror: final survival is not the prom
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 English port from Divertoscopio public V0.5. Candidate table-assistance only; no independent English actual-play validation.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Before each relevant phase explain resolution, authority, actual candles, conditions and consequences according to the table; flag personal choices and triggers only when available. Never pretend to observe candles, timers, participants or outcomes; preserve the tragic premise. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

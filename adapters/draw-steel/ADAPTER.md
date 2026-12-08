@@ -21,3 +21,6 @@ Game names identify compatibility references; independent project, no implied af
 English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
 
 Original alternative, only by explicit selection: [Heroic Tactics](../tattica-eroica/ADAPTER.md). Never substitute silently.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. In assistance, flag verified heroic resources, activations, distances, conditions and deadlines before choices without generating unauthorized catalogs or procedures. Heroic Tactics is a separate original alternative, only by choice. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

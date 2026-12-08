@@ -90,3 +90,6 @@ All 33 quickstarts are available as experimental entry paths, not as evidence of
 
 ## V0.6 candidate spatial scope
 The map rendering engine and viewer are intentionally excluded. Optional numerical geometry, known-view data and text descriptions remain. No automatic 3D, SVG, HTML or VTT map. Landing and ordinary functional interfaces are not gameplay maps.
+
+## Proactive rules teaching — validation open
+TUTOR-QUICKSTART-P0 and local adapter hooks are experimental instructions, not an executable rules engine or proof of RAW fidelity. The upstream 7th Sea playtest exposed omissions of approaches, sequence types, resources and abilities; documentation fixes do not prove consistent model behavior. Run independent English sessions using the regression cases, measure latency and correction burden. No expansion of support, rights or percentages.

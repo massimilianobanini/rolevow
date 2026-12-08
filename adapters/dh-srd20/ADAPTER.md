@@ -160,3 +160,6 @@ Do not ask for system selection again when the user already supplied it. Do not 
 ## Notice
 
 Daggerheart™ is a trademark of Critical Role, LLC. This is independent, unofficial compatibility material. It is not affiliated with, sponsored by, or endorsed by Critical Role or Darrington Press. See `../../THIRD-PARTY-NOTICES.md` for applicable third-party notices.
+
+## TUTOR-QUICKSTART-P0 — distinctive mechanics
+Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Teach Hope/Fear, Action Rolls, Reaction Rolls, Spotlight, Group Actions, Tag Team, Hope spending, Stress and actual abilities before their windows expire; follow SRD 2.0 exactly without importing D&D turns. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.

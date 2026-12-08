@@ -1,5 +1,9 @@
 # Quickstart — 7th Sea / second-edition Core
 
+## TUTOR-QUICKSTART-P0 — first useful moment, not a new screen
+After preferences, follow ADAPTER's mandatory loop. Before resolution, a beginner gets the relevant sheet, sequence type, approach, costs and opportunities; before their windows close, teach rerolls, purchase of leftover dice, Hero Points, Advantages, Quirk, Virtue, Hubris and actually possessed maneuvers. Do not wait for questions. Missing prerequisites remain missing: no invented official sheet or simplified rule without explicit agreement. No extra menus.
+
+
 Only after gate, use [SYSTEM-QUICKSTARTS](../../SYSTEM-QUICKSTARTS.md). Does not replace ADAPTER.md or extend its licence/procedures.
 
 **Swashbuckling, intrigue and maritime adventure.** Mode: scoped play or assistance according to actual available rules and data.

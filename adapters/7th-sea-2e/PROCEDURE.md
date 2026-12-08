@@ -1,5 +1,9 @@
 # Extended functional procedures — 7th Sea 2e
 
+## TUTOR-QUICKSTART-P0 — resolution checkpoint
+The ADAPTER loop is mandatory, not optional deeper reading. Before dice verify resolution type and sheet, declared approach, Consequences/costs/Opportunities, pool and spendable resources; after the roll check rerolls, disjoint grouping and leftover purchases BEFORE spending. Before every choice verify approach changes, priority, Brutes, maneuver windows and relevant Quirk/Hubris/Virtue/Advantages. Teach these on first use without inventing results or bonuses. Low risk does not change procedures. For missing creation/catalog details use only permitted data; never improvise a RAW sheet, and agree any variant explicitly. Do not assume historical Quickstart Virtue/Hubris combinations, translated names, availability or limits apply to Core 2e. Verify against authorized sources. Record balances and uses exactly once, no retroactive bonuses.
+
+
 Historical candidate contract recovered from Divertoscopio public V0.5. Use only verified relevant procedures; limits and flow in ADAPTER.md take precedence. Not an ability catalog or RAW certification; uncertain details require lawful verification.
 
 # Unofficial experimental adapter for 7th Sea — second edition
