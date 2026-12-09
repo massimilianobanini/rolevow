@@ -62,3 +62,5 @@ The name "7th Sea" alone does not create a hero or authorize a scene. Character 
 
 ## TUTOR-QUICKSTART-P0 — all profiles
 After configuration and the gate, start play using the selected adapter's actual mechanics, not simplified rules. Apply CORE and only the active ADAPTER teaching triggers. Briefly explain each distinctive procedure before its first use; flag applicable resource and ability opportunities before they expire, even if unasked. Establish relevant sheet and resources first. No additional mandatory questions. Disclose material rules gaps and agree any alternative explicitly. Assisted/physical/alternative modes do not automatically become autonomous PLAY.
+
+Apply CORE **ONBOARDING-RUNTIME-P0** only after the gate: confirmed sheet and source, pause before a decision window closes, actual randomness, expenditures and consequences applied once, no repeated technical commentary. No additional onboarding screen; the existing support matrix, edition and mode remain authoritative.

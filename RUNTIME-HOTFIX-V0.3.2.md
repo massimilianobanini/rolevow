@@ -95,3 +95,5 @@ CORE Scene direction and emergent continuity integrates V0.4/H12; START-HERE is 
 
 ## TUTOR-QUICKSTART-P0 — in-play check
 After the normal gate and loading only the active adapter, apply CORE and local adapter triggers. This is part of the game response before commitment, resolution and window expiry, not a new menu, extra reading or pre-play lesson. Do not leave verified distinctive rules dormant until reminded. Use START-HERE if CORE is missing. No change to FAST LIVE or legal scope.
+
+Apply CORE **ONBOARDING-RUNTIME-P0** during the normal in-play check; START-HERE is the fallback if CORE is missing. Do not load additional files merely to show a menu. Real randomness, pause before window expiry, one-time support information and concise text-only results are mandatory within the existing consent and support boundaries.

@@ -30,3 +30,6 @@ Swashbuckling Hero chooses intent and approach: identify Trait, Skill and actual
 Game names identify compatibility references; independent project, no implied affiliation or approval. Original material follows general licence except local notices. No rights granted over third-party books, settings, marks or other materials.
 
 For creation, sequences, duels, Wounds, Stories and navigation consult [PROCEDURE.md](PROCEDURE.md) selectively within its contract. English candidate from Divertoscopio public V0.5; independent actual-play validation pending.
+
+## ONBOARDING-RUNTIME-P0 — tutor execution check
+The existing TUTOR-QUICKSTART-P0 loop is authoritative; do not replace it with a second procedure. Before first sequence verify sheet, approach, scene type and Hero Points; after rolling and before closure actually check leftovers/purchase, eligible partition/reroll options, maneuvers and approach-change costs. If applicable Hero Points, Quirk, Hubris, Virtue or Advantages are available, remind before the window closes, not after a player asks. No illegal expenditure/purchase, no Hero Point credit for unpurchased dice. No new menu or technical generator commentary in ordinary play; preserve balances and pending choices.
