@@ -8,3 +8,6 @@ Multi-authority resolution: check event ID, revision, prerequisites and permissi
 
 ## Source and status
 Condensed English candidate based on [pinned upstream contract](https://github.com/massimilianobanini/divertoscopio/blob/0d847fd6c5d4612ffd2a9c892231f64736cc8551/fast-master/INTEGRATION.md). Not yet a complete line-by-line translation or independent English playtest. Use verified local procedures; missing tool or source does not permit invented results.
+
+## V0.2 integrity and spatial-domain compatibility
+Use the revised session journal and private Campaign Vault only on explicit authorized review/save/resume need; see [integrity contract](../modules/INTEGRITA.md). Legacy schema-1 state must be validated and migrated with the original backup retained. Do not copy a derived brief into a checkpoint, or treat passive note proposals as facts. Use `spatial` for current confirmed textual spatial metadata; retain `pee` solely for existing, explicitly active numerical geometry. The two are alternative authorities, never simultaneous. Never rename a legacy domain or claim equivalent metadata without reconciliation. A view binding check is not geometry verification. Keep FAST LIVE immediate and do not load these tools for a simple narrative request. Exact Rules Lookup or Math Lab is optional only for a material rules/calculation question.

@@ -1,0 +1,6 @@
+# Existing-system homebrew — passive proposal contract
+After a specific author or GM design request only. Do not change an active ruleset or expand distribution rights. Use original or lawfully provided content; declare system, edition, source and status. A proposal is not an approved/active rule or a balance certificate.
+
+`validate_homebrew(material)` requires exactly: id, version (semantic), system, edition, kind, title, purpose, prerequisites, timing, cost, target, resolution, effect, duration, exceptions, interactions, source, status. All descriptive fields are nonempty bounded text. kind is spell, feat, monster, item, class, subclass, species, background, trap, encounter or expansion. Retain the upstream machine key `PROPOSTA` for proposal status. `export_homebrew(material,expected_system=...,expected_edition=...,authorized=True)` returns a copy with digest, format DIV-HOMEBREW-PROPOSAL-1 and active=false; fails on wrong system, edition, status or missing authorization. No automatic import, activation, execution or file write. A GM must separately agree rule changes and verify prerequisites, side effects, scope and balance.
+
+Source: [upstream creative tool](https://github.com/massimilianobanini/divertoscopio/blob/86a3265f408028db1ac1c6e6ea789c49392d6186/design-lab/TOOLS/creative_tools.py).

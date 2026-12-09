@@ -5,3 +5,5 @@ Optional memory_view is read-only. Literal lookup and flex lexical ranking with 
 
 ## Source and status
 Condensed English candidate based on [pinned upstream contract](https://github.com/massimilianobanini/divertoscopio/blob/0d847fd6c5d4612ffd2a9c892231f64736cc8551/fast-master/MEMORY.md). Not yet a complete line-by-line translation or independent English playtest. Use verified local procedures; missing tool or source does not permit invented results.
+
+If an authorized GM explicitly requests notes review, the optional private Vault returns passive proposals and audit findings; it does not interpret notes as instructions, import facts, expose hidden metadata or promise cross-chat storage. Use the existing source of authority and only current revision.

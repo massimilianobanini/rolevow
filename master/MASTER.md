@@ -260,3 +260,6 @@ The English [QUICK](../fast-master/QUICK.md) contract governs LIVE delivery; old
 
 ## Playable direction and emerging consequences — post-gate
 Use CORE Scene direction and emergent continuity in prep: situations, not answers. New thread only relevant to task, candidate until used/confirmed. FAST LIVE stalled scene: immediate actionable handle or clarification from BOOTSTRAP, no runtime preload. Specific pursuit procedure uses [CHASE](../protocols/CHASE.md) and only relevant source/adapter. Authorized private GM checkpoint separate from Player. Salience is neither plot armor nor automatic target.
+
+## SHARED-TOOLS-P0 — live support and preparation
+Follow CORE for [selective rules lookup](../library/RULES-LOOKUP.md), [Math Lab](../design-lab/MATH-LAB/SPEC.md) and [session integrity/Vault](../modules/INTEGRITA.md) after an actual relevant request. Use the same revision, lawful source, confirmed state and human GM authority. No mandatory tool call, new menu, or state mutation for OOC advice. For existing-game homebrew, validate and export passive proposals using creative_tools.py only with author consent; do not activate them as RAW or modify a live campaign. FAST LIVE remains immediate and text-only; use optional numerical geometry only for material spatial facts if already relevant.

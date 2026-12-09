@@ -14,3 +14,6 @@ Revised owner decisions recorded 6 December 2026. See [gross budget decision](BU
 ## Complaints form
 
 Separate English reporting form deployed and tested on 3 December 2026: the operator's test submission was recorded at 12:47:09 Europe/Rome and the Apps Script notification arrived at 12:47:10. Drive metadata confirms public reader access to the form and private response spreadsheet. This proves the reporting path, not the monetary guarantee backend. Anonymous signed-out access was not independently exercised. The public respondent link is staged in the candidate; no private URLs or response contents are published.
+
+## Current scope clarification — 9 December 2026
+The prospective all-participant draft is not authorized by the current live host-only contract. RV-TERMS-1.0 remains active; do not use the historical non-host candidate tests to qualify live claims. A later policy change requires explicit owner approval, revised prospective terms/form, private ledger reconciliation and operational validation. Existing €20 monthly gross, €100 lifetime gross, €1 net, cross-brand one-payment and manual-review terms remain unchanged. No backend, payment or obligation was changed by the technical parity update.

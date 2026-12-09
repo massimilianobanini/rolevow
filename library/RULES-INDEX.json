@@ -1,0 +1,387 @@
+{
+  "format": "RV-RULES-INDEX-1",
+  "authority": "SYSTEM-SUPPORT.md; parity/PROFILE-REGISTRY.json for local entry routing",
+  "scope": "Local adapter heading lookup only; Git blob pins shared with adapter audit. Upstream metadata not external source validation or licence grant.",
+  "source_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
+  "profiles": [
+    {
+      "id": "dnd_2014",
+      "edition": "D&D 2014 / SRD 5.1",
+      "mode": "SRD",
+      "entry_mode": "play",
+      "path": "adapters/5e-srd51/ADAPTER.md",
+      "git_blob": "d8ced9fce4dd7cb2b49783aa47d76058559cd2d3",
+      "source_metadata": {
+        "source": "https://dnd.wizards.com/resources/systems-reference-document",
+        "version": "SRD 5.1",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+      },
+      "notice": "THIRD-PARTY-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "dnd_2024",
+      "edition": "D&D 2024 / SRD 5.2.1",
+      "mode": "SRD",
+      "entry_mode": "play",
+      "path": "adapters/5e-srd521/ADAPTER.md",
+      "git_blob": "8ba356f1da6b706ddfc0f2af3aa1ad25f60357d8",
+      "source_metadata": {
+        "source": "https://www.dndbeyond.com/srd",
+        "version": "SRD 5.2.1",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
+      },
+      "notice": "THIRD-PARTY-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "daggerheart_srd20",
+      "edition": "Daggerheart / SRD 2.0",
+      "mode": "LEGACY",
+      "entry_mode": "play",
+      "path": "adapters/dh-srd20/ADAPTER.md",
+      "git_blob": "ec247e79ebabbc1a0d86029e101c374cc8e721cd",
+      "source_metadata": {
+        "source": "https://www.daggerheart.com/srd/",
+        "version": "SRD 2.0",
+        "license": "DPCGL 2.0",
+        "license_url": "https://darringtonpress.com/license/",
+        "errata": "https://www.daggerheart.com/downloads/"
+      },
+      "notice": "THIRD-PARTY-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "blades-in-the-dark",
+      "edition": "Blades in the Dark / 2017 base / SRD",
+      "mode": "SRD",
+      "entry_mode": "play",
+      "path": "adapters/blades-in-the-dark/ADAPTER.md",
+      "git_blob": "a68373fac41de49c753b3e60cc49383f036afd25",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "mork-borg",
+      "edition": "MÖRK BORG / English 2019 core, classless",
+      "mode": "COMPATIBILITA",
+      "entry_mode": "play",
+      "path": "adapters/mork-borg/ADAPTER.md",
+      "git_blob": "4d1c48b13c7ae7a8a18ece1f127aced6ab0de1c0",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "mausritter",
+      "edition": "Mausritter / SRD / base",
+      "mode": "SRD",
+      "entry_mode": "play",
+      "path": "adapters/mausritter/ADAPTER.md",
+      "git_blob": "d6e0ad7cd9975cb17e559c87dcdc86a06a1dfaf2",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "dungeonslayers-35",
+      "edition": "Dungeonslayers 3.5 / EN 2009, local NC-SA",
+      "mode": "NC_SA",
+      "entry_mode": "play",
+      "path": "adapters/dungeonslayers-35/ADAPTER.md",
+      "git_blob": "c3c089e78a4cc78588fc0228b51b9eef179b9cbb",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "dungeonslayers-4",
+      "edition": "Dungeonslayers 4 / EN 2012, local NC-SA",
+      "mode": "NC_SA",
+      "entry_mode": "play",
+      "path": "adapters/dungeonslayers-4/ADAPTER.md",
+      "git_blob": "9116229b266ac3047d6d90f5581762baf0aeae83",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "not-the-end",
+      "edition": "Not the End / Original Italian / HexSys, local NC-SA",
+      "mode": "NC_SA",
+      "entry_mode": "play",
+      "path": "adapters/not-the-end/ADAPTER.md",
+      "git_blob": "e577d4e65a550fc528458e19508375cf918a2e06",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "brancalonia-5e2014",
+      "edition": "Brancalonia / D&D 2014 overlay",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/brancalonia-5e2014/ADAPTER.md",
+      "git_blob": "da29e74cee37890b5761d344f81f39e1caaf9044",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "four-against-darkness",
+      "edition": "Four Against Darkness / Classic rev4",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/four-against-darkness/ADAPTER.md",
+      "git_blob": "dc5d9661106bc983712b52843a77fbd6c5c61ac6",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "dread-tower",
+      "edition": "Dread / 2005 / physical tower",
+      "mode": "ASSISTITO_FISICO",
+      "entry_mode": "assist",
+      "path": "adapters/dread-tower/ADAPTER.md",
+      "git_blob": "bc4ab431a60baf0198577e0cfe1ac6a081999bce",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "ten-candles",
+      "edition": "Ten Candles / 1e 2015",
+      "mode": "ASSISTITO_FISICO",
+      "entry_mode": "assist",
+      "path": "adapters/ten-candles/ADAPTER.md",
+      "git_blob": "a9b2fe04f918dd6d32c85e7b3a09338b1b5e3f59",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "sine-requie",
+      "edition": "Sine Requie / Anno XIII Gold 2011",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/sine-requie/ADAPTER.md",
+      "git_blob": "e69d040fad61867faa7362c6a0e783ec24969a2c",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "lex-arcana",
+      "edition": "Lex Arcana / Classic or V Quickstarter (explicit choice)",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/lex-arcana/ADAPTER.md",
+      "git_blob": "e5e878b57aa4168d9a12ad45d3d5f37a028b16c5",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "l5r-5e-2018",
+      "edition": "Legend of the Five Rings / FFG 5e 2018",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/l5r-5e-2018/ADAPTER.md",
+      "git_blob": "1a3246b966b830e552b5b1fff4c7c58d40dc6be9",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "fiasco-classic",
+      "edition": "Fiasco Classic / Classic dice edition",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "path": "adapters/fiasco-classic/ADAPTER.md",
+      "git_blob": "ecb02218cb347ffc7224c79f10e70eedeb0bce24",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "kids-on-bikes-1e",
+      "edition": "Kids on Bikes / Deluxe 2018 / 1e",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/kids-on-bikes-1e/ADAPTER.md",
+      "git_blob": "057e105294967abf1831db842c1b9a15709abf1d",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "kids-on-brooms-2020",
+      "edition": "Kids on Brooms / 2020",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/kids-on-brooms-2020/ADAPTER.md",
+      "git_blob": "acd59c7570b9fa54e7ee9cd354dab17f3118d512",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "teens-in-space-2019",
+      "edition": "Teens in Space / 2019",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/teens-in-space-2019/ADAPTER.md",
+      "git_blob": "d9381e44cd4f1781271b09e7b8351fff334e4f2e",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "alice-is-missing-2020",
+      "edition": "Alice Is Missing / 2020 base",
+      "mode": "FACILITATORE",
+      "entry_mode": "assist",
+      "path": "adapters/alice-is-missing-2020/ADAPTER.md",
+      "git_blob": "1d222782e51403edf6d22d3a36373d0671a2ffc4",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "symbaroum-original",
+      "edition": "Symbaroum / Original core 1.1.0",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/symbaroum-original/ADAPTER.md",
+      "git_blob": "98d782bad396e6cd06db82abfe0b96947df052ec",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "numenera",
+      "edition": "Numenera / Discovery & Destiny 2018",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/numenera/ADAPTER.md",
+      "git_blob": "61fd441d836acd9ef07793747e6bd71791f11147",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "yellow-king-rpg",
+      "edition": "The Yellow King / QuickShock GUMSHOE SRD v3",
+      "mode": "SRD",
+      "entry_mode": "play",
+      "path": "adapters/yellow-king-rpg/ADAPTER.md",
+      "git_blob": "01feffd3914eb761b3d10216a2d3f91a73c3489f",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "7th-sea-2e",
+      "edition": "7th Sea / 2e Core",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/7th-sea-2e/ADAPTER.md",
+      "git_blob": "c6346c9d79c3d30e3f5b5f2eb989e46ed27fb6c4",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "call-of-cthulhu-7e",
+      "edition": "Call of Cthulhu / 7th edition",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "conditional",
+      "path": "adapters/call-of-cthulhu-7e/ADAPTER.md",
+      "git_blob": "64e8065c8cdae06399c7432038ef877cf450fbc5",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "cyberpunk-red",
+      "edition": "Cyberpunk RED / RED core and errata",
+      "mode": "AUSILIO_ASSISTITO",
+      "entry_mode": "assist",
+      "path": "adapters/cyberpunk-red/ADAPTER.md",
+      "git_blob": "46da8f4d7219aa6c1558bfccb2ebb39aa6f49d21",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "draw-steel",
+      "edition": "Draw Steel / 2025",
+      "mode": "SCELTA_ALTERNATIVA",
+      "entry_mode": "assist",
+      "path": "adapters/draw-steel/ADAPTER.md",
+      "git_blob": "c945fc336d187169e7113afa1095a1aca83d015c",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "swade",
+      "edition": "Savage Worlds / Adventure Edition",
+      "mode": "SCELTA_ALTERNATIVA",
+      "entry_mode": "assist",
+      "path": "adapters/swade/ADAPTER.md",
+      "git_blob": "ab5177afe6c894f84f41460d06609c138bb46981",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "pasion-de-las-pasiones-quickstart",
+      "edition": "Pasión de las Pasiones / Quickstart",
+      "mode": "SCELTA_ALTERNATIVA",
+      "entry_mode": "assist",
+      "path": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md",
+      "git_blob": "6b0b5e29de4a2f39582efa0f63ec990cf9323cb4",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "tattica-eroica",
+      "edition": "Heroic Tactics / Original",
+      "mode": "ORIGINALE",
+      "entry_mode": "play",
+      "path": "adapters/tattica-eroica/ADAPTER.md",
+      "git_blob": "d811912e8e5bce7f306fd93c0618ae37d6459aff",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "avventura-pulp-esplosiva",
+      "edition": "Pulp Adventure with Exploding Dice / Original",
+      "mode": "ORIGINALE",
+      "entry_mode": "play",
+      "path": "adapters/avventura-pulp-esplosiva/ADAPTER.md",
+      "git_blob": "0d562d20e6710408c8f34434ba967bc99a3c7d42",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    },
+    {
+      "id": "passione-e-tradimenti",
+      "edition": "Passion and Betrayal / Original",
+      "mode": "ORIGINALE",
+      "entry_mode": "play",
+      "path": "adapters/passione-e-tradimenti/ADAPTER.md",
+      "git_blob": "f373110de1f005778e4bc31483f193f61b945301",
+      "source_metadata": null,
+      "notice": "ADAPTER-NOTICES.md",
+      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+    }
+  ]
+}

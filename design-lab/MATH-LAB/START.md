@@ -14,3 +14,5 @@ Generic request: "What do you want to understand? For example, how difficult a c
 Example 2d6, success ≥8 without modifier: about 42/100; threshold 7 gives about 58/100. Lower threshold reduces failures but may reduce tension; try both in same scene? No automatic patch or unsolicited formula.
 
 Limitations: no direct enjoyment measurement, proof of class fairness or dominant strategy in complex game. Only declared model. Simulation not human playtest. Rolls alone don't describe session. Fair independent dice assumed where relevant; dependence needs explicit conditional probabilities. Resource gain in repeatable modeled sequence is signal to verify, not full-game exploit proof.
+
+For exact heterogeneous pools, keep, capped rerolls/explosions, mutually exclusive mixtures, multi-action policies, correlations and sensitivity, use the shared SPEC and actual utility when relevant. Numeric CSV output is optional; no file is written implicitly. Quantitative OOC requests from Player/GM do not require entering Design Lab or changing campaign state.

@@ -4,3 +4,5 @@ Contradictory NPC name: distinguish typo, alias, testimony and real change; corr
 
 ## Source and status
 Condensed English candidate based on [pinned upstream contract](https://github.com/massimilianobanini/divertoscopio/blob/0d847fd6c5d4612ffd2a9c892231f64736cc8551/fast-master/RECOVERY.md). Not yet a complete line-by-line translation or independent English playtest. Use verified local procedures; missing tool or source does not permit invented results.
+
+For an explicitly requested private checkpoint review use Campaign Vault only if execution and authorization are real; preserve original snapshot, review dependencies and applicable schema before any new correction event. A Vault audit or preview does not authorize a rollback, mutate state, establish factual truth or grant access.

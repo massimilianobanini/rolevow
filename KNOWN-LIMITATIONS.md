@@ -93,3 +93,5 @@ The map rendering engine and viewer are intentionally excluded. Optional numeric
 
 ## Proactive rules teaching — validation open
 TUTOR-QUICKSTART-P0 and local adapter hooks are experimental instructions, not an executable rules engine or proof of RAW fidelity. The upstream 7th Sea playtest exposed omissions of approaches, sequence types, resources and abilities; documentation fixes do not prove consistent model behavior. Run independent English sessions using the regression cases, measure latency and correction burden. No expansion of support, rights or percentages.
+
+The updated optional V0.2 integrity journal, Campaign Vault, Rules Lookup and advanced Math Lab are synthetic-tested utilities, not a rules engine, reliable cross-chat memory, third-party legal clearance or English actual-play certification. Independent narrative/pursuit and onboarding scenarios remain NOT_RUN until executed in separate English chats. RoleVow retains optional numerical geometry for legacy compatibility only; no graphical rendering or viewer.

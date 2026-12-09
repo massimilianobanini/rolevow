@@ -22,3 +22,5 @@ Catalog is original English example content, not official source. Stable IDs/fil
 
 ### 1.0.1 validation contract
 `draw_encounter` uses one representative per normalized Flash text within the selected scene. If an excluded candidate still exists in the supplied pool, exclude equivalent normalized text in that scene too. Preserve IDs and history; this is lexical, not semantic deduplication. Duplicate JSON object keys and unavailable/invalid catalogs are rejected; currency strings reject newline, tab and Unicode line/paragraph separators. No game outcome is committed.
+
+`resume_gate` accepts `spatial` for verified textual spatial metadata or `pee` for legacy optional numerical geometry, never both in the same authority set. A changed or missing binding requires review; never automatically rename or advance. `map_gate` compares declared view metadata only. For actual authorized state updates use the separate session integrity module, not these read-only helpers.

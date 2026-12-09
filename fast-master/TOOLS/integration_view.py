@@ -83,7 +83,7 @@ def map_gate(view, expected, *, private_master=False):
             'mismatch':mismatch,'geometry_verified':False,'action_authorized':False,'committed':False}
 
 
-DOMAINS={'core','adapter','integrita','pee','rulings','memory'}
+DOMAINS={'core','adapter','integrita','spatial','pee','rulings','memory'}
 META=('campaign','session','system','edition','profile','runtime')
 
 
@@ -99,12 +99,15 @@ def resume_gate(saved, expected, required, *, private_master=False):
         for k in META: ident(d[k])
         need(d['pending'] is None or type(d['pending']) is bool)
         ds=d['domains'];need(type(ds) is dict and set(ds)<=DOMAINS)
+        # Textual spatial state and retained legacy numerical geometry are alternatives.
+        need(not {'spatial','pee'} <= set(ds))
         for val in ds.values():
             need(type(val) is dict and set(val)=={'authority','revision'})
             ident(val['authority']);ident(val['revision'])
     need(type(required) is list and len(required)<=len(DOMAINS))
     need(all(type(k) is str and k in DOMAINS for k in required))
     need(len(set(required))==len(required) and 'core' in required)
+    need(not {'spatial','pee'} <= set(required))
     missing=[k for k in required if k not in saved['domains'] or k not in expected['domains']]
     mismatch=[k for k in META if saved[k]!=expected[k]]
     mismatch += [k for k in required if k not in missing and saved['domains'][k]!=expected['domains'][k]]

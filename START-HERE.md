@@ -192,3 +192,5 @@ If CORE is unavailable, preserve system, edition and mode. Never simplify rules 
 
 ### ONBOARDING-RUNTIME-P0 — fallback only
 If CORE is unavailable, apply the same post-gate essentials: fix usable sheet, source, stakes and costs before the first risk; pause before any applicable reaction/spending window expires and preserve its pending choice. Never invent delegated dice/card/token outcomes or a symbol distribution; require an actual tool or real table outcome, or an explicitly agreed nonrandom alternative within permitted scope. Show useful results, not repeated technical notes; persist the once-per-session support notice. Disclose new material limitations before resolution. No new menu, graphical controls or change in support scope.
+
+If relevant after the gate, route material rules lookup, quantitative OOC/homebrew and private state recovery to CORE SHARED-TOOLS-P0. These optional utilities are not startup prerequisites, independent rule authorities, or automatic state changes; if unavailable use verified text and the existing permitted fallback.

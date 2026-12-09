@@ -127,12 +127,216 @@ def resource_path(initial,delta,steps,cap=None):
         values.append(min(cap,v) if cap is not None else v)
     return {'values':values,'blocked_at':blocked,'positive_repeatable_delta':delta>0 and cap is None,'assumption':'azione ripetibile, delta costante, nessun altro costo; non prova un abuso nel gioco reale'}
 
+# Extended exact distributions: bounded work, no eval or implicit system rules.
+def compose_pool(groups, bonus=0):
+    if not isinstance(groups,list) or not 1<=len(groups)<=16: raise Invalid('1 to 16 groups required')
+    integer(bonus,-10000,10000)
+    result={0:Fraction(1)}; work=0
+    for g in groups:
+        if not isinstance(g,dict) or not {'n','sides'}<=set(g)<={'n','sides','keep','direction','reroll_below','explode_limit'}: raise Invalid('Invalid dice group')
+        n=integer(g['n'],1,30); sides=integer(g['sides'],2,100)
+        if 'keep' in g or 'direction' in g:
+            if 'reroll_below' in g or 'explode_limit' in g: raise Invalid('Keep combined with transformations is unsupported')
+            k=integer(g.get('keep',n),1,n); direction=g.get('direction','high')
+            if direction not in ('high','low'): raise Invalid('Invalid keep direction')
+            # DP by counts of each face; select exactly k, binomial placements.
+            if k==n: part=dice(n,sides)
+            elif k==1: part=dice(n,sides,mode='max' if direction=='high' else 'min')
+            else:
+                state={(0,0,0):1}
+                faces=range(sides,0,-1) if direction=='high' else range(1,sides+1)
+                for face in faces:
+                    nxt=defaultdict(int)
+                    for (used,kept,total),w in state.items():
+                        for c in range(n-used+1):
+                            work+=1
+                            if work>500000: raise Invalid('Exact-computation budget exceeded')
+                            take=min(c,k-kept)
+                            nxt[(used+c,kept+take,total+face*take)]+=w*math.comb(n-used,c)
+                    state=nxt
+                part={total:Fraction(w,sides**n) for (used,kept,total),w in state.items() if used==n and kept==k}
+        else:
+            # Single reroll below threshold, then keep second. Explosions capped by explicit extra-roll count.
+            threshold=integer(g.get('reroll_below',1),1,sides+1)
+            limit=integer(g.get('explode_limit',0),0,8)
+            if threshold>1 and limit: raise Invalid('Reroll/explosion combination unsupported')
+            one={x:Fraction(1,sides) for x in range(1,sides+1)}
+            if threshold>1:
+                p=Fraction(threshold-1,sides)
+                one={x:p/Fraction(sides)+(Fraction(1,sides) if x>=threshold else 0) for x in one}
+            if limit:
+                one=defaultdict(Fraction)
+                for extra in range(limit+1):
+                    for x in range(1,sides+1 if extra==limit else sides):
+                        one[extra*sides+x]+=Fraction(1,sides**(extra+1))
+                one=dict(one)
+            part={0:Fraction(1)}
+            if threshold==1 and not limit: part=dice(n,sides)
+            else:
+                for _ in range(n):
+                    work+=len(part)*len(one)
+                    if work>500000: raise Invalid('Exact-computation budget exceeded')
+                    part=_convolve(part,one)
+        work+=len(result)*len(part)
+        if work>500000: raise Invalid('Exact-computation budget exceeded')
+        result=_convolve(result,part)
+    return check_dist({x+bonus:p for x,p in result.items()})
+
+def _convolve(a,b):
+    out=defaultdict(Fraction)
+    for x,p in a.items():
+        for y,q in b.items(): out[x+y]+=p*q
+    return check_dist(dict(out))
+
+def distribution_stats(d,quantiles):
+    check_dist(d)
+    if not isinstance(quantiles,list) or len(quantiles)>20: raise Invalid('Invalid quantiles')
+    qs=[rational(q) for q in quantiles]; mean=expected(d); ordered=sorted(d.items())
+    out=[]
+    for q in qs:
+        cumulative=Fraction(0)
+        for x,p in ordered:
+            cumulative+=p
+            if cumulative>=q: out.append({'q':q,'value':x}); break
+    return {'mean':mean,'variance':sum((p*(x-mean)**2 for x,p in d.items()),Fraction(0)), 'quantiles':out}
+
+def mix_outcomes(outcomes):
+    # Explicit mutually exclusive outcome weights, no automatic natural-1/20 or critical rule.
+    if not isinstance(outcomes,list) or not 1<=len(outcomes)<=16: raise Invalid('Invalid outcomes')
+    weights=[]; out=defaultdict(Fraction); work=0
+    for o in outcomes:
+        if not isinstance(o,dict) or set(o) not in ({'weight','constant'},{'weight','groups','bonus'}): raise Invalid('Invalid outcome')
+        w=rational(o['weight']); weights.append(w)
+        d={integer(o['constant'],-100000,100000):Fraction(1)} if 'constant' in o else compose_pool(o['groups'],o['bonus'])
+        work+=len(d)
+        if work>48000: raise Invalid('Outcome budget exceeded')
+        for x,p in d.items(): out[x]+=p*w
+    if sum(weights)!=1: raise Invalid('Outcome weights must sum to 1')
+    return check_dist({x:p for x,p in out.items() if p})
+
+def policy_model(p):
+    """Finite, explicitly chosen time-dependent policy, exact state/reward model.
+    No automatic player decisions; transitions and rewards are provided by the caller.
+    """
+    if set(p) not in ({'initial','success','steps','actions','policy'},{'initial','success','steps','actions','policy','simulate'}): raise Invalid('Invalid policy model')
+    actions=p['actions']; steps=integer(p['steps'],0,60)
+    if not isinstance(actions,dict) or not 1<=len(actions)<=40 or any(type(s) is not str or not re.fullmatch(r'[A-Za-z0-9_-]{1,64}',s) for s in actions): raise Invalid('Invalid states')
+    initial=p['initial'];success=p['success'];policy=p['policy']
+    if type(initial) is not str or initial not in actions or not isinstance(success,list) or any(type(x) is not str or x not in actions for x in success): raise Invalid('Unknown state')
+    success=set(success)
+    if not isinstance(policy,list) or len(policy)!=steps: raise Invalid('Specify one policy per step')
+    rows={}; denom=1; work=0
+    for state,choices in actions.items():
+        if not isinstance(choices,dict) or not 1<=len(choices)<=12: raise Invalid('Invalid actions')
+        rows[state]={}
+        for action,outcomes in choices.items():
+            if type(action) is not str or not re.fullmatch(r'[A-Za-z0-9_-]{1,64}',action) or not isinstance(outcomes,list) or not 1<=len(outcomes)<=32: raise Invalid('Invalid outcomes')
+            row=[]
+            for o in outcomes:
+                if not isinstance(o,dict) or set(o)!={'next','p','reward'} or type(o['next']) is not str or o['next'] not in actions: raise Invalid('Invalid transition')
+                q=rational(o['p']);reward=integer(o['reward'],-100000,100000);denom=math.lcm(denom,q.denominator)
+                if denom>10**9: raise Invalid('Common denominator too large')
+                row.append((o['next'],q,reward))
+            if sum(q for _,q,_ in row)!=1: raise Invalid('Weights not normalized')
+            rows[state][action]=row
+    for pol in policy:
+        if not isinstance(pol,dict) or set(pol)!=set(actions)-success or any(type(a) is not str or a not in rows[st] for st,a in pol.items()): raise Invalid('Incomplete policy or unknown action')
+    d={initial:Fraction(1)};reward=Fraction(0);history=[sum(v for k,v in d.items() if k in success)]
+    for pol in policy:
+        nxt=defaultdict(Fraction)
+        for st,v in d.items():
+            if st in success: nxt[st]+=v;continue
+            for dest,q,r in rows[st][pol[st]]:
+                work+=1
+                if work>100000: raise Invalid('Transition budget exceeded')
+                if q: nxt[dest]+=v*q; reward+=v*q*r
+        d=dict(nxt);history.append(sum(v for k,v in d.items() if k in success))
+    result={'distribution':d,'success_by_step':history,'success_within_horizon':history[-1],'expected_total_reward':reward,'assumption':'Stati di successo assorbenti; policy esplicita, nessuna scelta del PG inferita.'}
+    if 'simulate' in p:
+        sim=p['simulate']
+        if not isinstance(sim,dict) or set(sim)!={'trials','seed'}:raise Invalid('Invalid simulation')
+        n=integer(sim['trials'],1,100000);seed=integer(sim['seed'],0,2**64-1)
+        if n*steps>1000000:raise Invalid('Simulation budget exceeded')
+        rng=random.Random(seed);hits=total_reward=0
+        weighted={st:{a:[(dst,int(q*denom),r) for dst,q,r in row] for a,row in choices.items()} for st,choices in rows.items()}
+        for _ in range(n):
+            st=initial
+            for pol in policy:
+                if st in success:break
+                draw=rng.randrange(denom)
+                for dest,w,r in weighted[st][pol[st]]:
+                    if draw<w:st=dest;total_reward+=r;break
+                    draw-=w
+            hits+=st in success
+        prop=hits/n;z=1.959963984540054;den=1+z*z/n;mid=(prop+z*z/(2*n))/den;half=z*math.sqrt(prop*(1-prop)/n+z*z/(4*n*n))/den
+        result['simulation']={'trials':n,'seed':seed,'hits':hits,'estimate':Fraction(hits,n),'mean_reward':Fraction(total_reward,n),'wilson95':[max(0,mid-half),min(1,mid+half)],'python':sys.version.split()[0],'rng':'Python random.Random; simulazione, non tiro live'}
+    return result
+
+
+def joint_outcomes(p):
+    """Explicit correlated outcomes, weighted integer observations, no RAW assumptions."""
+    if set(p)!={'outcomes'} or not isinstance(p['outcomes'],list) or not 1<=len(p['outcomes'])<=1000: raise Invalid('Invalid joint outcomes')
+    d=defaultdict(Fraction); ex=ey=exy=Fraction(0); denom=1
+    for o in p['outcomes']:
+        if not isinstance(o,dict) or set(o)!={'p','x','y'}: raise Invalid('Invalid joint outcome')
+        q=rational(o['p']);x=integer(o['x'],-100000,100000);y=integer(o['y'],-100000,100000)
+        denom=math.lcm(denom,q.denominator)
+        if denom>10**9: raise Invalid('Common denominator too large')
+        d[x+y]+=q;ex+=q*x;ey+=q*y;exy+=q*x*y
+    if sum(d.values())!=1: raise Invalid('Weights not normalized')
+    d={k:v for k,v in d.items() if v};return {'mean_x':ex,'mean_y':ey,'covariance':exy-ex*ey,'sum':distribution_stats(d,[]),'sum_distribution':d}
+
+
+def sensitivity(p):
+    if set(p)!={'groups','targets','bonuses'} or not isinstance(p['targets'],list) or not isinstance(p['bonuses'],list) or not 1<=len(p['targets'])*len(p['bonuses'])<=200: raise Invalid('Invalid sensitivity grid')
+    d=compose_pool(p['groups']);base=expected(d);rows=[]
+    for b in p['bonuses']:
+        integer(b,-10000,10000)
+        for t in p['targets']:
+            integer(t,-90000,90000);rows.append({'bonus':b,'target':t,'mean':base+b,'success':tail(d,t-b)})
+    return {'rows':rows}
+
+
+def csv_result(result):
+    """Only numeric distributions/rows; CSV formula injection not possible."""
+    import csv,io
+    buf=io.StringIO();w=csv.writer(buf,lineterminator='\n')
+    rows=result.get('rows');dist=result.get('distribution',result.get('sum_distribution'))
+    def cell(x):
+        if isinstance(x,Fraction): return str(x)
+        if type(x) is int:return str(x)
+        raise Invalid('CSV supports numeric values only')
+    if isinstance(rows,list) and rows:
+        keys=list(rows[0]);w.writerow(keys)
+        for row in rows:
+            if list(row)!=keys:raise Invalid('Incompatible rows')
+            w.writerow([cell(row[k]) for k in keys])
+    elif isinstance(dist,dict) and all(type(k) is int for k in dist):
+        w.writerow(['outcome','probability_exact','probability_decimal'])
+        for k,q in sorted(dist.items()):w.writerow([cell(k),cell(q),float(q)])
+    else: raise Invalid('CSV unavailable for this result')
+    return buf.getvalue()
+
 def analyze(req):
     if not isinstance(req,dict) or type(req.get('kind')) is not str:raise Invalid('Invalid request')
     def dist(x):
         if not isinstance(x,dict):raise Invalid('Specify dice')
         return dice(**x)
     k=req['kind']; p={a:b for a,b in req.items() if a!='kind'}
+    if k=='policy':return policy_model(p)
+    if k=='joint':return joint_outcomes(p)
+    if k=='sensitivity':return sensitivity(p)
+    if k=='pool' and {'groups'}<=set(p)<={'groups','bonus','target','quantiles','detail'}:
+        d=compose_pool(p['groups'],p.get('bonus',0)); result=distribution_stats(d,p.get('quantiles',[]))
+        if 'target' in p: result['success']=tail(d,p['target'])
+        if 'detail' in p and type(p['detail']) is not bool: raise Invalid('detail must be boolean')
+        if p.get('detail',False): result['distribution']=d
+        return result
+    if k=='mixture' and {'outcomes'}<=set(p)<={'outcomes','quantiles','detail'}:
+        d=mix_outcomes(p['outcomes']); result=distribution_stats(d,p.get('quantiles',[]))
+        if 'detail' in p and type(p['detail']) is not bool: raise Invalid('detail must be boolean')
+        if p.get('detail',False): result['distribution']=d
+        return result
     if k=='dice':
         if 'target' not in p or not {'n','sides'}<=set(p)<={'n','sides','target','bonus','mode'}:raise Invalid('Specify dice and target')
         target=p.pop('target');d=dist(p);return {'distribution':d,'success':tail(d,target),'mean':expected(d)}
@@ -156,9 +360,11 @@ def serialize(x):
     return x
 
 def main():
-    if len(sys.argv)!=2:raise SystemExit('Technical usage: math_lab.py request.json')
+    if len(sys.argv) not in (2,3) or len(sys.argv)==3 and sys.argv[2]!='--csv':raise SystemExit('Technical usage: math_lab.py request.json [--csv]')
     try:
         req=pio.parse_file(sys.argv[1],100000);result=analyze(req)
+        if len(sys.argv)==3:
+            print(csv_result(result),end='');return
         print(json.dumps({'model':'DL-MATH-1','request':req,'result':serialize(result)},ensure_ascii=False,indent=2,allow_nan=False))
     except (ValueError,TypeError,KeyError,OSError,RecursionError) as e:raise SystemExit(f'Analysis not performed: {e}')
 if __name__=='__main__':main()

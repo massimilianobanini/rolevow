@@ -74,3 +74,7 @@ Compared operational procedures against pinned upstream `0d847fd6c5d4612ffd2a9c8
 ## Proactive teaching update — inventory synchronization
 
 The teaching-only port at `3c33b230e405cac414c8f78df0c8cf32e682e30e` adds TUTOR-QUICKSTART-P0 to all 33 adapter profiles and the Family & Mixed Age overlay, plus the 7th Sea procedure and quickstart. Updated inventory pins are taken from the exact candidate Git tree; previous reviewed pins are preserved for provenance. Modes, source pins, previous semantic review scope and actual-play status remain unchanged. The hash refresh is not new independent gameplay or RAW validation.
+
+## Onboarding and spatial inventory synchronization — 9 December 2026
+
+Refresh seven changed English onboarding blobs from `7f82b562443bccc5a7b5bba5c9c9bcc1911ddd31` and the targeted Four Against Darkness correction to the textual default. Previous pins and upstream provenance remain in the JSON record. This repairs the stale inventory failure without weakening the assertion, changing modes or claiming independent gameplay validation. The local Rules Lookup uses the same pins and verifies the 33 English paths. Targeted review only; the historic full semantic review remains open.

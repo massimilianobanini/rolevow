@@ -14,3 +14,5 @@ Keep original directory layout and one verified public revision. Never retrieve 
 | Kit | export_kit.py, creative_tools.py, project_io.py | schemas and jsonschema |
 
 If unavailable use assisted design, verifiable calculations and copyable structured save, explicitly disclose limit. No invented files, hashes or simulation results. Synthetic public tests: python -m unittest discover -s design-lab/TESTS -p 'test_*.py' -v. Not human playtests. Machine keys remain compatible; some CLI messages/templates still Italian pending localization.
+
+The shared Math Lab now supports exact heterogeneous pools, keep, bounded rerolls/explosions, mixtures, policy, joint, sensitivity and numeric CSV. See [specification](../MATH-LAB/SPEC.md). The optional `creative_tools.export_homebrew(material,expected_system=...,expected_edition=...,authorized=True)` produces a passive proposal; see [homebrew contract](../HOMEBREW-PROPOSALS.md). No import activates rules or certifies RAW. Existing schema keys and English/legacy save parsing remain unchanged.
