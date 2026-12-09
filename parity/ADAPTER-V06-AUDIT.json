@@ -15,7 +15,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "02d50443459b52a1766f978ad503dbc2d73daf66",
       "pre_teaching_reviewed_quickstart": "71adf0d95aed38d381c9bc0cd199cc8ceb4cb284",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "3c38c240b0ee1d066fa1e13a3a9dccc6932ade62",
+      "current_upstream_quickstart": "7d33726031173e472a50b0a8256f062772d9476a"
     },
     {
       "id": "5e-srd521",
@@ -29,7 +31,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "c23ec47f20e8e40327befd8634452becb020524e",
       "pre_teaching_reviewed_quickstart": "dbb37c86c661a6eb9404ac302ec04cd8c04a774d",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "956681462a0ffb4787daf1e042ec676083073cd3",
+      "current_upstream_quickstart": "141144b308a53957003784ddc5512db7c06159e0"
     },
     {
       "id": "7th-sea-2e",
@@ -45,7 +49,9 @@
       "pre_teaching_reviewed_quickstart": "b5ab6e33f24050863fb700c8880778c18d865ffb",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "30b93f5fd745b8f4f479fb1131969ef753b0362e",
-      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification"
+      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
+      "current_upstream_adapter": "d3ea0aaff5dee515899ff92919f282e57d106c94",
+      "current_upstream_quickstart": "a7400043f3a93c63cd687cf75c276f279bcc1f88"
     },
     {
       "id": "alice-is-missing-2020",
@@ -59,7 +65,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "e9305292db462dcf7f1e7cbf1bbb7572fee81564",
       "pre_teaching_reviewed_quickstart": "445ba15030b01e2fb7a71f4a02fc61b020e28886",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "a40452b0567d14cdf751c635d3d9a233f39993a6",
+      "current_upstream_quickstart": "067e523f84e156c442006f022bfc636133fa6c6c"
     },
     {
       "id": "avventura-pulp-esplosiva",
@@ -73,7 +81,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "b0349e5e4c394586d55549f385e57513626ae9e7",
       "pre_teaching_reviewed_quickstart": "7539493fa3ccb7f4607c7b1d7e992ed1895731c3",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "ac4ecd6bb913af73fad43e09a11afd99caa0b04e",
+      "current_upstream_quickstart": "91ab269e97e3b5bf69c77314c5875149cacf5d1f"
     },
     {
       "id": "blades-in-the-dark",
@@ -87,7 +97,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "ba45398e15f918a36ee8a1a122952c31b82d4284",
       "pre_teaching_reviewed_quickstart": "ac1592dfb05e69611d194492e12f0d2f9ecf1076",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "9f82f163904f71e958e5ee92d356e03b94b25feb",
+      "current_upstream_quickstart": "55a632a3882ee53a0e1ea1f01bc19218df3fb423"
     },
     {
       "id": "brancalonia-5e2014",
@@ -103,7 +115,9 @@
       "pre_teaching_reviewed_quickstart": "3eb5d63983dd103523c3f9a632b768e60f9971c7",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "91c3019c36d8d41ae637e07418d77f418c2871bb",
-      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification"
+      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
+      "current_upstream_adapter": "40a116ec70f99e62e74657461441e494b5e14c7a",
+      "current_upstream_quickstart": "f2b67557221f17b71bac905b9a98193f7804edd7"
     },
     {
       "id": "call-of-cthulhu-7e",
@@ -117,7 +131,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "c45b7ddbc9e29af557f9c3688850ec5915b5a00a",
       "pre_teaching_reviewed_quickstart": "b3be6b6378506fe80877a38d5cb78a725e1cdbfb",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "69c3371bd29ee0797bbf96d092f0225e28806d9a",
+      "current_upstream_quickstart": "fb1aba39eed275ef79d887779e80af37205ded63"
     },
     {
       "id": "cyberpunk-red",
@@ -131,7 +147,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "e04c7207477b591291eed60dc2dbc605bb806666",
       "pre_teaching_reviewed_quickstart": "a894663404d54850af17ad16f186c9421b88d8ad",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "16be58e6f28474e06534247bb37d0b4d9fad0e80",
+      "current_upstream_quickstart": "d310832ae55accc86cb62f85704a5b96689b6209"
     },
     {
       "id": "dh-srd20",
@@ -147,7 +165,9 @@
       "pre_teaching_reviewed_quickstart": "1732e67d371b767b1a504b6d416dfeac3b209313",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "bdec1d195169f48652b8aa1c913ec8233c1a19b9",
-      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification"
+      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
+      "current_upstream_adapter": "a3f76b68e876dd11c0cdc0c3b390d8350e8610f7",
+      "current_upstream_quickstart": "77400696053148aaae52a40cf4fc55d92d1bdca2"
     },
     {
       "id": "draw-steel",
@@ -161,7 +181,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "52c172bb5b27ea005f8d8b436937ad8ffd8762cf",
       "pre_teaching_reviewed_quickstart": "c9fcac21cfdae47165bae6506b5c11bbbe3cbdf4",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "389951339458f6de8572f1d9aa912911fe7989af",
+      "current_upstream_quickstart": "859895e315d9bff4ac1af0702d2830ccb13864b1"
     },
     {
       "id": "dread-tower",
@@ -175,7 +197,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "40c6414ff8be569e31738751a5b1257abded0a96",
       "pre_teaching_reviewed_quickstart": "4ec658bd625ae0d41db39d8a8a321e431147feed",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "876091d70661226095dbe633bf9b11f8c0e11f9b",
+      "current_upstream_quickstart": "b77abe46347d74e635a900e9d02ba5ee63ead1bc"
     },
     {
       "id": "dungeonslayers-35",
@@ -189,7 +213,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "452d4571ecc550c02a638aedd3b20a34ff6f007e",
       "pre_teaching_reviewed_quickstart": "e2d3d5065622e24c8113cafa67b86b24c4bbf765",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "28c8f4fd3d85b37667a32c30700f8a8de2f1b59b",
+      "current_upstream_quickstart": "0c3cdfffd9799cdf3fd8d98f607fdca081529770"
     },
     {
       "id": "dungeonslayers-4",
@@ -203,7 +229,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "867371fa135bfdf498ea81ad39ee6d55e70259c4",
       "pre_teaching_reviewed_quickstart": "b39e773aa739ec9e3eea241a3496bd35cb26cbb4",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "089fc1c4ef242c4dfe1808bb15a0ccfaf58ce823",
+      "current_upstream_quickstart": "7cf29a3ec5d0aaf4484c861598a5827ff119e517"
     },
     {
       "id": "fiasco-classic",
@@ -217,7 +245,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "52cf5fa0686e6693da247b80b5e4267f88159bbf",
       "pre_teaching_reviewed_quickstart": "50346f0a9ac738204d650ea86486e333aa974be0",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "a7a7f63b00989bb098cc7ff68215a558df5b6520",
+      "current_upstream_quickstart": "cdfd06a27a6d423cdec1feafa6b1c551d60233a9"
     },
     {
       "id": "four-against-darkness",
@@ -233,7 +263,9 @@
       "pre_teaching_reviewed_quickstart": "6cc794ca56c786f2e126000ce2a6d12f54c51c10",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "7c65c84462ab80768dae9480bc45ed80cb9e916f",
-      "onboarding_update_scope": "Textual spatial default and optional legacy geometry clarified; targeted review, not independent playtest"
+      "onboarding_update_scope": "Textual spatial default and optional legacy geometry clarified; targeted review, not independent playtest",
+      "current_upstream_adapter": "cf04a214845967832f4773e56510124f0a990523",
+      "current_upstream_quickstart": "b23b9341845afffffc7b9c8f65fa8ef52d468910"
     },
     {
       "id": "kids-on-bikes-1e",
@@ -247,7 +279,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "ce37b10c56a01738fb4516baa2d60440a79b62cf",
       "pre_teaching_reviewed_quickstart": "227fa81830704c84da17257238dc4b86e6511e59",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "3d42e06fd208eb14c4d973cf963ebd87f6f50257",
+      "current_upstream_quickstart": "db78bb1b1fbc23b0db92dcbc098a9cc6b968ee2a"
     },
     {
       "id": "kids-on-brooms-2020",
@@ -261,7 +295,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "6a7805880979a0dd29c4ba729d6c568eed6f4b57",
       "pre_teaching_reviewed_quickstart": "bec3942f9a0cea1dd3046e8ddec4a383882bbd2e",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "ba766f6497b1960ee117e3c97e50eb0a1909f52f",
+      "current_upstream_quickstart": "990db28a23d2c59981459ba0bd75d373d171cf94"
     },
     {
       "id": "l5r-5e-2018",
@@ -277,7 +313,9 @@
       "pre_teaching_reviewed_quickstart": "20cb163ff0cd44afba88d6f0d4d522c245d1706d",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "9df194cbda7c98bb5c9717b9f26bcd215375638a",
-      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification"
+      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
+      "current_upstream_adapter": "ecc7627c89bb9f824f8823ea74eef6021e4b4086",
+      "current_upstream_quickstart": "24ca19073bab1f0de0afbf3ae7ed06a24929cd31"
     },
     {
       "id": "lex-arcana",
@@ -291,7 +329,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "df9f7cebebaae3083c1112224c235ec261561f3f",
       "pre_teaching_reviewed_quickstart": "4c8585d9a2a7e485a2cd161c53f9150316e4141c",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "fa7777877d749125daf896680a92cd7f3fea861b",
+      "current_upstream_quickstart": "f0b24da9579473a7660bc5295d360025f0a99c0f"
     },
     {
       "id": "mausritter",
@@ -299,13 +339,17 @@
       "upstream_mode": "play",
       "source_adapter": "4e9fb22c52dbe7b11d7a2e3ed5d4294f7f54e88c",
       "source_quickstart": "f4c386c09d7f4d9e98ac79b648b414df65c8902a",
-      "reviewed_adapter": "d6e0ad7cd9975cb17e559c87dcdc86a06a1dfaf2",
+      "reviewed_adapter": "3a07c9411db62911b3b4a23dd50757ea637e3342",
       "reviewed_quickstart": "2d08cc2a9726adf90676aafef836fe743926de99",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "02400b69ccc0824e3d7127a60d0c749409bf8745",
       "pre_teaching_reviewed_quickstart": "2d08cc2a9726adf90676aafef836fe743926de99",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "pre_targeted_parity_reviewed_adapter": "d6e0ad7cd9975cb17e559c87dcdc86a06a1dfaf2",
+      "targeted_parity_review": "Additional local English procedure edge cases; no independent actual-play validation",
+      "current_upstream_adapter": "1aef0b7702cf004db7e76cfec49114cd606a3fe0",
+      "current_upstream_quickstart": "f4c386c09d7f4d9e98ac79b648b414df65c8902a"
     },
     {
       "id": "mork-borg",
@@ -319,7 +363,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "84715f0e706c86a6b4523534c49c31e1abafa116",
       "pre_teaching_reviewed_quickstart": "c39967acca30cec3d7bb1edccea03e7b6cc02704",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "1bf89754608721d4502225a0f84abae2d396b392",
+      "current_upstream_quickstart": "67e4c076c6b98b464845fada8c7d1e9c49ccde7b"
     },
     {
       "id": "not-the-end",
@@ -327,7 +373,7 @@
       "upstream_mode": "play",
       "source_adapter": "fcb65d2548fe53ff7cde8a1c2cb988e1f621a698",
       "source_quickstart": "465140ca7e5da0377a7a0b863299b1ec12c1fff2",
-      "reviewed_adapter": "e577d4e65a550fc528458e19508375cf918a2e06",
+      "reviewed_adapter": "ffcc8d1a0ae8705727602c77063ae78ee91f2a45",
       "reviewed_quickstart": "9446f163dad61fca6f67c94ea15059466fdc1cb1",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
@@ -335,7 +381,11 @@
       "pre_teaching_reviewed_quickstart": "9446f163dad61fca6f67c94ea15059466fdc1cb1",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "32171cbe7c1db757b2d4b30701f6e1eb8586fa0d",
-      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification"
+      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
+      "pre_targeted_parity_reviewed_adapter": "e577d4e65a550fc528458e19508375cf918a2e06",
+      "targeted_parity_review": "Additional local English procedure edge cases; no independent actual-play validation",
+      "current_upstream_adapter": "19b22e7a8a522eea5cc35a8e859d6eed5e95da85",
+      "current_upstream_quickstart": "465140ca7e5da0377a7a0b863299b1ec12c1fff2"
     },
     {
       "id": "numenera",
@@ -351,7 +401,9 @@
       "pre_teaching_reviewed_quickstart": "987e3567265da8dfcf3d7f00605f34a349d81b44",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "5e3c9dd6e38db77a6959f6036915ac93e6677ee9",
-      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification"
+      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
+      "current_upstream_adapter": "51b7387d926ce59f8ad227ae72153096b6164609",
+      "current_upstream_quickstart": "2883d2e334f524f6c8732e5a245fae8181cfac1b"
     },
     {
       "id": "pasion-de-las-pasiones-quickstart",
@@ -365,7 +417,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "4e009fcbb3d4c553a31e69577700fa219892cbfc",
       "pre_teaching_reviewed_quickstart": "6f9683b028fc0145e3c63a6a3906bdab80d1c56a",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "81b12bdd67e0ad78dd84e2d0ccdb8692d4e597ed",
+      "current_upstream_quickstart": "44909f1222d262450a97f2532b91297767fb461a"
     },
     {
       "id": "passione-e-tradimenti",
@@ -379,7 +433,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "1872dc6239ad123f34788b10f15f97d833d963d2",
       "pre_teaching_reviewed_quickstart": "5a904fb925b19538b8e26f626f5cd7b816240d9e",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "4821a2210298f938f4f19a8fa5c62abd963562c2",
+      "current_upstream_quickstart": "dcd9a92191b57e0eebacb362df5969d5df20c373"
     },
     {
       "id": "sine-requie",
@@ -395,7 +451,9 @@
       "pre_teaching_reviewed_quickstart": "da29786ac6050886940c21533a44a201de6565b3",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "7425c0f2115645cc51a38a6b799cf69fc945f8a2",
-      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification"
+      "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
+      "current_upstream_adapter": "33c153dfe7c4899bb5e5cabe95ec1cf2dbfbdafc",
+      "current_upstream_quickstart": "87b7b5d4cdb36c28c29bbc8248252de982ab80e1"
     },
     {
       "id": "swade",
@@ -409,7 +467,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "02cfd16f701444becd20d1bc88179ce99b959733",
       "pre_teaching_reviewed_quickstart": "35f2791471cd684cbb61d8eb9c69103484811fff",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "0f1c11387e6426b8e4ce2dd24fc44117d75b9eed",
+      "current_upstream_quickstart": "56ed4aacb549f93b195e60971bfadcedac532e52"
     },
     {
       "id": "symbaroum-original",
@@ -423,7 +483,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "a70cf204236273ad61bbd0c1e27df7f4487ac94d",
       "pre_teaching_reviewed_quickstart": "2938a7eac4665380c3b91eb28c87e4609fd7a0f9",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "5c96569a46734fb051c6c47ff9ead6cd6dfc90c5",
+      "current_upstream_quickstart": "a4238ddccae6b04d73b2ccc309fc0beb27374aef"
     },
     {
       "id": "tattica-eroica",
@@ -437,7 +499,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "12f8267bc0a3671b8b4ad391dbead24bf3e776ab",
       "pre_teaching_reviewed_quickstart": "9c7faf3597f66c1d3e9ea97b8bbdb78e2fb1b4de",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "bfa96d9fa70bf066d87fba5399327e495a0cfb19",
+      "current_upstream_quickstart": "c7b99d43b7e106935ecc3e070106e47bbf0b3d36"
     },
     {
       "id": "teens-in-space-2019",
@@ -451,7 +515,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "914be2519bd707cccd18f7e1e24879e0c17a1635",
       "pre_teaching_reviewed_quickstart": "dc251a99d344498834acce33e348febd7e6fa005",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "881402a284be2ed8c810a4f16f1f8e6374487ab6",
+      "current_upstream_quickstart": "596e1ec8fb7d098c60f129d688d688115d8dd2f7"
     },
     {
       "id": "ten-candles",
@@ -465,7 +531,9 @@
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "02c268a38af2cb217823236d003e1881fcab4e9b",
       "pre_teaching_reviewed_quickstart": "2b2e7d4551db650a081a2013e8e92b4daf33dbbc",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "current_upstream_adapter": "9c6a2e581609c3d2fc3de5d7e646335c326590e4",
+      "current_upstream_quickstart": "c0e3565f9404c2e0bfd131e2ddd3143bf48001bb"
     },
     {
       "id": "yellow-king-rpg",
@@ -473,13 +541,17 @@
       "upstream_mode": "play",
       "source_adapter": "1be970fc0ed289fa4c1cb7441070789cbe5a7511",
       "source_quickstart": "20d2e3d6813e020678458bf6f25c2db77ae138a2",
-      "reviewed_adapter": "01feffd3914eb761b3d10216a2d3f91a73c3489f",
+      "reviewed_adapter": "97b75e90ea41c01605d535447fca99df6dc74ed4",
       "reviewed_quickstart": "72ab05140c437edb4fbf24a255d8aaf0ca4f7653",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "3af5223ea535e733013e8baa048a269e69a237f3",
       "pre_teaching_reviewed_quickstart": "72ab05140c437edb4fbf24a255d8aaf0ca4f7653",
-      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated"
+      "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
+      "pre_targeted_parity_reviewed_adapter": "01feffd3914eb761b3d10216a2d3f91a73c3489f",
+      "targeted_parity_review": "Additional local English procedure edge cases; no independent actual-play validation",
+      "current_upstream_adapter": "9c6eb7b8b07b2587e62fa2b0514a14dd261d3689",
+      "current_upstream_quickstart": "20d2e3d6813e020678458bf6f25c2db77ae138a2"
     }
   ],
   "overlay": {
@@ -560,5 +632,7 @@
   },
   "onboarding_inventory_commit": "7f82b562443bccc5a7b5bba5c9c9bcc1911ddd31",
   "onboarding_upstream_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
-  "pin_scope": "Current candidate adapter blobs; includes targeted Four Against Darkness textual routing correction. Historical semantic review scope and actual-play status unchanged."
+  "pin_scope": "Current candidate adapter blobs; includes targeted Four Against Darkness textual routing correction. Historical semantic review scope and actual-play status unchanged.",
+  "current_upstream_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
+  "current_scope": "33 local route/mode/heading/numeric-marker screening and targeted review of condensed critical procedures. Not exhaustive translation or independent actual-play validation."
 }

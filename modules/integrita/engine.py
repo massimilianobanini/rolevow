@@ -260,7 +260,13 @@ class Journal:
             require(existing is not None, 'conflicting event ID')
             require(existing['actor']==actor and existing['sides']==sides and len(existing['results'])==count and existing['source']==source and existing['audience']==audience)
             require(source!='PLAYER_REPORTED' or existing['results']==results)
-            receipt=self._commit(make_event(existing),authorized=True,allow_roll=True)
+            # Preserve the committed reason when restoring a lawful snapshot made
+            # by another localized edition of the same journal. The full event
+            # fingerprint still verifies actor, base, payload and event identity.
+            stored=self._events[self._receipts[event_id][1]-1]
+            replay=make_event(existing)
+            replay['reason']=stored['reason']
+            receipt=self._commit(replay,authorized=True,allow_roll=True)
             return {**receipt,'roll':copy.deepcopy(existing)}
         require(roll_id not in self._state['rolls'] and base==self.revision, 'duplicate roll or stale revision')
         require(self.revision < MAX_EVENTS and len(self._state['rolls']) < MAX_ENTRIES, 'journal limit')

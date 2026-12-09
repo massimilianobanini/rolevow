@@ -70,3 +70,23 @@ jobs:
           python3 -m playwright install --with-deps chromium
       - name: Test actual DOM interactions without external calls
         run: python3 tests/browser_smoke_v051.py
+
+  differential:
+    name: Pinned upstream functional differential stress
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout RoleVow candidate
+        uses: actions/checkout@v4
+        with:
+          path: role
+          persist-credentials: false
+      - name: Checkout exact public Divertoscopio reference
+        uses: actions/checkout@v4
+        with:
+          repository: massimilianobanini/divertoscopio
+          ref: 86a3265f408028db1ac1c6e6ea789c49392d6186
+          path: upstream
+          persist-credentials: false
+      - name: Compare independent executable utilities
+        run: python3 role/tests/compare_upstream.py --upstream upstream

@@ -18,7 +18,8 @@
         "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
       },
       "notice": "THIRD-PARTY-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "3c38c240b0ee1d066fa1e13a3a9dccc6932ade62"
     },
     {
       "id": "dnd_2024",
@@ -34,7 +35,8 @@
         "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
       },
       "notice": "THIRD-PARTY-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "956681462a0ffb4787daf1e042ec676083073cd3"
     },
     {
       "id": "daggerheart_srd20",
@@ -51,7 +53,8 @@
         "errata": "https://www.daggerheart.com/downloads/"
       },
       "notice": "THIRD-PARTY-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "a3f76b68e876dd11c0cdc0c3b390d8350e8610f7"
     },
     {
       "id": "blades-in-the-dark",
@@ -62,7 +65,8 @@
       "git_blob": "a68373fac41de49c753b3e60cc49383f036afd25",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "9f82f163904f71e958e5ee92d356e03b94b25feb"
     },
     {
       "id": "mork-borg",
@@ -73,7 +77,8 @@
       "git_blob": "4d1c48b13c7ae7a8a18ece1f127aced6ab0de1c0",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "1bf89754608721d4502225a0f84abae2d396b392"
     },
     {
       "id": "mausritter",
@@ -81,10 +86,11 @@
       "mode": "SRD",
       "entry_mode": "play",
       "path": "adapters/mausritter/ADAPTER.md",
-      "git_blob": "d6e0ad7cd9975cb17e559c87dcdc86a06a1dfaf2",
+      "git_blob": "3a07c9411db62911b3b4a23dd50757ea637e3342",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "1aef0b7702cf004db7e76cfec49114cd606a3fe0"
     },
     {
       "id": "dungeonslayers-35",
@@ -95,7 +101,8 @@
       "git_blob": "c3c089e78a4cc78588fc0228b51b9eef179b9cbb",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "28c8f4fd3d85b37667a32c30700f8a8de2f1b59b"
     },
     {
       "id": "dungeonslayers-4",
@@ -106,7 +113,8 @@
       "git_blob": "9116229b266ac3047d6d90f5581762baf0aeae83",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "089fc1c4ef242c4dfe1808bb15a0ccfaf58ce823"
     },
     {
       "id": "not-the-end",
@@ -114,10 +122,11 @@
       "mode": "NC_SA",
       "entry_mode": "play",
       "path": "adapters/not-the-end/ADAPTER.md",
-      "git_blob": "e577d4e65a550fc528458e19508375cf918a2e06",
+      "git_blob": "ffcc8d1a0ae8705727602c77063ae78ee91f2a45",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "19b22e7a8a522eea5cc35a8e859d6eed5e95da85"
     },
     {
       "id": "brancalonia-5e2014",
@@ -128,7 +137,8 @@
       "git_blob": "da29e74cee37890b5761d344f81f39e1caaf9044",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "40a116ec70f99e62e74657461441e494b5e14c7a"
     },
     {
       "id": "four-against-darkness",
@@ -139,7 +149,8 @@
       "git_blob": "dc5d9661106bc983712b52843a77fbd6c5c61ac6",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "cf04a214845967832f4773e56510124f0a990523"
     },
     {
       "id": "dread-tower",
@@ -150,7 +161,8 @@
       "git_blob": "bc4ab431a60baf0198577e0cfe1ac6a081999bce",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "876091d70661226095dbe633bf9b11f8c0e11f9b"
     },
     {
       "id": "ten-candles",
@@ -161,7 +173,8 @@
       "git_blob": "a9b2fe04f918dd6d32c85e7b3a09338b1b5e3f59",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "9c6a2e581609c3d2fc3de5d7e646335c326590e4"
     },
     {
       "id": "sine-requie",
@@ -172,7 +185,8 @@
       "git_blob": "e69d040fad61867faa7362c6a0e783ec24969a2c",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "33c153dfe7c4899bb5e5cabe95ec1cf2dbfbdafc"
     },
     {
       "id": "lex-arcana",
@@ -183,7 +197,8 @@
       "git_blob": "e5e878b57aa4168d9a12ad45d3d5f37a028b16c5",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "fa7777877d749125daf896680a92cd7f3fea861b"
     },
     {
       "id": "l5r-5e-2018",
@@ -194,7 +209,8 @@
       "git_blob": "1a3246b966b830e552b5b1fff4c7c58d40dc6be9",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "ecc7627c89bb9f824f8823ea74eef6021e4b4086"
     },
     {
       "id": "fiasco-classic",
@@ -205,7 +221,8 @@
       "git_blob": "ecb02218cb347ffc7224c79f10e70eedeb0bce24",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "a7a7f63b00989bb098cc7ff68215a558df5b6520"
     },
     {
       "id": "kids-on-bikes-1e",
@@ -216,7 +233,8 @@
       "git_blob": "057e105294967abf1831db842c1b9a15709abf1d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "3d42e06fd208eb14c4d973cf963ebd87f6f50257"
     },
     {
       "id": "kids-on-brooms-2020",
@@ -227,7 +245,8 @@
       "git_blob": "acd59c7570b9fa54e7ee9cd354dab17f3118d512",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "ba766f6497b1960ee117e3c97e50eb0a1909f52f"
     },
     {
       "id": "teens-in-space-2019",
@@ -238,7 +257,8 @@
       "git_blob": "d9381e44cd4f1781271b09e7b8351fff334e4f2e",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "881402a284be2ed8c810a4f16f1f8e6374487ab6"
     },
     {
       "id": "alice-is-missing-2020",
@@ -249,7 +269,8 @@
       "git_blob": "1d222782e51403edf6d22d3a36373d0671a2ffc4",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "a40452b0567d14cdf751c635d3d9a233f39993a6"
     },
     {
       "id": "symbaroum-original",
@@ -260,7 +281,8 @@
       "git_blob": "98d782bad396e6cd06db82abfe0b96947df052ec",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "5c96569a46734fb051c6c47ff9ead6cd6dfc90c5"
     },
     {
       "id": "numenera",
@@ -271,7 +293,8 @@
       "git_blob": "61fd441d836acd9ef07793747e6bd71791f11147",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "51b7387d926ce59f8ad227ae72153096b6164609"
     },
     {
       "id": "yellow-king-rpg",
@@ -279,10 +302,11 @@
       "mode": "SRD",
       "entry_mode": "play",
       "path": "adapters/yellow-king-rpg/ADAPTER.md",
-      "git_blob": "01feffd3914eb761b3d10216a2d3f91a73c3489f",
+      "git_blob": "97b75e90ea41c01605d535447fca99df6dc74ed4",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "9c6eb7b8b07b2587e62fa2b0514a14dd261d3689"
     },
     {
       "id": "7th-sea-2e",
@@ -293,7 +317,8 @@
       "git_blob": "c6346c9d79c3d30e3f5b5f2eb989e46ed27fb6c4",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "d3ea0aaff5dee515899ff92919f282e57d106c94"
     },
     {
       "id": "call-of-cthulhu-7e",
@@ -304,7 +329,8 @@
       "git_blob": "64e8065c8cdae06399c7432038ef877cf450fbc5",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "69c3371bd29ee0797bbf96d092f0225e28806d9a"
     },
     {
       "id": "cyberpunk-red",
@@ -315,7 +341,8 @@
       "git_blob": "46da8f4d7219aa6c1558bfccb2ebb39aa6f49d21",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "16be58e6f28474e06534247bb37d0b4d9fad0e80"
     },
     {
       "id": "draw-steel",
@@ -326,7 +353,8 @@
       "git_blob": "c945fc336d187169e7113afa1095a1aca83d015c",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "389951339458f6de8572f1d9aa912911fe7989af"
     },
     {
       "id": "swade",
@@ -337,7 +365,8 @@
       "git_blob": "ab5177afe6c894f84f41460d06609c138bb46981",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "0f1c11387e6426b8e4ce2dd24fc44117d75b9eed"
     },
     {
       "id": "pasion-de-las-pasiones-quickstart",
@@ -348,7 +377,8 @@
       "git_blob": "6b0b5e29de4a2f39582efa0f63ec990cf9323cb4",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "81b12bdd67e0ad78dd84e2d0ccdb8692d4e597ed"
     },
     {
       "id": "tattica-eroica",
@@ -359,7 +389,8 @@
       "git_blob": "d811912e8e5bce7f306fd93c0618ae37d6459aff",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "bfa96d9fa70bf066d87fba5399327e495a0cfb19"
     },
     {
       "id": "avventura-pulp-esplosiva",
@@ -370,7 +401,8 @@
       "git_blob": "0d562d20e6710408c8f34434ba967bc99a3c7d42",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "ac4ecd6bb913af73fad43e09a11afd99caa0b04e"
     },
     {
       "id": "passione-e-tradimenti",
@@ -381,7 +413,8 @@
       "git_blob": "f373110de1f005778e4bc31483f193f61b945301",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation"
+      "review": "Local path and upstream provenance only; no external legal or source revalidation",
+      "upstream_git_blob": "4821a2210298f938f4f19a8fa5c62abd963562c2"
     }
   ]
 }

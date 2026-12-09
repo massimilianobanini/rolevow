@@ -18,3 +18,5 @@ For finite pools use `modules/integrita/random_draw.py`: draw(state,event_id,cou
 Fixed bounded journal, explicit authorizations, no rule inference, real-time clock, fractional generic resources or automatic duration application. No automatic claim/payment links. Report player-useful dice, costs and changes, not repeated technical logs. One-time support notice and material gap disclosure under CORE. Tests are synthetic, not actual play.
 
 Source: [Divertoscopio V0.2 contract and utilities](https://github.com/massimilianobanini/divertoscopio/tree/86a3265f408028db1ac1c6e6ea789c49392d6186/modules/integrita). English messages localized, machine keys retained.
+
+Localized journals retain machine keys and actual event reasons from their source snapshot. When explicitly restoring an authorized compatible snapshot, a roll retry must preserve the original recorded reason and full event fingerprint. A language change alone must not trigger another roll or reject the same committed event; changed base, roll ID, results or other payload remains a conflict. This does not bypass the expected ruleset/revision check or permit an automatic transfer of private data.

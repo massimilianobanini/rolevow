@@ -115,7 +115,7 @@ def monte_carlo(n,sides,target,bonus=0,mode='sum',trials=10000,seed=0):
         val={'sum':sum,'max':max,'min':min}[mode](rolls)+bonus
         hits+=val>=target
     p=hits/trials; z=1.959963984540054; den=1+z*z/trials; center=(p+z*z/(2*trials))/den; half=z*math.sqrt(p*(1-p)/trials+z*z/(4*trials**2))/den
-    return {'trials':trials,'seed':seed,'hits':hits,'estimate':Fraction(hits,trials),'wilson95':[max(0,center-half),min(1,center+half)],'exact':exact,'rng':'Python random.Random; versione runtime rilevante'}
+    return {'trials':trials,'seed':seed,'hits':hits,'estimate':Fraction(hits,trials),'wilson95':[max(0,center-half),min(1,center+half)],'exact':exact,'rng':'Python random.Random; runtime version matters'}
 
 def resource_path(initial,delta,steps,cap=None):
     integer(initial,0,10**9);integer(delta,-10**9,10**9);integer(steps,0,10000)
@@ -125,7 +125,7 @@ def resource_path(initial,delta,steps,cap=None):
         v=values[-1]+delta
         if v<0:blocked=i+1;break
         values.append(min(cap,v) if cap is not None else v)
-    return {'values':values,'blocked_at':blocked,'positive_repeatable_delta':delta>0 and cap is None,'assumption':'azione ripetibile, delta costante, nessun altro costo; non prova un abuso nel gioco reale'}
+    return {'values':values,'blocked_at':blocked,'positive_repeatable_delta':delta>0 and cap is None,'assumption':'Repeatable action, constant delta, no other cost; does not establish an exploit in actual play'}
 
 # Extended exact distributions: bounded work, no eval or implicit system rules.
 def compose_pool(groups, bonus=0):
@@ -251,7 +251,7 @@ def policy_model(p):
                 if work>100000: raise Invalid('Transition budget exceeded')
                 if q: nxt[dest]+=v*q; reward+=v*q*r
         d=dict(nxt);history.append(sum(v for k,v in d.items() if k in success))
-    result={'distribution':d,'success_by_step':history,'success_within_horizon':history[-1],'expected_total_reward':reward,'assumption':'Stati di successo assorbenti; policy esplicita, nessuna scelta del PG inferita.'}
+    result={'distribution':d,'success_by_step':history,'success_within_horizon':history[-1],'expected_total_reward':reward,'assumption':'Absorbing success states; explicit policy, no inferred PC decision.'}
     if 'simulate' in p:
         sim=p['simulate']
         if not isinstance(sim,dict) or set(sim)!={'trials','seed'}:raise Invalid('Invalid simulation')
@@ -269,7 +269,7 @@ def policy_model(p):
                     draw-=w
             hits+=st in success
         prop=hits/n;z=1.959963984540054;den=1+z*z/n;mid=(prop+z*z/(2*n))/den;half=z*math.sqrt(prop*(1-prop)/n+z*z/(4*n*n))/den
-        result['simulation']={'trials':n,'seed':seed,'hits':hits,'estimate':Fraction(hits,n),'mean_reward':Fraction(total_reward,n),'wilson95':[max(0,mid-half),min(1,mid+half)],'python':sys.version.split()[0],'rng':'Python random.Random; simulazione, non tiro live'}
+        result['simulation']={'trials':n,'seed':seed,'hits':hits,'estimate':Fraction(hits,n),'mean_reward':Fraction(total_reward,n),'wilson95':[max(0,mid-half),min(1,mid+half)],'python':sys.version.split()[0],'rng':'Python random.Random; simulation, not a live roll'}
     return result
 
 
