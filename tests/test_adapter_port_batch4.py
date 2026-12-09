@@ -33,5 +33,5 @@ class ExplorationProfilesTests(unittest.TestCase):
         for s in ('Separate original Symbaroum from Ruins of Symbaroum 5e','never convert to d20 roll-high','no double reduction','Never clear permanent Corruption on rest','opt-in only'):
             self.assertIn(s,sym)
         four=read('adapters/four-against-darkness/ADAPTER.md')
-        for s in ('four adventurers','not Expanded 2025','use PEE for original geometry, not to replace official tables','no imported D&D AC','Previously explored passage does not generate a new room','do not invent XP for every kill'):
+        for s in ('four adventurers','not Expanded 2025','authoritative textual state','do not require PEE','never replacing official tables or probabilities','no imported D&D AC','Previously explored passage does not generate a new room','do not invent XP for every kill'):
             self.assertIn(s,four)
