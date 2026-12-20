@@ -8,8 +8,11 @@
   function cancelLaunch(){if(!pendingLaunch)return;const attempt=pendingLaunch;attempt.cancelled=true;closeTab(attempt.tab);pendingLaunch=null;launchButton.disabled=false;}
   function openPrompt(){returnFocus=document.activeElement;generatedPrompt.value=START_PROMPT;copyStatus.textContent="Press Copy and open ChatGPT. Then paste the copied message and send it in ChatGPT.";modal.hidden=false;document.body.style.overflow="hidden";closeButton.focus();}
   function closePrompt(){if(modal.hidden)return;cancelLaunch();modal.hidden=true;document.body.style.overflow="";if(returnFocus&&typeof returnFocus.focus==="function")returnFocus.focus();}
-  async function copyPrompt(attempt){const value=generatedPrompt.value;if(navigator.clipboard&&typeof navigator.clipboard.writeText==="function"){try{await navigator.clipboard.writeText(value);return true;}catch(_){}}
-    if(attempt.cancelled)return false;generatedPrompt.focus();generatedPrompt.select();try{if(document.execCommand("copy"))return true;}catch(_){}return false;}
+  async function copyPrompt(attempt){const value=generatedPrompt.value;
+    // Restricted browsers can throw while accessing the clipboard API itself,
+    // not only when writeText rejects. Always fall back or report failure.
+    try{if(navigator.clipboard&&typeof navigator.clipboard.writeText==="function"){await navigator.clipboard.writeText(value);return true;}}catch(_){}
+    if(attempt.cancelled)return false;try{generatedPrompt.focus();generatedPrompt.select();if(document.execCommand("copy"))return true;}catch(_){}return false;}
   document.querySelectorAll("[data-start-rolevow]").forEach(button=>button.addEventListener("click",openPrompt));
   closeButton.addEventListener("click",closePrompt);
   modal.addEventListener("click",event=>{if(event.target===modal)closePrompt();});

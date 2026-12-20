@@ -39,6 +39,20 @@ def browser_checks():
             page.locator("#copy-and-open").click()
             page.wait_for_function("document.getElementById('copy-status').textContent.includes('Copying failed')")
             page.keyboard.press("Escape")
+            # Clipboard access itself can throw (e.g. restricted browser context).
+            # Both failure and working legacy fallback must cleanly finish the attempt.
+            for fallback in (False, True):
+                page.evaluate("""fallback=>{window.__closedTabs=0;window.__navigations=0;
+                    Object.defineProperty(navigator,'clipboard',{configurable:true,get(){throw Error('clipboard unavailable')}});
+                    document.execCommand=()=>fallback;
+                    window.open=()=>({closed:false,opener:null,close(){if(!this.closed){window.__closedTabs++;this.closed=true;}},location:{replace(url){if(url==='https://chatgpt.com/')window.__navigations++;}}});}""", fallback)
+                buttons.first.click()
+                page.locator("#copy-and-open").click()
+                page.wait_for_function("document.getElementById('copy-and-open').disabled===false")
+                assert page.evaluate("window.__closedTabs")==int(not fallback)
+                assert page.evaluate("window.__navigations")==int(fallback)
+                assert ("Message copied" if fallback else "Copying failed") in page.locator("#copy-status").inner_text()
+                page.keyboard.press("Escape")
             # Closing the dialog while copying cancels the pending blank tab.
             page.evaluate("""window.__cancelledTabs=0;window.__navigations=0;
                 Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>new Promise(resolve=>window.__resolveCopy=resolve)}});
