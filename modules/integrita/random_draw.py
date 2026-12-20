@@ -28,12 +28,17 @@ def draw(state, event_id, count, *, authorized=False, consent=False):
     _require(isinstance(pool, list) and len(pool) <= MAX_POOL and all(_id(i) for i in pool), "invalid pool")
     _require(len(set(pool)) == len(pool), "duplicate item ID")
     _require(isinstance(events, dict) and len(events) <= MAX_EVENTS, "invalid event store")
+    # Validate all receipts before a draw or retry. Past items may legitimately
+    # reappear after an adapter-authorized reinsertion; do not infer their
+    # current location or disallow reuse across different events.
+    for key, record in events.items():
+        _require(_id(key) and isinstance(record, dict) and set(record) == {"id", "count", "selected", "source"}, "invalid record")
+        n, selected = record["count"], record["selected"]
+        _require(record["id"] == key and type(n) is int and 1 <= n <= MAX_POOL and record["source"] == "OS_RANDOM", "invalid recorded draw")
+        _require(isinstance(selected, list) and len(selected) == n and all(_id(i) for i in selected) and len(set(selected)) == n, "invalid recorded draw")
     if event_id in events:
         record = events[event_id]
-        _require(isinstance(record, dict) and set(record) == {"id", "count", "selected", "source"}, "invalid record")
-        selected = record["selected"]
-        _require(record["id"] == event_id and type(record["count"]) is int and record["count"] == count and record["source"] == "OS_RANDOM", "conflicting retry")
-        _require(isinstance(selected, list) and len(selected) == count and all(_id(i) for i in selected) and len(set(selected)) == count, "invalid recorded draw")
+        _require(record["count"] == count, "conflicting retry")
         return {"state": copy.deepcopy(state), "record": copy.deepcopy(record), "duplicate": True}
     _require(len(events) < MAX_EVENTS and count <= len(pool), "insufficient pool or event budget")
     remaining = list(pool)

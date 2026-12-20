@@ -6,7 +6,7 @@
 
 ## Precedence and activation
 
-`BOOTSTRAP.md` alone governs the deterministic pre-gate menus. Load this BASE only **after** the reasoning gate and via the router `RUNTIME-HOTFIX-V0.3.2.md`. An explicit **Play Now** selection shows the six-field canonical screen **before** the gate; only the Player's next reply (even partial or **Choose everything for me**) opens it. Customize First / Customize in Depth opens the gate upon selection. A self-contained narrative request that does not select Play Now may open the gate directly. Game Master FAST LIVE narrative help has the separate BOOTSTRAP exception and should not be delayed for full runtime loading.
+`BOOTSTRAP.md` alone governs deterministic pre-gate menus. Load this BASE only after the gate via the router. A bare Play Now choice shows the exact screen once; sufficient explicit delegation or existing PC and compatible system/mode opens directly under BOOTSTRAP precedence. A known alternative profile uses its own quickstart. Customize First / Customize in Depth open on selection. FAST LIVE narrative help retains the BOOTSTRAP exception, no full runtime preload.
 
 This BASE hardens existing CORE, PLAYER, PROTOCOLS and adapter rules. Source and active game rules govern game mechanics; later runtime deltas take precedence only on topics they explicitly modify. Do not infer that a runtime file has been loaded merely because this router mentions it. All listed runtime files are still dependencies until an alternative contract is deliberately engineered and regression-tested.
 

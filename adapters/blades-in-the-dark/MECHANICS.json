@@ -1,0 +1,131 @@
+{
+  "format": "DIV-MECHANICS-1",
+  "profile": "blades-in-the-dark",
+  "edition": "Blades in the Dark / 2017 base / SRD",
+  "records": [
+    {
+      "id": "FB-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "score_obstacle",
+        "flashback_requested"
+      ],
+      "owner": "player_proposes_GM_adjudicates",
+      "window": "before_choice",
+      "source": "https://bladesinthedark.com/planning-engagement",
+      "requires": [
+        "FB-02",
+        "FB-03"
+      ],
+      "rule": "During a score, the player may propose earlier preparation that affects the present situation. It cannot undo established facts.",
+      "teach": "A flashback lets you describe something you prepared earlier, even if you had not decided it at the start. The GM judges feasibility and cost; it does not change what has already happened."
+    },
+    {
+      "id": "FB-02",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "flashback_requested"
+      ],
+      "owner": "GM",
+      "window": "before_consent",
+      "source": "https://bladesinthedark.com/planning-engagement",
+      "requires": [],
+      "rule": "The GM sets the cost: 0 stress for ordinary, easily accessible actions, 1 for complex actions or unlikely opportunities, and at least 2 for elaborate preparation. A downtime activity costs 1 coin or 1 rep instead of stress. No roll, an action roll or a fortune roll may be appropriate.",
+      "teach": ""
+    },
+    {
+      "id": "FB-03",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "flashback_requested"
+      ],
+      "owner": "GM",
+      "window": "before_commit",
+      "source": "https://bladesinthedark.com/planning-engagement",
+      "requires": [],
+      "rule": "Do not use a flashback to negate an established event.",
+      "teach": ""
+    },
+    {
+      "id": "AR-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "action_roll_pending"
+      ],
+      "owner": "player_action_GM_position_effect",
+      "window": "before_roll",
+      "source": "https://bladesinthedark.com/action-roll",
+      "requires": [],
+      "rule": "When an obstacle makes an action risky or difficult, establish the goal and player-selected action, GM-set position and effect, applicable bonus dice, then roll.",
+      "teach": "Position tells you how much you risk; effect tells you what you can achieve. You choose the action."
+    },
+    {
+      "id": "AR-02",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "action_roll_pending"
+      ],
+      "owner": "player",
+      "window": "before_roll",
+      "source": "https://bladesinthedark.com/action-roll",
+      "requires": [],
+      "rule": "A teammate can provide one bonus die by taking 1 stress when applicable. For the other ordinary bonus die, pushing yourself (2 stress) and accepting a Devil’s Bargain are alternatives, not cumulative for that die; the accepted bargain applies regardless of the outcome. Verify any ability-specific bonuses.",
+      "teach": ""
+    },
+    {
+      "id": "DICE-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "action_roll_pending",
+        "resistance_pending"
+      ],
+      "owner": "agreed_roller",
+      "window": "on_roll",
+      "source": "https://bladesinthedark.com/core-system",
+      "requires": [],
+      "rule": "For the applicable procedure, take the highest die in a positive pool; two or more sixes are a critical. With a pool of zero or less, roll two d6 and take the lower result; no critical.",
+      "teach": ""
+    },
+    {
+      "id": "RES-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "resistance_pending"
+      ],
+      "owner": "player_chooses_GM_adjudicates",
+      "window": "before_consequence_finalized",
+      "source": "https://bladesinthedark.com/resistance-armor",
+      "requires": [],
+      "rule": "The player may resist a consequence once; the GM determines mitigation or avoidance and the attribute. Stress cost is 6 minus the resistance result; on a critical, clear 1 stress instead.",
+      "teach": "You can resist this consequence: the GM determines whether you reduce or avoid it; the roll determines stress cost, not whether resistance succeeds."
+    },
+    {
+      "id": "UX-01",
+      "kind": "PRODUCT_GUIDANCE",
+      "events": [
+        "score_obstacle",
+        "flashback_requested"
+      ],
+      "owner": "assistant",
+      "window": "before_choice",
+      "source": "core/CORE.md",
+      "requires": [],
+      "rule": "At the first useful opportunity for a beginner, explain flashbacks before their choice in a short out-of-character block with plausible examples and free alternatives. Do not incur costs or establish facts without a decision.",
+      "teach": ""
+    },
+    {
+      "id": "INT-01",
+      "kind": "PRODUCT_GUIDANCE",
+      "events": [
+        "action_roll_pending",
+        "resistance_pending"
+      ],
+      "owner": "assistant",
+      "window": "before_roll",
+      "source": "core/CORE.md",
+      "requires": [],
+      "rule": "Freeze pool and source. Never claim an unexecuted roll was generated; assign an ID and reuse a committed result on retry. Distinguish simulations and player-reported results from local draws.",
+      "teach": ""
+    }
+  ]
+}

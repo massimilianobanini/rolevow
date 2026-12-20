@@ -1,8 +1,8 @@
 {
   "format": "RV-RULES-INDEX-1",
   "authority": "SYSTEM-SUPPORT.md; parity/PROFILE-REGISTRY.json for local entry routing",
-  "scope": "Local adapter heading lookup only; Git blob pins shared with adapter audit. Upstream metadata not external source validation or licence grant.",
-  "source_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
+  "scope": "Local adapter and optional typed mechanics lookup; Git blob pins shared with adapter audit. Upstream metadata is not external source validation or licence grant.",
+  "source_commit": "6b8baa5693580e81f12679d8c78f9c0f41da0f41",
   "profiles": [
     {
       "id": "dnd_2014",
@@ -62,11 +62,15 @@
       "mode": "SRD",
       "entry_mode": "play",
       "path": "adapters/blades-in-the-dark/ADAPTER.md",
-      "git_blob": "a68373fac41de49c753b3e60cc49383f036afd25",
+      "git_blob": "471701c8fdc89500a38fdff2c17791fff50a7b87",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "9f82f163904f71e958e5ee92d356e03b94b25feb"
+      "upstream_git_blob": "a3a02ae7d48a28a28b33a2b2d3b3eb7c7812ea66",
+      "mechanics": {
+        "path": "adapters/blades-in-the-dark/MECHANICS.json",
+        "sha256": "eb8dae1ff8301aecc4484d73b99fb0b5270f02aaa72a0edfb499f67f36f87257"
+      }
     },
     {
       "id": "mork-borg",

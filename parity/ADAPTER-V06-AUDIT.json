@@ -91,15 +91,16 @@
       "upstream_mode": "play",
       "source_adapter": "b3c238a057dd972b89c55b46366de9ae3ec6a6aa",
       "source_quickstart": "55a632a3882ee53a0e1ea1f01bc19218df3fb423",
-      "reviewed_adapter": "a68373fac41de49c753b3e60cc49383f036afd25",
+      "reviewed_adapter": "471701c8fdc89500a38fdff2c17791fff50a7b87",
       "reviewed_quickstart": "ac1592dfb05e69611d194492e12f0d2f9ecf1076",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "ba45398e15f918a36ee8a1a122952c31b82d4284",
       "pre_teaching_reviewed_quickstart": "ac1592dfb05e69611d194492e12f0d2f9ecf1076",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
-      "current_upstream_adapter": "9f82f163904f71e958e5ee92d356e03b94b25feb",
-      "current_upstream_quickstart": "55a632a3882ee53a0e1ea1f01bc19218df3fb423"
+      "current_upstream_adapter": "a3a02ae7d48a28a28b33a2b2d3b3eb7c7812ea66",
+      "current_upstream_quickstart": "55a632a3882ee53a0e1ea1f01bc19218df3fb423",
+      "living_world_update_scope": "Translated selective SRD mechanics and advisory windows; no independent actual-play or new rights claim."
     },
     {
       "id": "brancalonia-5e2014",
@@ -633,6 +634,6 @@
   "onboarding_inventory_commit": "7f82b562443bccc5a7b5bba5c9c9bcc1911ddd31",
   "onboarding_upstream_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
   "pin_scope": "Current candidate adapter blobs; includes targeted Four Against Darkness textual routing correction. Historical semantic review scope and actual-play status unchanged.",
-  "current_upstream_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
-  "current_scope": "33 local route/mode/heading/numeric-marker screening and targeted review of condensed critical procedures. Not exhaustive translation or independent actual-play validation."
+  "current_upstream_commit": "6b8baa5693580e81f12679d8c78f9c0f41da0f41",
+  "current_scope": "Pinned public upstream delta and localized Blades selective review; existing review scopes and actual-play status retained."
 }

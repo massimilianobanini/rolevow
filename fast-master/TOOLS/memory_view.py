@@ -7,8 +7,8 @@ import unicodedata
 class Invalid(ValueError):
     pass
 
-KINDS = frozenset('npc location item clue objective commitment event knowledge'.split())
-PROVENANCE = frozenset('confirmed rumor belief inference proposal unknown'.split())
+KINDS = frozenset('npc location item clue objective commitment event knowledge statement decision'.split())
+PROVENANCE = frozenset('confirmed rumor belief inference proposal unknown reported'.split())
 STATES = frozenset(('open', 'closed', 'none'))
 KEYS = frozenset('id kind label aliases text provenance audience status source'.split())
 ID = re.compile(r'[A-Za-z0-9][A-Za-z0-9_.:-]{0,95}\Z')
@@ -53,6 +53,7 @@ def validate(projection):
         seen.add(key)
         for k, allowed in [('kind', KINDS), ('provenance', PROVENANCE), ('status', STATES)]:
             need(type(row[k]) is str and row[k] in allowed)
+        need((row['kind'] == 'statement') == (row['provenance'] == 'reported'))
         size += len(text(row['label'], 200)) + len(text(row['text'], MAX_TEXT)) + len(text(row['source'], 200))
         aliases = row['aliases']
         need(type(aliases) is list and len(aliases) <= 16)

@@ -10,7 +10,7 @@ from unittest.mock import patch
 import argparse,copy,json,random,subprocess,sys
 
 ROOT=Path(__file__).resolve().parents[1]
-UPSTREAM="86a3265f408028db1ac1c6e6ea789c49392d6186"
+UPSTREAM="6b8baa5693580e81f12679d8c78f9c0f41da0f41"
 
 def worker(root):
     root=Path(root).resolve()

@@ -10,7 +10,7 @@ This path remains named `RUNTIME-HOTFIX-V0.3.2.md` to preserve links from `START
 
 Before the reasoning gate, use **only `BOOTSTRAP.md`** for its deterministic, user-facing menus. Do not preload this router, `START-HERE.md`, the CORE, PLAYER, MASTER, adapters or any runtime contract while the user is merely choosing a role or entry mode.
 
-**Player — explicit Play Now:** choosing the **Play Now** entry (including option 1 in the Player start menu) **always** displays the exact, complete six-field **STEP 3** in `BOOTSTRAP.md` once, **even if the same message contains some preferences**. Only the **next player reply** with choices, a partial answer or **“Choose everything for me”** opens the gate. Never skip or amend that canonical screen. Once the player has replied, do not show it a second time.
+**Player — fast entry:** **P0 — fast entry without duplicate questions.** A bare Play Now choice (or option 1 in the Player start menu) shows STEP 3 exactly once, in plain text without extra tools. If preferences are partial and insufficient for direct entry, show it once and retain known fields; “Let’s begin” accepts the stated defaults. A request with system/edition, play mode and existing PC, or explicit delegation (“Choose everything for me”, “you decide”) without unresolved system/edition or material prerequisites, opens the gate directly. Explicit preferences override delegated defaults. A system name alone is not delegation to create a PC. A known alternative RPG opens the gate to its specific quickstart, not another global survey. For Other, resolve the system after the gate; use its own quickstart if known. **Precedence:** resume, material edition/prerequisite clarification, sufficient delegation or existing PC, known alternative quickstart, then global screen only if needed. No repeated screen or second confirmation after sufficient input.
 
 **Player — complete standalone play request:** a direct, independently specified narrative request **without explicitly selecting the Play Now entry** may open the gate and start play without the menu where the source rules allow. **Customize First / Customize in Depth** open the gate when selected; progressive configuration remains optional and interruptible.
 
@@ -78,7 +78,7 @@ After the system is known, consult the English **`SYSTEM-SUPPORT.md`** when revi
 
 ## 5. Cross-checks and stop conditions
 
-A. **Canonical onboarding:** `BOOTSTRAP.md`, `START-HERE.md` and `player/PLAYER.md` must contain the same six-field English Play Now text. Explicit Play Now must always show it once before loading runtime. Do not add graphic controls or a second confirmation.
+A. **Canonical onboarding:** BOOTSTRAP, START-HERE and player/PLAYER.md must contain identical six-field English Play Now text. Display it once only when required by the fast-entry contract. No graphics, extra preloading or second confirmation.
 
 B. **Dice consent:** a bare valid rolled number such as `1`, `2` or `14` is the **player's reported raw die result**, not a numbered option selection. Consent for AI dice requires an explicit **“Roll for me”** or equivalent. No AI-dice default even after “Choose everything for me”. Do not claim fair RNG or tools not actually used.
 

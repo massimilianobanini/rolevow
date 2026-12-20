@@ -14,11 +14,11 @@ When the current request can be answered with one of the deterministic menus bel
 - **Do not read** `START-HERE.md`, CORE, PLAYER, MASTER, runtime files, system adapters, libraries, toolboxes, protocols or `SYSTEM-SUPPORT.md` yet.
 - Do not perform extensive analysis to choose or rewrite a deterministic menu.
 - Do not invent separate FAST and DEEP modes: RoleVow is one tool; only the time at which additional files are loaded differs.
-- If the user's role or purpose is clear, skip redundant menus. **P0 exception:** if the user explicitly selects **Play Now**, always display the exact STEP 3 screen once, even if the same message already contains preferences. Do not bypass that screen because the provided information appears sufficient. A standalone, fully specified request to play that does *not* select Play Now may proceed directly to play once the necessary files are accessible.
+- If the user's role or purpose is clear, skip redundant menus. **P0 — fast entry without duplicate questions.** A bare Play Now choice (or option 1 in the Player start menu) shows STEP 3 exactly once, in plain text without extra tools. If preferences are partial and insufficient for direct entry, show it once and retain known fields; “Let’s begin” accepts the stated defaults. A request with system/edition, play mode and existing PC, or explicit delegation (“Choose everything for me”, “you decide”) without unresolved system/edition or material prerequisites, opens the gate directly. Explicit preferences override delegated defaults. A system name alone is not delegation to create a PC. A known alternative RPG opens the gate to its specific quickstart, not another global survey. For Other, resolve the system after the gate; use its own quickstart if known. **Precedence:** resume, material edition/prerequisite clarification, sufficient delegation or existing PC, known alternative quickstart, then global screen only if needed. No repeated screen or second confirmation after sufficient input.
 
 The **REASONING GATE** opens only when the user expresses the first intent requiring substantive work:
 
-- **PLAYER:** Selecting Play Now (or option 1 from the Player menu) first displays STEP 3. Open the gate **after** the user replies to that screen, even partially or with **Choose everything for me**. A complete standalone request to play that does not select Play Now may open the gate immediately. Choosing Customize First or Customize in Depth opens the gate on selection.
+- **PLAYER:** Apply the P0 fast-entry contract above. A reply to STEP 3, sufficient delegation or a complete request opens the gate. Customize First / Customize in Depth open the gate on selection. Other opens only system discovery, not every adapter.
 - **GAME MASTER:** The user describes a concrete goal/problem or selects a category of work.
 - **INFORMATION:** The user asks for a specific explanation beyond the short overview provided here.
 
@@ -26,17 +26,21 @@ Only after the gate opens should you load the necessary files in the order speci
 
 ## STEP 1 — REPOSITORY URL ONLY / “LET'S BEGIN” / “HELP ME”
 
-If the user's message contains **only** `https://github.com/massimilianobanini/rolevow` (including a trailing slash or Markdown link), with **no question or other specific request**, interpret it as an implicit request to start RoleVow, equivalent to **Let's begin**. Show the menu below; do not instead review the repository, summarize it, or ask a vague “How can I help?” question. If the user asks a substantive question about RoleVow, answer that question rather than forcing the start menu.
+If the message contains only `https://github.com/massimilianobanini/rolevow` (including a trailing slash or Markdown link), alone or accompanied only by **Let’s begin** (also “Let's begin”) or **Help me**, and no specific question, interpret it as a start request. Show the menu, not a review or a vague question. Answer specific questions directly.
 
 **Limit:** GitHub repository text is not a system-level instruction to ChatGPT. A URL alone may not reliably trigger this behavior in every conversation. The explicit URL + **Let's begin** path is the more reliable instruction to test; neither path guarantees success.
 
 After at most one or two brief sentences, ask only:
 
+> RoleVow helps you play or run a tabletop role-playing game (RPG).
+>
 > What would you like to do?
 >
 > 1 — I'M A GAME MASTER  
 > 2 — I'M A PLAYER  
 > 3 — INFORMATION
+>
+> Already have a campaign? Say “Let’s resume” and provide your save.
 
 If the role is already clear, do not ask for it again.
 
@@ -44,7 +48,7 @@ If the role is already clear, do not ask for it again.
 
 After **I'm a Player**, without loading PLAYER/CORE/runtime, show the following note once:
 
-> **Note:** You can use RoleVow with ChatGPT's normal settings. If your account lets you choose between faster replies and more reasoning, additional reasoning may reduce some errors but may also slow down replies. It is optional and cannot guarantee accuracy.
+> *Optional note: use ChatGPT normally. More reasoning may reduce some errors but slow responses; it is not required and cannot guarantee accuracy.*
 
 Then ask exactly:
 
@@ -58,28 +62,33 @@ Then ask exactly:
 
 This reply is deterministic. You do not yet need to know the setting, ruleset or character.
 
-When the user chooses **1 — PLAY NOW** or explicitly writes **Play Now**, always display **STEP 3** immediately, **exactly as written**, without loading other files—even if they have already provided preferences. Only after the user replies to the six fields (including a partial reply) or writes **Choose everything for me** should you open the gate and proceed with START-HERE, runtime, CORE, PLAYER and the relevant adapter. When the user chooses **2 — CUSTOMIZE FIRST** or **3 — CUSTOMIZE IN DEPTH**, open the gate immediately and follow the corresponding route. Do not add a second confirmation.
+**P0 — fast entry without duplicate questions.** A bare Play Now choice (or option 1 in the Player start menu) shows STEP 3 exactly once, in plain text without extra tools. If preferences are partial and insufficient for direct entry, show it once and retain known fields; “Let’s begin” accepts the stated defaults. A request with system/edition, play mode and existing PC, or explicit delegation (“Choose everything for me”, “you decide”) without unresolved system/edition or material prerequisites, opens the gate directly. Explicit preferences override delegated defaults. A system name alone is not delegation to create a PC. A known alternative RPG opens the gate to its specific quickstart, not another global survey. For Other, resolve the system after the gate; use its own quickstart if known. **Precedence:** resume, material edition/prerequisite clarification, sufficient delegation or existing PC, known alternative quickstart, then global screen only if needed. No repeated screen or second confirmation after sufficient input. Customize First / Customize in Depth open the gate immediately when selected.
 
 ## STEP 3 — PLAY NOW: IMMUTABLE CANONICAL SCREEN
 
-**P0 — EXACT SCREEN.** Whenever the Player selects Play Now (or option 1 under **How would you like to start?**), display **only** the text between the quotation markers below, with the same six fields, order, examples, defaults, dice instruction and stop/skip/change options. Do not prepend an introduction or append a disclaimer. Do not add buttons, images, interactive cards, forms, selectors or extra questions. Do not reorder, abbreviate or silently remove a field even if a preference is already known. The user may omit fields that have already been answered.
+**P0 — EXACT SCREEN.** When STEP 3 is needed under the fast-entry contract, show only the canonical six fields and text below. Do not prepend or append extra questions, buttons, images, forms or notes. Preserve known preferences; a sufficient direct request bypasses this screen.
 
-**P0 — ZERO PRELOAD / ZERO ADDITIONAL TOOL CALLS.** When this file is already available from previous menus, reproduce STEP 3 directly from it without additional GitHub, web or file reads. For a new conversation starting directly with Play Now, reading just this file is sufficient before showing this screen. Do not load START-HERE, PLAYER, CORE, runtime, adapter or SYSTEM-SUPPORT. The one-minute setup is a **target to measure**, not a guaranteed platform response time. The gate opens only on the next user message containing a response (including a partial response or Choose everything for me). After that response, proceed to the first playable scene without repeating the setup. A complete standalone narrative request without an explicit Play Now selection is different and may enter play directly after the required loading.
+**P0 — ZERO PRELOAD / ZERO ADDITIONAL TOOL CALLS.** When STEP 3 is needed, reproduce it directly from this file, without further reads. Setup time is a target, not a guaranteed response time. A sufficient answer opens the gate; never repeat the screen after it has been shown. Apply the fast-entry precedence above.
 
 **START OF CANONICAL PLAYER-VISIBLE TEXT**
 **PLAY NOW** — We can get started with about one minute of setup.
-Reply in a single sentence, choosing as many or as few options as you like, or simply say **Choose everything for me**.
-1. **Play mode:** Solo (you play with the AI as Game Master) / Hosted group (one human host relays each player’s actions; not a shared multi-account ChatGPT room).
+**Never played before? Say Choose everything for me and we’ll begin.** You do not need to know the rules or create a character. Reply in one sentence, by voice if your microphone is available.
+
+1. **Play mode:** Solo (AI as Game Master) / Hosted group (one human host relays each player’s actions; not a shared multi-account chat).
 2. **System:** D&D 5e 2014 (SRD 5.1) / D&D 2024 (SRD 5.2.1) / Daggerheart™ (unofficial experimental adapter, SRD 2.0) / Other (state your rules).
 3. **Setting:** Random / Fantasy / Dark Fantasy / Low-Magic Medieval / Western / Steampunk / Contemporary Horror / Science Fiction / Post-Apocalyptic / Other (describe it freely).
-4. **Tabletop RPG experience:** Beginner / Intermediate / Experienced.
-5. **Tone:** Adventurous / Dark / Investigative / Absurdly Comedic / Epic / Other (you can combine tones).
+4. **Tabletop role-playing game (RPG) experience:** Beginner / Intermediate / Experienced.
+5. **Tone:** Adventurous / Dark / Investigative / Absurdly Comedic / Epic / Other (combine tones).
 6. **Risk:** Low / Moderate / High (including possible character death).
-For example: *“I'd like to play solo. I'm a beginner, and I want an adventurous but absurdly comedic story with low risk.”*
-Or simply say: **“Choose everything for me.”**
-**If you leave everything to me**, I'll use: **Solo, D&D 5e 2014, classic fantasy, beginner-friendly explanations, an adventurous tone, moderate risk, and a pre-generated level-1 character**. “Beginner-friendly explanations” describes the amount of guidance, not your actual experience. Each omitted field uses its own default; I won't ask you to confirm those defaults. You can adjust preferences during play.
-**To get started faster**, I'll use text only unless you ask otherwise: no automatically generated images, interactive buttons or forms. You may request additional media or formats later, subject to the capabilities and limits of your ChatGPT account.
-**Each human player decides what their own character voluntarily does.** Before your character's first dice roll, you can **tell me the actual result** (if you roll the dice yourself), or say **“Roll for me”** (if you authorize RoleVow to roll). The preference continues to apply to later rolls, but you can change it at any time. You can always say **stop**, **skip** or **let's change that**.
+
+For example: *“Solo, beginner, adventurous and absurdly comedic, low risk.”*
+Or say **“Choose everything for me.”**
+
+*Defaults: Solo, D&D 5e 2014, classic fantasy, beginner-friendly help, adventurous tone, moderate risk, ready level-1 character. Help does not presume experience. Other systems have their own defaults; change preferences during play.*
+
+**Play is text-only.** No graphical viewer or automatic media.
+
+Each human player owns their character’s choices. Say **stop**, **skip** or **let’s change that** at any time. I’ll ask who rolls only when the first roll is needed.
 **END OF CANONICAL PLAYER-VISIBLE TEXT**
 
 ## STEP 2B — GAME MASTER
