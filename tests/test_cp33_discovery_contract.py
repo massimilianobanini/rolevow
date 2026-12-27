@@ -13,6 +13,12 @@ class CP33Discovery(unittest.TestCase):
             self.assertIn(p,s)
         self.assertIn('Explicit system delegation is not omission',read('player/PLAYER.md'))
         self.assertIn('No additional pre-gate reading',read('START-HERE.md').split('### Delegated system choice (post-gate)',1)[1])
+    def test_selective_discovery_reads(self):
+        s=read('BOOTSTRAP.md').split('### Discovery before PLAY',1)[1].split('When the gate opens for a PLAYER/GAME MASTER route',1)[0]
+        for marker in ('Start with SYSTEM-QUICKSTARTS.md only','SYSTEM-SUPPORT.md for relevant candidates','Open CATALOGO-GDR.md only','read a needed file once and reuse it','Never load all three by default'):
+            self.assertIn(marker,s)
+        q=read('SYSTEM-QUICKSTARTS.md').split('## Delegated system selection',1)[1]
+        self.assertIn('consult SYSTEM-SUPPORT.md only for relevant candidates',q)
     def test_all_new_genres(self):
         idx=json.loads(read('library/RULES-INDEX.json')); profiles=idx['profiles'][33:]; self.assertEqual(len(profiles),44)
         for r in profiles:
