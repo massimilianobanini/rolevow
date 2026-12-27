@@ -11,7 +11,12 @@
   async function copyPrompt(attempt){const value=generatedPrompt.value;
     // Restricted browsers can throw while accessing the clipboard API itself,
     // not only when writeText rejects. Always fall back or report failure.
-    try{if(navigator.clipboard&&typeof navigator.clipboard.writeText==="function"){await navigator.clipboard.writeText(value);return true;}}catch(_){}
+    let timer;
+    try{if(navigator.clipboard&&typeof navigator.clipboard.writeText==="function"){
+      // A stalled permission/API request must not lock the dialog or leave a blank tab.
+      const copied=await Promise.race([Promise.resolve(navigator.clipboard.writeText(value)).then(()=>true,()=>false),new Promise(resolve=>{timer=setTimeout(()=>resolve(false),1500);})]);
+      if(copied&&!attempt.cancelled)return true;
+    }}catch(_){}finally{clearTimeout(timer);}
     if(attempt.cancelled)return false;try{generatedPrompt.focus();generatedPrompt.select();if(document.execCommand("copy"))return true;}catch(_){}return false;}
   document.querySelectorAll("[data-start-rolevow]").forEach(button=>button.addEventListener("click",openPrompt));
   closeButton.addEventListener("click",closePrompt);

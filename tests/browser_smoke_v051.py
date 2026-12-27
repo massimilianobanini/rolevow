@@ -65,6 +65,24 @@ def browser_checks():
             page.evaluate("window.__resolveCopy()")
             page.wait_for_function("document.getElementById('copy-and-open').disabled===false")
             assert page.evaluate("window.__navigations")==0
+            # A clipboard promise may never settle (permissions or browser failure).
+            # Bound the wait and handle both legacy fallback outcomes; late replies
+            # must not navigate a second time or affect a subsequent attempt.
+            for fallback in (False, True):
+                page.evaluate("""fallback=>{window.__closedTabs=0;window.__navigations=0;
+                    Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>new Promise(resolve=>window.__lateCopy=resolve)}});
+                    document.execCommand=()=>fallback;
+                    window.open=()=>({closed:false,opener:null,close(){if(!this.closed){window.__closedTabs++;this.closed=true;}},location:{replace(url){if(url==='https://chatgpt.com/')window.__navigations++;}}});}""", fallback)
+                buttons.first.click()
+                page.locator("#copy-and-open").click()
+                page.wait_for_function("document.getElementById('copy-and-open').disabled===false", timeout=4000)
+                assert page.evaluate("window.__closedTabs")==int(not fallback)
+                assert page.evaluate("window.__navigations")==int(fallback)
+                assert ("Message copied" if fallback else "Copying failed") in page.locator("#copy-status").inner_text()
+                page.evaluate("window.__lateCopy()")
+                page.wait_for_timeout(50)
+                assert page.evaluate("window.__navigations")==int(fallback)
+                page.keyboard.press("Escape")
             assert not errors,errors
             page.close()
             print(f"PASS browser viewport {width}: landing modal, clipboard and popup fallback",flush=True)
