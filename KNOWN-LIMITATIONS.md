@@ -12,7 +12,7 @@ The complete English test candidate is published for controlled technical playte
 | Area | Current public technical scope | Evidence/status |
 |---|---|---|
 | Platform | ChatGPT text conversations | **Planned; English runtime not deployed or tested end-to-end** |
-| Player route | 33 scoped profiles with play, conditional or table-assistance mode; prominent D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0); one-host group only where appropriate | **Draft implementation only; NOT VALIDATED** |
+| Player route | 77 scoped profiles with play, conditional or table-assistance mode; prominent D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0); one-host group only where appropriate | **Draft implementation only; NOT VALIDATED** |
 | Game Master route | Bounded quick improvisation, prep help, published-adventure assistance where sources are available | **Draft; NOT VALIDATED in live English sessions** |
 | D&D 2024/SRD 5.2.1 | Private edition-specific adapter prepared | **NOT ENGLISH GAMEPLAY VALIDATED** |
 | Daggerheart/SRD 2.0 | Unofficial experimental adapter | **NOT ENGLISH GAMEPLAY VALIDATED** |
@@ -86,7 +86,7 @@ The RoleVow English programme is **ACTIVE since 19 November 2026 (Europe/Rome)**
 
 ## V0.5.1 consolidation scope
 
-All 33 quickstarts are available as experimental entry paths, not as evidence of full system emulation. [Catalog](CATALOGO-GDR.md), [support matrix](SYSTEM-SUPPORT.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md) govern actual modes. The optional PEE and integrity modules load only after gate and real need. Brancalonia has 66 English indexed companions; the original cultural sources, unindexed specialist material and the Master PDF retain Italian content. No complete localization, rules fidelity or legal approval is asserted. The candidate 1.1 financial policy is not active. The actual published [terms](guarantee/TERMS.md) remain unchanged.
+All 77 quickstarts are available as experimental entry paths, not as evidence of full system emulation. [Catalog](CATALOGO-GDR.md), [support matrix](SYSTEM-SUPPORT.md) and [quickstart contract](SYSTEM-QUICKSTARTS.md) govern actual modes. The optional PEE and integrity modules load only after gate and real need. Brancalonia has 66 English indexed companions; the original cultural sources, unindexed specialist material and the Master PDF retain Italian content. No complete localization, rules fidelity or legal approval is asserted. The candidate 1.1 financial policy is not active. The actual published [terms](guarantee/TERMS.md) remain unchanged.
 
 ## V0.6 candidate spatial scope
 The map rendering engine and viewer are intentionally excluded. Optional numerical geometry, known-view data and text descriptions remain. No automatic 3D, SVG, HTML or VTT map. Landing and ordinary functional interfaces are not gameplay maps.
@@ -100,3 +100,5 @@ The updated optional V0.2 integrity journal, Campaign Vault, Rules Lookup and ad
 Selective structured data covers a few Blades 2017/SRD procedures, advisory preflight, local Journal checkpoints with caller-supplied context, statement projections and revised instructions. These are not automatic chat integration, authentication, truth verification, a graph database or a universal RAW engine. Local archives preserve validated versions/patches but do not remove live Journal bounds (4,096 events, 8 MB, 512 entries per category); no live rotation. Local verification does not prove availability in another chat or cloud persistence. Context outside migrated Journal is not semantically verified. Hearing a statement does not prove its contents. Conventional inherited support references do not measure rules accuracy, enjoyment or autonomous play. English independent actual play, TtFP, latency, error reduction and satisfaction remain NOT_RUN / NOT MEASURED. No change to guarantees, licenses, transport or support boundaries.
 
 Compatible Italian Journal snapshots can be restored in English with unchanged roll fingerprints. The pinned Italian engine can read an English checkpoint, but may reject retry of an English-origin roll because it reconstructs the localized event reason. Never reroll; use the existing committed receipt and reconcile, or stop. Bidirectional retry is not claimed.
+
+CP33 parity candidate: 44 new experimental independent-assistance paths; no full RAW or autonomous-play promise. No independent English playtest or external licence revalidation inferred from static tests.

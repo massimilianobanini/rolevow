@@ -4,7 +4,7 @@ You do not need to know game names. Describe the adventure you want. If you alre
 
 Examples: classic fantasy growth D&D 2014/2024 (different editions), group consequences Daggerheart; mystery Call of Cthulhu, altered reality Yellow King, community Kids on Bikes; Italian rogue comedy Brancalonia or tiny-scale Mausritter; tactical team Draw Steel table assistance versus explicitly original Heroic Tactics. For a guarded entrance: D&D abilities/items/negotiation, 7th Sea bold deeds and opportunities, CoC clues, Blades crew risk and prep, Not the End traits and chosen risk. Illustrative, not exclusive mechanics or official scenario.
 
-## All 33 profiles (only on request)
+## Existing 33 profiles (full 77-route list below; only on request)
 | Game | Experience | Mode |
 |---|---|---|
 | [D&D 2014 / SRD 5.1](adapters/5e-srd51/QUICKSTART.md) | D&D 2014 fantasy adventure | play |
@@ -32,7 +32,7 @@ Examples: classic fantasy growth D&D 2014/2024 (different editions), group conse
 | [Legend of the Five Rings / FFG 5e 2018](adapters/l5r-5e-2018/QUICKSTART.md) | Samurai duty and intrigue | conditional |
 | [Sine Requie / Anno XIII Gold 2011](adapters/sine-requie/QUICKSTART.md) | Survival and horror | conditional |
 | [Blades in the Dark / 2017 base / SRD](adapters/blades-in-the-dark/QUICKSTART.md) | Heists and consequences | play |
-| [MÖRK BORG / English 2019 core, classless](adapters/mork-borg/QUICKSTART.md) | Apocalyptic dark fantasy | play |
+| [MÖRK BORG / English 2019 core, classless](adapters/mork-borg/QUICKSTART.md) | Apocalyptic dark fantasy — table assistance only | assist |
 | [Dungeonslayers 3.5 / EN 2009, local NC-SA](adapters/dungeonslayers-35/QUICKSTART.md) | Tactical fantasy and exploration | play |
 | [Dungeonslayers 4 / EN 2012, local NC-SA](adapters/dungeonslayers-4/QUICKSTART.md) | Tactical fantasy and exploration | play |
 | [7th Sea / 2e Core](adapters/7th-sea-2e/QUICKSTART.md) | Swashbuckling, intrigue and maritime adventure | conditional |
@@ -42,3 +42,57 @@ Examples: classic fantasy growth D&D 2014/2024 (different editions), group conse
 | [The Yellow King / QuickShock GUMSHOE SRD v3](adapters/yellow-king-rpg/QUICKSTART.md) | Mystery, horror and surrealism | play |
 
 Modes: play = experimental within verified scope, conditional = verify actual rules/data or assist, assist = table/facilitator help, not autonomous play. No support guarantee. Lex Arcana and Dungeonslayers editions distinct; Family & Mixed Age is an overlay. If game unknown ask name/edition or desired experience, no fabricated score. For an original RPG choose GM option 6 Design Lab.
+
+## 44 new experimental assisted routes
+
+Not autonomous play. Confirm scope and material prerequisites. No automatic selection for PLAY.
+
+| Profile | Identity | Entry mode |
+|---|---|---|
+| [Everyone Is John / 2002 original](adapters/everyone-is-john-2002/QUICKSTART.md) | Competitive comedy and shared control | assist |
+| [Ars Magica / 5e Standard](adapters/ars-magica-5e-standard/QUICKSTART.md) | Magic, covenants and long-term projects | assist |
+| [Breathless / 2e core](adapters/breathless-2e/QUICKSTART.md) | Survival under pressure | assist |
+| [The Wildsea / Free Basic Rules 2023](adapters/wildsea-basic-2023/QUICKSTART.md) | Exploration, crew and fantastic navigation | assist |
+| [City of Mist / original core 2017–2018](adapters/city-of-mist-original/QUICKSTART.md) | Supernatural noir and identity | assist |
+| [Pokérole / Corebook 2.0 WIP](adapters/pokerole-2e/QUICKSTART.md) | Adventure, bonds and familiarity with the game world | assist |
+| [Mythic Game Master Emulator / second edition](adapters/mythic-gme-2e/QUICKSTART.md) | Oracles and solo continuity | assist |
+| [Ryuutama / Natural Fantasy Roleplay EN](adapters/ryuutama-en/QUICKSTART.md) | Travel, nature and wonder | assist |
+| [Cryptid Creeks / 2024](adapters/cryptid-creeks-2024/QUICKSTART.md) | Mystery, community and cozy horror | assist |
+| [Critical Sanctuary / Season 1 EN](adapters/critical-sanctuary-en/QUICKSTART.md) | Episodic fantasy adventure | assist |
+| [Fate of Cthulhu / original core](adapters/fate-of-cthulhu/QUICKSTART.md) | Horror, time and consequences | assist |
+| [Pathfinder / 2e Remaster](adapters/pathfinder-2e-remaster/QUICKSTART.md) | Tactical fantasy and team choices | assist |
+| [Cthulhu Confidential / original GUMSHOE One-2-One](adapters/cthulhu-confidential/QUICKSTART.md) | Horror investigation for investigator and GM | assist |
+| [Broken Compass / legacy Quickstart 2020](adapters/broken-compass-2020/QUICKSTART.md) | Pulp action, treasure and expeditions | assist |
+| [Bluebeard’s Bride / original base edition](adapters/bluebeards-bride/QUICKSTART.md) | Psychological horror and shared narrative authority | assist |
+| [Spire / The City Must Fall core](adapters/spire-core/QUICKSTART.md) | Political intrigue and social conflict | assist |
+| [The One Ring / second edition](adapters/one-ring-2e/QUICKSTART.md) | Travel, fellowship and mythic adventure | assist |
+| [Dolmenwood / core, edition to be confirmed by table](adapters/dolmenwood/QUICKSTART.md) | Fairytale exploration and frontier | assist |
+| [The End of the World / FFG/Edge line](adapters/end-of-the-world-ffg/QUICKSTART.md) | Survival and contemporary crises | assist |
+| [Vaesen / core 2020](adapters/vaesen-2020/QUICKSTART.md) | Folklore and investigation | assist |
+| [Wilderfeast / Quickstart 1.4](adapters/wilderfeast-qs14/QUICKSTART.md) | Hunting, cooking and ecology | assist |
+| [Heart: The City Beneath / original core](adapters/heart-core/QUICKSTART.md) | Horror and underground exploration | assist |
+| [Nobi Nobi: Thriller / English rules](adapters/nobi-nobi-thriller-en/QUICKSTART.md) | Light horror and rotating narration | assist |
+| [Cowboy Bebop / original Quickstart](adapters/cowboy-bebop-quickstart/QUICKSTART.md) | Space adventure, music and bounties | assist |
+| [Brindlewood Bay / short English rules](adapters/brindlewood-bay-short/QUICKSTART.md) | Ensemble mystery and community life | assist |
+| [Lovecraftesque / first edition](adapters/lovecraftesque-1e/QUICKSTART.md) | Slow horror and shared narration | assist |
+| [Wanderhome / original core](adapters/wanderhome/QUICKSTART.md) | Travel, relationships and contemplative storytelling | assist |
+| [Household / second edition Fortune System](adapters/household-2e/QUICKSTART.md) | Small-scale adventure, intrigue and fairytale | assist |
+| [Warhammer Fantasy Roleplay / fourth edition](adapters/wfrp4/QUICKSTART.md) | Dark fantasy, investigation and survival | assist |
+| [Dark Heresy / second edition FFG 2014](adapters/dark-heresy2e/QUICKSTART.md) | Inquisitorial investigation and danger | assist |
+| [Wrath & Glory / Cubicle 7 revision 2020](adapters/wrath-glory-2020/QUICKSTART.md) | Team action and pressure | assist |
+| [Imperium Maledictum / core 2023](adapters/imperium-maledictum-2023/QUICKSTART.md) | Investigation, assignments and power relationships | assist |
+| [Shadowdark / original core](adapters/shadowdark/QUICKSTART.md) | Old-school exploration and resources | assist |
+| [Root: The Roleplaying Game / original core](adapters/root-rpg/QUICKSTART.md) | Adventure, factions and conflict | assist |
+| [Don't Rest Your Head / core EN 2006](adapters/non-cedere-al-sonno-2006/QUICKSTART.md) | Dreamlike horror and pressure | assist |
+| [Star Wars FFG / EotE/AoR/FaD lines, explicit selection](adapters/star-wars-ffg/QUICKSTART.md) | Space adventure and teamwork | assist |
+| [Rōnin / Bare Bones / core 2024, confirm](adapters/ronin/QUICKSTART.md) | Samurai, peril and wandering | assist |
+| [Vampire: The Masquerade / fifth edition V5](adapters/vampiri-v5/QUICKSTART.md) | Intrigue, identity and personal horror | assist |
+| [Hunter: The Reckoning / fifth edition 2022](adapters/hunter-h5/QUICKSTART.md) | Investigation and supernatural threat | assist |
+| [Werewolf: The Apocalypse / fifth edition W5](adapters/werewolf-w5/QUICKSTART.md) | Relationships, conflict and ecology | assist |
+| [Green Oaks / base Briscola / Super Tombola by explicit choice](adapters/green-oaks-2022/QUICKSTART.md) | Absurd comedy and mishaps | assist |
+| [Fabula Ultima / core IT 1.4 / EN 1.1, explicit choice](adapters/fabula-ultima/QUICKSTART.md) | Ensemble JRPG-style fantasy | assist |
+| [Dragonbane / original core](adapters/dragonbane/QUICKSTART.md) | Fantasy, exploration and party | assist |
+| [Troika! / core, version to confirm](adapters/troika/QUICKSTART.md) | Surreal travel and strange encounters | assist |
+
+## Let RoleVow choose the system
+Say “choose the system for me” or “random system” and describe the adventure. The choice is relevance-based among eligible paths, not a blind draw. If you just want comparison, offer 2–3 alternatives. An explicit system is never silently replaced. See [Delegated system selection](SYSTEM-QUICKSTARTS.md#delegated-system-selection--relevance-after-the-gate) and [support matrix](SYSTEM-SUPPORT.md).

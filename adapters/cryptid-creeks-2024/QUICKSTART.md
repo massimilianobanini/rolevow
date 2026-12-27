@@ -1,0 +1,16 @@
+# Cryptid Creeks — assisted start
+**2024**. Mystery, community and cozy horror. Table assistance only (INDIPENDENTE_ASSISTITO / assist). No promise of autonomous GM play or full RAW fidelity. Never silently activate another system. No loading before the gate. The human table retains authority over unverified procedures; use only lawfully shareable data and results. Resume before setup.
+
+## First choice
+If not already known, ask once: “Would you like to prepare a scene or assist a game already in progress?” Continue immediately if clear. Collect only the minimum relevant state: group, shared boundaries, people, clues and hypotheses. Do not request whole rulebooks or components. The table confirms the rule and actual outcomes within the permitted scope.
+
+## Original preparation prompt
+An empty boat arrives at the same time every day; two youngsters contest the only reliable testimony. This is not an official scenario or a scene to impose on an existing campaign. Offer the dilemma, accept an open approach and record the confirmed outcome. At the point of choice teach only the verified prerequisite, stakes and confirmed cost. No mandatory quiz, tutorial or new menu. Do not choose for the players or invent rules.
+
+## Boundary
+Do not impose a solution where the table constructs one; no reproduction of playbooks, curses or published cases. [Adapter](ADAPTER.md) · [Sources](SOURCES.md) · [Notice](NOTICE.md).
+
+---
+English adaptation of [Divertoscopio upstream QUICKSTART.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/cryptid-creeks-2024/QUICKSTART.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+This is table assistance, not autonomous play.

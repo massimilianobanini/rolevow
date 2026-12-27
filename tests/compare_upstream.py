@@ -10,7 +10,7 @@ from unittest.mock import patch
 import argparse,copy,json,random,subprocess,sys
 
 ROOT=Path(__file__).resolve().parents[1]
-UPSTREAM="6b8baa5693580e81f12679d8c78f9c0f41da0f41"
+UPSTREAM="4de7b730b691338e2d68f59a71c93e738847ff2d"
 
 def worker(root):
     root=Path(root).resolve()
@@ -188,7 +188,7 @@ def main():
     if sha!=UPSTREAM:raise SystemExit("Incorrect upstream revision: "+sha)
     def run(root):
         return json.loads(subprocess.check_output([sys.executable,str(Path(__file__).resolve()),"--worker",str(root)],text=True,timeout=240))
-    # Pin all 33 upstream adapter and quickstart blobs, independently of local hashes.
+    # Pin all 77 upstream adapter and quickstart blobs, independently of local hashes.
     audit=json.loads((ROOT/"parity/ADAPTER-V06-AUDIT.json").read_text())
     index=json.loads((ROOT/"library/RULES-INDEX.json").read_text())
     assert audit["current_upstream_commit"]==sha==index["source_commit"]
@@ -199,7 +199,8 @@ def main():
             actual=subprocess.check_output(["git","-C",str(upstream),"rev-parse","HEAD:"+path],text=True).strip()
             assert actual==row[key],path
             if name=="ADAPTER.md":assert actual==source_rows[path]["upstream_git_blob"],path
-    print("PASS 33 adapter + 33 quickstart upstream pins",flush=True)
+            else:assert actual==source_rows[path.replace("QUICKSTART.md","ADAPTER.md")]["upstream_quickstart_git_blob"],path
+    print("PASS 77 adapter + 77 quickstart upstream pins",flush=True)
     a=run(upstream);b=run(ROOT)
     for key in a:
         if a[key]!=b[key]:raise AssertionError("Cross-repository mismatch: "+key)

@@ -113,3 +113,25 @@ def review_blades_window(event,context,*,expected_edition,scope_confirmed=False,
         if context.get('player_consented') is not True or context.get('dice_source_confirmed') is not True:reasons.append('Wait for choice and roll source')
         status='STOP' if reasons else 'REVIEW_WITH_ADAPTER'
     return {'status':status,'reasons':reasons,'records':info['records'],'applied':False,'roll_generated':False}
+
+# CP33: optional scoped metadata; imports happen only on explicit post-gate calls.
+def lookup_calculator(profile, *, expected_edition, gate_passed=False, scope_confirmed=False, root=ROOT):
+    if __package__:
+        from .route_preflight import lookup_calculator as scoped
+    else:
+        from route_preflight import lookup_calculator as scoped
+    return scoped(profile, expected_edition=expected_edition, gate_passed=gate_passed, scope_confirmed=scope_confirmed, root=root)
+
+def lookup_bibliography(profile, *, trigger, expected_edition, gate_passed=False, scope_confirmed=False, root=ROOT):
+    if __package__:
+        from .route_preflight import lookup_bibliography as scoped
+    else:
+        from route_preflight import lookup_bibliography as scoped
+    return scoped(profile, trigger=trigger, expected_edition=expected_edition, gate_passed=gate_passed, scope_confirmed=scope_confirmed, root=root)
+
+def lookup_generic_calculator(tool, *, gate_passed=False, scope_confirmed=False, root=ROOT):
+    if __package__:
+        from .route_preflight import lookup_generic_calculator as scoped
+    else:
+        from route_preflight import lookup_generic_calculator as scoped
+    return scoped(tool, gate_passed=gate_passed, scope_confirmed=scope_confirmed, root=root)

@@ -2,7 +2,7 @@
   "format": "RV-RULES-INDEX-1",
   "authority": "SYSTEM-SUPPORT.md; parity/PROFILE-REGISTRY.json for local entry routing",
   "scope": "Local adapter and optional typed mechanics lookup; Git blob pins shared with adapter audit. Upstream metadata is not external source validation or licence grant.",
-  "source_commit": "6b8baa5693580e81f12679d8c78f9c0f41da0f41",
+  "source_commit": "4de7b730b691338e2d68f59a71c93e738847ff2d",
   "profiles": [
     {
       "id": "dnd_2014",
@@ -19,7 +19,20 @@
       },
       "notice": "THIRD-PARTY-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "3c38c240b0ee1d066fa1e13a3a9dccc6932ade62"
+      "upstream_git_blob": "3c38c240b0ee1d066fa1e13a3a9dccc6932ade62",
+      "sha256": "a1babce3c1cacf23d34aaba06cd110f9f9088291e4f52c7d0431c74bcb65d529",
+      "quickstart": {
+        "path": "adapters/5e-srd51/QUICKSTART.md",
+        "sha256": "cf7a0161cb6a4d32050c2c0feb55bbdc08aa1f6cdd8f2dbf027d0644642ccd43",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/5e-srd51/REFERENCES.md",
+        "sha256": "f9091ddc6450cedcbee68a6cb19590794bab886308db933c18a3165c692e2268",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "7d33726031173e472a50b0a8256f062772d9476a"
     },
     {
       "id": "dnd_2024",
@@ -36,7 +49,20 @@
       },
       "notice": "THIRD-PARTY-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "956681462a0ffb4787daf1e042ec676083073cd3"
+      "upstream_git_blob": "956681462a0ffb4787daf1e042ec676083073cd3",
+      "sha256": "521e96bfa5e6638502ed0d0c7a7699bea6ae260e362ae8b3dd38f83b580d83cb",
+      "quickstart": {
+        "path": "adapters/5e-srd521/QUICKSTART.md",
+        "sha256": "792d55b0643db17d14cf27a0a8af9206865c517bcac3bff9975b55b4982e19f5",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/5e-srd521/REFERENCES.md",
+        "sha256": "5f79a658a9d66d7e30910c43264bfadf76fbbcc18c778e2451a0e45b3b0fc07d",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "141144b308a53957003784ddc5512db7c06159e0"
     },
     {
       "id": "daggerheart_srd20",
@@ -44,7 +70,7 @@
       "mode": "LEGACY",
       "entry_mode": "play",
       "path": "adapters/dh-srd20/ADAPTER.md",
-      "git_blob": "ec247e79ebabbc1a0d86029e101c374cc8e721cd",
+      "git_blob": "ef331cc647a8d27d7939429a5d99e19d3f457d41",
       "source_metadata": {
         "source": "https://www.daggerheart.com/srd/",
         "version": "SRD 2.0",
@@ -54,7 +80,20 @@
       },
       "notice": "THIRD-PARTY-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "a3f76b68e876dd11c0cdc0c3b390d8350e8610f7"
+      "upstream_git_blob": "a3f76b68e876dd11c0cdc0c3b390d8350e8610f7",
+      "sha256": "b3f5f5460a62b6cdc43a905642a16cf900432c8d07071124e81bc49b46c7f012",
+      "quickstart": {
+        "path": "adapters/dh-srd20/QUICKSTART.md",
+        "sha256": "9b28da62b88592c2f1bc32bf2cca0104c389f30cc3020ad5d29983fc5cf84a85",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/dh-srd20/REFERENCES.md",
+        "sha256": "197bcf8111e0abf80477cd6807c166716c3b4e5bf2d630529a41451af5e6c7e0",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "77400696053148aaae52a40cf4fc55d92d1bdca2"
     },
     {
       "id": "blades-in-the-dark",
@@ -70,19 +109,45 @@
       "mechanics": {
         "path": "adapters/blades-in-the-dark/MECHANICS.json",
         "sha256": "eb8dae1ff8301aecc4484d73b99fb0b5270f02aaa72a0edfb499f67f36f87257"
-      }
+      },
+      "sha256": "7fe39f94f248c176d24c5f3d75a8e854ec45901539a6ffaac9ac236bd52780c2",
+      "quickstart": {
+        "path": "adapters/blades-in-the-dark/QUICKSTART.md",
+        "sha256": "73002bc745b8f66230367c1622c35e0ec439c246968f530c29699b0babf8bbaf",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/blades-in-the-dark/REFERENCES.md",
+        "sha256": "569034364af6f404da2c97c908b3d16b4d4b133ecbf9f72f9ee43ad7040a5374",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "55a632a3882ee53a0e1ea1f01bc19218df3fb423"
     },
     {
       "id": "mork-borg",
       "edition": "MÖRK BORG / English 2019 core, classless",
-      "mode": "COMPATIBILITA",
-      "entry_mode": "play",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
       "path": "adapters/mork-borg/ADAPTER.md",
-      "git_blob": "4d1c48b13c7ae7a8a18ece1f127aced6ab0de1c0",
+      "git_blob": "ffb01a90983b38633deca249e6f86b3734760880",
       "source_metadata": null,
-      "notice": "ADAPTER-NOTICES.md",
-      "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "1bf89754608721d4502225a0f84abae2d396b392"
+      "notice": "adapters/mork-borg/NOTICE.md",
+      "review": "Independent assistance only; no new grant",
+      "upstream_git_blob": "1672b9defb0df094e534ba60da714eb4a46bf426",
+      "sha256": "01c573745a3ab948534a61d1a11f70e42a37e270824663c735294bf840b90294",
+      "quickstart": {
+        "path": "adapters/mork-borg/QUICKSTART.md",
+        "sha256": "0b1606c51071cb2f3c0149f96bc3bfd3d87cbbf2505847f4c74781a6a232110f",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/mork-borg/REFERENCES.md",
+        "sha256": "188b78684a13e2166a6be51cc09b5c003f5ae5578812f68806bb1907d7c6fd61",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "e7c5d1486e0b9b04da16fd4b3597d636b552470b"
     },
     {
       "id": "mausritter",
@@ -94,7 +159,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "1aef0b7702cf004db7e76cfec49114cd606a3fe0"
+      "upstream_git_blob": "1aef0b7702cf004db7e76cfec49114cd606a3fe0",
+      "sha256": "a7c959e22935a9ccdb630ccb6e2baa8d601b635198022eb5b6c3a9fdc5ec8ba9",
+      "quickstart": {
+        "path": "adapters/mausritter/QUICKSTART.md",
+        "sha256": "e5441da5f72b0070aff8bc724c29b1aadde78711f3b47a93981cc1d1b26914fb",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/mausritter/REFERENCES.md",
+        "sha256": "51c2c27c20509b165f6baf41c4eba9daf6c4bf38018ef19f9a35db9405c33260",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "f4c386c09d7f4d9e98ac79b648b414df65c8902a"
     },
     {
       "id": "dungeonslayers-35",
@@ -106,7 +184,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "28c8f4fd3d85b37667a32c30700f8a8de2f1b59b"
+      "upstream_git_blob": "28c8f4fd3d85b37667a32c30700f8a8de2f1b59b",
+      "sha256": "37cd0d8d018ce753f9712dba1780c0673a29e3f4efe072edc2fd33ff981a4435",
+      "quickstart": {
+        "path": "adapters/dungeonslayers-35/QUICKSTART.md",
+        "sha256": "eebbbadc0e9df18fa3960af5363391be5398390ea4569c14bf7a21c9714cd3c7",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/dungeonslayers-35/REFERENCES.md",
+        "sha256": "99ca5c286be4251140cb53ff57e2d70b9915c10bf78c0f20af2ad3c4f9c15efe",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "0c3cdfffd9799cdf3fd8d98f607fdca081529770"
     },
     {
       "id": "dungeonslayers-4",
@@ -118,7 +209,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "089fc1c4ef242c4dfe1808bb15a0ccfaf58ce823"
+      "upstream_git_blob": "089fc1c4ef242c4dfe1808bb15a0ccfaf58ce823",
+      "sha256": "b4f8625750ffbdaa7bd7ad10aeddcbd36bed9ccaa7bd8338d43cfd018d067789",
+      "quickstart": {
+        "path": "adapters/dungeonslayers-4/QUICKSTART.md",
+        "sha256": "d77b47398fd2e8343a9f837971f4cb745cc590feb1e9bd6ffb7dc9e3a8102305",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/dungeonslayers-4/REFERENCES.md",
+        "sha256": "50b765b7052f239d3ffe440b325f808d503a55d8b1b010b0bc93b1fc758e9c40",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "7cf29a3ec5d0aaf4484c861598a5827ff119e517"
     },
     {
       "id": "not-the-end",
@@ -130,7 +234,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "19b22e7a8a522eea5cc35a8e859d6eed5e95da85"
+      "upstream_git_blob": "19b22e7a8a522eea5cc35a8e859d6eed5e95da85",
+      "sha256": "17b8327eadac33864e5e103e9754605ec703278a44cbe54348688a737a37844d",
+      "quickstart": {
+        "path": "adapters/not-the-end/QUICKSTART.md",
+        "sha256": "c518b4bc7705cdd8347a81f1feba7e46cc38bb4580217789e5b73e1b0a843874",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/not-the-end/REFERENCES.md",
+        "sha256": "a9ea533d33117b882177f7241d4b5009f248aedda37278e2d3f4f5e8a0e7b7ff",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "465140ca7e5da0377a7a0b863299b1ec12c1fff2"
     },
     {
       "id": "brancalonia-5e2014",
@@ -138,11 +255,24 @@
       "mode": "INDIPENDENTE_ASSISTITO",
       "entry_mode": "conditional",
       "path": "adapters/brancalonia-5e2014/ADAPTER.md",
-      "git_blob": "da29e74cee37890b5761d344f81f39e1caaf9044",
+      "git_blob": "f9573cdb96beab1a7477da949992d1f9b779ea07",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "40a116ec70f99e62e74657461441e494b5e14c7a"
+      "upstream_git_blob": "c0c5cb723d269de48d2497cec2e39036b2049270",
+      "sha256": "0ae725cd69ff48b9e6280aee6c5539e02e78481e2429869c2cd9d0dd35d90bd8",
+      "quickstart": {
+        "path": "adapters/brancalonia-5e2014/QUICKSTART.md",
+        "sha256": "de1e8003cffacf932477a21f0659d26303abc5cfc15c567c99edae99a29f3cc8",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/brancalonia-5e2014/REFERENCES.md",
+        "sha256": "b18ad5e8c1d945e13c1af62a094a528030ef9481549122219856cc8c241ae233",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "f2b67557221f17b71bac905b9a98193f7804edd7"
     },
     {
       "id": "four-against-darkness",
@@ -154,7 +284,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "cf04a214845967832f4773e56510124f0a990523"
+      "upstream_git_blob": "cf04a214845967832f4773e56510124f0a990523",
+      "sha256": "2fb6c5c17f31703063abcfc57063eb8b3e00a502ebee300100678379cff63a5a",
+      "quickstart": {
+        "path": "adapters/four-against-darkness/QUICKSTART.md",
+        "sha256": "a00e258f71bae524fa578e3ef91385e2a62c40bb785b96c53294addc2c1805ab",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/four-against-darkness/REFERENCES.md",
+        "sha256": "53712a359dc9e689b0fb1b49e09aeaaa39fdb9765acd699b56f0f2f9973a16cf",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "b23b9341845afffffc7b9c8f65fa8ef52d468910"
     },
     {
       "id": "dread-tower",
@@ -166,7 +309,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "876091d70661226095dbe633bf9b11f8c0e11f9b"
+      "upstream_git_blob": "876091d70661226095dbe633bf9b11f8c0e11f9b",
+      "sha256": "9070f61e1d52a8f443d8275f172c93d3b36eece62f7fd8c0f858da2014154ae4",
+      "quickstart": {
+        "path": "adapters/dread-tower/QUICKSTART.md",
+        "sha256": "ea67ba7da273d6d2fee248884567a07cadcf6d2b66ed48f5d1befca11951c5db",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/dread-tower/REFERENCES.md",
+        "sha256": "c28ab4ccb0747458688fa2d7a10c0e1f2f7c4fc41ff847ecd37ea83af9861897",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "b77abe46347d74e635a900e9d02ba5ee63ead1bc"
     },
     {
       "id": "ten-candles",
@@ -178,7 +334,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "9c6a2e581609c3d2fc3de5d7e646335c326590e4"
+      "upstream_git_blob": "9c6a2e581609c3d2fc3de5d7e646335c326590e4",
+      "sha256": "b5266efbb90b890626147453004bc41a860542915a7acad85562051ba87f0e4d",
+      "quickstart": {
+        "path": "adapters/ten-candles/QUICKSTART.md",
+        "sha256": "2a783ad50bdee6ca39d767453270ecea1d2737a3c6c99a7a09077d2ce07de7b2",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/ten-candles/REFERENCES.md",
+        "sha256": "b95868240a9e842c33d22ab3b76e6ca08d766c01060d6f5e1ebb2d5c5744fade",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "c0e3565f9404c2e0bfd131e2ddd3143bf48001bb"
     },
     {
       "id": "sine-requie",
@@ -190,7 +359,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "33c153dfe7c4899bb5e5cabe95ec1cf2dbfbdafc"
+      "upstream_git_blob": "33c153dfe7c4899bb5e5cabe95ec1cf2dbfbdafc",
+      "sha256": "eab308a8f7e1e2afc3596b24af2c24c6546dc4de54395076e7abb984112e2fe9",
+      "quickstart": {
+        "path": "adapters/sine-requie/QUICKSTART.md",
+        "sha256": "c9e75c5e05675a4f5d3d04b101a5ac44ba55d685789669a2e383b218461ac2ba",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/sine-requie/REFERENCES.md",
+        "sha256": "213db8df4f3cf3d947d536f67a9b19847bdfca244147a0b650098671e8c19eb2",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "87b7b5d4cdb36c28c29bbc8248252de982ab80e1"
     },
     {
       "id": "lex-arcana",
@@ -202,7 +384,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "fa7777877d749125daf896680a92cd7f3fea861b"
+      "upstream_git_blob": "fa7777877d749125daf896680a92cd7f3fea861b",
+      "sha256": "6a1183b1030d5a115dec30400aba88d365dc5ab2a5243b42cd3d94b7394e46fe",
+      "quickstart": {
+        "path": "adapters/lex-arcana/QUICKSTART.md",
+        "sha256": "6f6bcfcc0ee9e3458129c2aae55755f1b7e0a5dc528c68fd6902bced3c5ba8f6",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/lex-arcana/REFERENCES.md",
+        "sha256": "ba818887517a55e1b96a51ccd5ee27564bf26322942f9eca09f28607b220c597",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "f0b24da9579473a7660bc5295d360025f0a99c0f"
     },
     {
       "id": "l5r-5e-2018",
@@ -214,7 +409,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "ecc7627c89bb9f824f8823ea74eef6021e4b4086"
+      "upstream_git_blob": "ecc7627c89bb9f824f8823ea74eef6021e4b4086",
+      "sha256": "b6946349ad4aa05f105bc925953df3fb69a417722695b314df4bcead4997f3b1",
+      "quickstart": {
+        "path": "adapters/l5r-5e-2018/QUICKSTART.md",
+        "sha256": "6160b8e248d2319d20c37c7ea9a88b6a73139343fb226cceadf54060ee2d65ad",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/l5r-5e-2018/REFERENCES.md",
+        "sha256": "0d99dcdce1a94d19c6f9347f32f61293fa925fe9172bb79e1158a4e317fc6bc0",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "24ca19073bab1f0de0afbf3ae7ed06a24929cd31"
     },
     {
       "id": "fiasco-classic",
@@ -226,7 +434,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "a7a7f63b00989bb098cc7ff68215a558df5b6520"
+      "upstream_git_blob": "a7a7f63b00989bb098cc7ff68215a558df5b6520",
+      "sha256": "97869bd534b4d827abb6bfcbc99d736a94ee62a6dc0a5959b215904fb65d4203",
+      "quickstart": {
+        "path": "adapters/fiasco-classic/QUICKSTART.md",
+        "sha256": "10f5e68c29690e57c74e1d2107a0d6840c48e07584dd4355c888f8c51243bec3",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/fiasco-classic/REFERENCES.md",
+        "sha256": "b0be38938f78bb110898b8b4dd59516de06f81137519b6037733c782c55edc2e",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "cdfd06a27a6d423cdec1feafa6b1c551d60233a9"
     },
     {
       "id": "kids-on-bikes-1e",
@@ -238,7 +459,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "3d42e06fd208eb14c4d973cf963ebd87f6f50257"
+      "upstream_git_blob": "3d42e06fd208eb14c4d973cf963ebd87f6f50257",
+      "sha256": "1863e29fcf06f473a73df3b9524d88a91a489db2b829fc90399ab487b73aaac7",
+      "quickstart": {
+        "path": "adapters/kids-on-bikes-1e/QUICKSTART.md",
+        "sha256": "8823ca6b56ac96f1aa4e52dd03949bbe4a850e56ea9a2b6ff61f9afee5eec2ce",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/kids-on-bikes-1e/REFERENCES.md",
+        "sha256": "cd02fcb2027fb89b0b6bbe4d259fc26fe0b6c9984de273ea446cfb0a5ed818e6",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "db78bb1b1fbc23b0db92dcbc098a9cc6b968ee2a"
     },
     {
       "id": "kids-on-brooms-2020",
@@ -250,7 +484,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "ba766f6497b1960ee117e3c97e50eb0a1909f52f"
+      "upstream_git_blob": "ba766f6497b1960ee117e3c97e50eb0a1909f52f",
+      "sha256": "3ffbdf9ce0b2afe1a8c02b5c8b980a0881b3697226b44e1fc49b5e64891c70a1",
+      "quickstart": {
+        "path": "adapters/kids-on-brooms-2020/QUICKSTART.md",
+        "sha256": "1e2826137b5e8df3d5c3eae307c1f9a7e9722f5fd7231c8c73c90a7c77aed9e1",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/kids-on-brooms-2020/REFERENCES.md",
+        "sha256": "4345021505aff07b616cc516bda2f01c5f3c2d5f3bc9b985fd923fbfb2c748ce",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "990db28a23d2c59981459ba0bd75d373d171cf94"
     },
     {
       "id": "teens-in-space-2019",
@@ -262,7 +509,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "881402a284be2ed8c810a4f16f1f8e6374487ab6"
+      "upstream_git_blob": "881402a284be2ed8c810a4f16f1f8e6374487ab6",
+      "sha256": "356206c5a92469e850c05210ad4de28447b8584969a9a83fe98c3bd5f732bfa1",
+      "quickstart": {
+        "path": "adapters/teens-in-space-2019/QUICKSTART.md",
+        "sha256": "3a072981a8d7631ae5252b56033fbc629b500d0c2d5e60d7dcba86832224d81a",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/teens-in-space-2019/REFERENCES.md",
+        "sha256": "32b0101916d9a0cedc996b054e8a53527c28f5e2096d014701c8eddf02ef5eba",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "596e1ec8fb7d098c60f129d688d688115d8dd2f7"
     },
     {
       "id": "alice-is-missing-2020",
@@ -274,7 +534,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "a40452b0567d14cdf751c635d3d9a233f39993a6"
+      "upstream_git_blob": "a40452b0567d14cdf751c635d3d9a233f39993a6",
+      "sha256": "964f43656c7be0a7bd2fdd3017a0678584c0fe657fdb9e49626fefaf119c7fe9",
+      "quickstart": {
+        "path": "adapters/alice-is-missing-2020/QUICKSTART.md",
+        "sha256": "c6f1e9dc8ed8c4c6a361b4b765379a4ea822a63d0202a7d4aaa73427adce2d35",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/alice-is-missing-2020/REFERENCES.md",
+        "sha256": "5eae0af3948fdbcfeb3592955f86a53208bad1769c4729db46c7dd1e1dcb36a2",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "067e523f84e156c442006f022bfc636133fa6c6c"
     },
     {
       "id": "symbaroum-original",
@@ -286,7 +559,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "5c96569a46734fb051c6c47ff9ead6cd6dfc90c5"
+      "upstream_git_blob": "5c96569a46734fb051c6c47ff9ead6cd6dfc90c5",
+      "sha256": "078b2f31c1bcf907cbab685705b03e0d1b3a6d508f70878e3c139838990e3474",
+      "quickstart": {
+        "path": "adapters/symbaroum-original/QUICKSTART.md",
+        "sha256": "736a1ab67b2d3d79cdea1136f16b4f54d8aa795d819f7ed1e50faa05c2efe696",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/symbaroum-original/REFERENCES.md",
+        "sha256": "5499129ed836e5e0a44a84e409280031a9ac464609173b1bad9fbf742cea1243",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "a4238ddccae6b04d73b2ccc309fc0beb27374aef"
     },
     {
       "id": "numenera",
@@ -298,7 +584,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "51b7387d926ce59f8ad227ae72153096b6164609"
+      "upstream_git_blob": "51b7387d926ce59f8ad227ae72153096b6164609",
+      "sha256": "cbd752bc88c83c0d97c47276b42e6e679eb00424339951f13d3465f51e4947c5",
+      "quickstart": {
+        "path": "adapters/numenera/QUICKSTART.md",
+        "sha256": "695fa4561085283195e60ec11a18d03ff58270d98385817ab5a5afec1cf38a10",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/numenera/REFERENCES.md",
+        "sha256": "8ff3fd416737da81cfa7a52884803b9b79d2e18852e1b46452011a7cd2fe10c1",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "2883d2e334f524f6c8732e5a245fae8181cfac1b"
     },
     {
       "id": "yellow-king-rpg",
@@ -310,7 +609,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "9c6eb7b8b07b2587e62fa2b0514a14dd261d3689"
+      "upstream_git_blob": "9c6eb7b8b07b2587e62fa2b0514a14dd261d3689",
+      "sha256": "bceeb411850062ec94fb83ce0dc0aa7603ab3f83ab3ea6cb69238b47086bd7c6",
+      "quickstart": {
+        "path": "adapters/yellow-king-rpg/QUICKSTART.md",
+        "sha256": "e40935ed356bbfdbcba2473c394093a007f125b04f7f4a2788c145f283f46b1a",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/yellow-king-rpg/REFERENCES.md",
+        "sha256": "42ae235d8bc7a5a4964981879a04352df1e9fb4b6c11fec5fbfdef86d18c1c19",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "20d2e3d6813e020678458bf6f25c2db77ae138a2"
     },
     {
       "id": "7th-sea-2e",
@@ -322,7 +634,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "d3ea0aaff5dee515899ff92919f282e57d106c94"
+      "upstream_git_blob": "d3ea0aaff5dee515899ff92919f282e57d106c94",
+      "sha256": "64afa67309db14d3e3a1d726dbb2e0fa82e989a04ef86c51a24525ef37b1006f",
+      "quickstart": {
+        "path": "adapters/7th-sea-2e/QUICKSTART.md",
+        "sha256": "c3ce556e8db4ae662e46cb26c6f4dcab83667ddb1074d57fcb08cb32cbbe3ab8",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/7th-sea-2e/REFERENCES.md",
+        "sha256": "ccf88e0293d894a38f94742d3a0bbb449f904cd4bccce6069f09431f14988a01",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "a7400043f3a93c63cd687cf75c276f279bcc1f88"
     },
     {
       "id": "call-of-cthulhu-7e",
@@ -334,7 +659,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "69c3371bd29ee0797bbf96d092f0225e28806d9a"
+      "upstream_git_blob": "69c3371bd29ee0797bbf96d092f0225e28806d9a",
+      "sha256": "e7cb03d5a4a045219f7cf8a633e0665c47061e05fa0aff039bf3db94d7c19e67",
+      "quickstart": {
+        "path": "adapters/call-of-cthulhu-7e/QUICKSTART.md",
+        "sha256": "22fdcca21b5cde3bcec54f5aa1060ccc05978624a5b859579a912f1dfb1f6381",
+        "mode": "conditional"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/call-of-cthulhu-7e/REFERENCES.md",
+        "sha256": "2794e2aab38ced123bd33381bf9c933ff5c5520580720fd1c6ae16a9d9e79703",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "fb1aba39eed275ef79d887779e80af37205ded63"
     },
     {
       "id": "cyberpunk-red",
@@ -346,7 +684,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "16be58e6f28474e06534247bb37d0b4d9fad0e80"
+      "upstream_git_blob": "16be58e6f28474e06534247bb37d0b4d9fad0e80",
+      "sha256": "2baaef10232674f4ac7279d144a9f14a0da38ae44d687b709401a28e57d5c1d4",
+      "quickstart": {
+        "path": "adapters/cyberpunk-red/QUICKSTART.md",
+        "sha256": "e5e2325490aa2485d54d3b4f242334bc611e8726f67d6f9f749e35db44f7cce5",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/cyberpunk-red/REFERENCES.md",
+        "sha256": "63b866ebb99791a83d918dacdb890aea4adbcb2335634f12d0ed25387e12b59e",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "d310832ae55accc86cb62f85704a5b96689b6209"
     },
     {
       "id": "draw-steel",
@@ -358,7 +709,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "389951339458f6de8572f1d9aa912911fe7989af"
+      "upstream_git_blob": "389951339458f6de8572f1d9aa912911fe7989af",
+      "sha256": "49e907f02198283402896ecc27d821a61b4ba925bfb068bfa161dad53d3a50fb",
+      "quickstart": {
+        "path": "adapters/draw-steel/QUICKSTART.md",
+        "sha256": "1e04f79b10ec9077a877ceaf3acc644ad785cb4702f44ddb7306116cf83c409d",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/draw-steel/REFERENCES.md",
+        "sha256": "2fc0e14ca69361776391e456d0ec1a03d09cc3f8fd6183d1d807c7401cfac6a5",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "859895e315d9bff4ac1af0702d2830ccb13864b1"
     },
     {
       "id": "swade",
@@ -370,7 +734,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "0f1c11387e6426b8e4ce2dd24fc44117d75b9eed"
+      "upstream_git_blob": "0f1c11387e6426b8e4ce2dd24fc44117d75b9eed",
+      "sha256": "bfe0d90e8fc2f857360394b9c61daf879663c6a57f487e7ffe3d836d633ae9b7",
+      "quickstart": {
+        "path": "adapters/swade/QUICKSTART.md",
+        "sha256": "6cd1c60ca69cc5c16acef3db2a1c3174a4dd4679a812cd78893083e15dc34c9d",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/swade/REFERENCES.md",
+        "sha256": "e658415a8cf3579156f8d73855f984e1d67b74e2d99f313a548245b3d2cfc53a",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "56ed4aacb549f93b195e60971bfadcedac532e52"
     },
     {
       "id": "pasion-de-las-pasiones-quickstart",
@@ -382,7 +759,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "81b12bdd67e0ad78dd84e2d0ccdb8692d4e597ed"
+      "upstream_git_blob": "81b12bdd67e0ad78dd84e2d0ccdb8692d4e597ed",
+      "sha256": "098442cc59ab3a5843cdf4f01b0ef4966a5222d419bb8de7994cf49937126feb",
+      "quickstart": {
+        "path": "adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md",
+        "sha256": "e0df0da11760fb02bd7c76ed5b1efff5f162c8c120b8be8a2c6bce2cb7cf6925",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/pasion-de-las-pasiones-quickstart/REFERENCES.md",
+        "sha256": "f6039048f8552b01ba3c4c6efd3c921137081d55f0d3a3d566486599d1d03595",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "44909f1222d262450a97f2532b91297767fb461a"
     },
     {
       "id": "tattica-eroica",
@@ -394,7 +784,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "bfa96d9fa70bf066d87fba5399327e495a0cfb19"
+      "upstream_git_blob": "bfa96d9fa70bf066d87fba5399327e495a0cfb19",
+      "sha256": "3a28d7860acba4dc05a764b6389c75d62982e89fd15fdf74f283e595799b9af1",
+      "quickstart": {
+        "path": "adapters/tattica-eroica/QUICKSTART.md",
+        "sha256": "01f8a9756d2a0fe0fc33e4c3eb784f3d1a14be0eb375a09a003790297d9ee872",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/tattica-eroica/REFERENCES.md",
+        "sha256": "6eb8be7d5d6f62527fec0ce64177bc6598fab3fe8e6b8c75879f0c0101d822ae",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "c7b99d43b7e106935ecc3e070106e47bbf0b3d36"
     },
     {
       "id": "avventura-pulp-esplosiva",
@@ -406,7 +809,20 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "ac4ecd6bb913af73fad43e09a11afd99caa0b04e"
+      "upstream_git_blob": "ac4ecd6bb913af73fad43e09a11afd99caa0b04e",
+      "sha256": "5d67c7b2e867e606b4672de08ce7ba1e29e8b4b534dcb0149281c60397243ce6",
+      "quickstart": {
+        "path": "adapters/avventura-pulp-esplosiva/QUICKSTART.md",
+        "sha256": "03132d6fbea95b696d85c60b6efbde539bb994fb02f63b0c6dc1e0dca951c051",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/avventura-pulp-esplosiva/REFERENCES.md",
+        "sha256": "711b55d1b6c548bfb6e4a7b81ee9e60d6de2a35e4386b623ff3449e6170e3f55",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "91ab269e97e3b5bf69c77314c5875149cacf5d1f"
     },
     {
       "id": "passione-e-tradimenti",
@@ -418,7 +834,1367 @@
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "Local path and upstream provenance only; no external legal or source revalidation",
-      "upstream_git_blob": "4821a2210298f938f4f19a8fa5c62abd963562c2"
+      "upstream_git_blob": "4821a2210298f938f4f19a8fa5c62abd963562c2",
+      "sha256": "6e668d6c7671a0c921c7bcfec2dab4e3a906f59ffe8ac0465b6aae20f1ef9898",
+      "quickstart": {
+        "path": "adapters/passione-e-tradimenti/QUICKSTART.md",
+        "sha256": "056bf8afce7982050ae47345fb1746b3f1317608b583f9a9c59f1cd2b8201792",
+        "mode": "play"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/passione-e-tradimenti/REFERENCES.md",
+        "sha256": "0aa186db93c9a50bf49a63360fb722a0b213b8dba25c5db953709c80b79046ae",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_quickstart_git_blob": "dcd9a92191b57e0eebacb362df5969d5df20c373"
+    },
+    {
+      "id": "everyone-is-john-2002",
+      "edition": "Everyone Is John / 2002 original",
+      "path": "adapters/everyone-is-john-2002/ADAPTER.md",
+      "notice": "adapters/everyone-is-john-2002/NOTICE.md",
+      "source_metadata": {
+        "source": "https://overlycommonname.github.io/john.html",
+        "version": "2002",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Everyone Is John 2002",
+        "Everyone Is John original"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "209501c1d4bd008dff3905f9b71b15771f9f8191",
+      "sha256": "b169b6252ace2a509219ff8fb00b50c54ea88cacb963f00bf0c81bcc3f881d70",
+      "quickstart": {
+        "path": "adapters/everyone-is-john-2002/QUICKSTART.md",
+        "sha256": "8f5f3831bf294267d437ad99ed80cdea8ce566f8b0a5bcb8f703b3178ed385c5",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/everyone-is-john-2002/REFERENCES.md",
+        "sha256": "d1db2a14304438463f3549a4d2299ac1bd07979a10e27970c2783a6f67b5870f",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "calculator": {
+        "path": "adapters/everyone-is-john-2002/math/calculator.py",
+        "sha256": "e114cbe919232a492d83078a6bad3663c8c9dee049614388f1f0f0c7c25a5552",
+        "notice": "adapters/everyone-is-john-2002/math/LICENSE-NOTICE.md",
+        "notice_sha256": "2b2328e13f26b8dfd88a3c6262df781f1cef0d297910f31e0c1b2daa145310fb"
+      },
+      "upstream_git_blob": "dc8f44ca62cf3eefe2c621e9c2865e2aed0dd6bc",
+      "upstream_quickstart_git_blob": "1dea590bba21081f23deb7b8058ce5e932d47580"
+    },
+    {
+      "id": "ars-magica-5e-standard",
+      "edition": "Ars Magica / 5e Standard",
+      "path": "adapters/ars-magica-5e-standard/ADAPTER.md",
+      "notice": "adapters/ars-magica-5e-standard/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Ars Magica 5e",
+        "Ars Magica fifth edition"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "6b636cece15c17a2c52b65aae952ec6a5bec0728",
+      "sha256": "cb3084f236972272573cf32ddac91e4cac8b113d5e7cae11230ce6d174b74ed0",
+      "quickstart": {
+        "path": "adapters/ars-magica-5e-standard/QUICKSTART.md",
+        "sha256": "77819128273c4f06c67a5ada169a6e2766fc5f7839ffc119a75d963fe1814631",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/ars-magica-5e-standard/REFERENCES.md",
+        "sha256": "9c69328316a094e65609cbe4ec5f76743c9e684e4cc26ff3343b88f4db930272",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "calculator": {
+        "path": "adapters/ars-magica-5e-standard/math/calculator.py",
+        "sha256": "31b2ca1a869cb9412bed51307eb710c299422b3d19d1c0dd91003e929c0a1750",
+        "notice": "adapters/ars-magica-5e-standard/math/LICENSE-NOTICE.md",
+        "notice_sha256": "a1fd8a4d9def5c05c3f410e766cb49bc2d3e2f46f16c9d9c6530a7f9aa6384d5"
+      },
+      "upstream_git_blob": "7ec014b419eec1b9fba42006260e5e484ba58156",
+      "upstream_quickstart_git_blob": "a77680ade8228e98a837e0d0c25f3437a2e577e0"
+    },
+    {
+      "id": "breathless-2e",
+      "edition": "Breathless / 2e core",
+      "path": "adapters/breathless-2e/ADAPTER.md",
+      "notice": "adapters/breathless-2e/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Breathless 2e",
+        "Breathless second edition"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "cdbf60d4dd6be79818606e4d23c56bd0f27da179",
+      "sha256": "177e8182dd2e36ae2c8f33c3c241817c45c0a4986f189104c755c59708e2ddfd",
+      "quickstart": {
+        "path": "adapters/breathless-2e/QUICKSTART.md",
+        "sha256": "d77e657c6d0b5b0a7993199423454b972405692c307d4f37f2c70396dc614548",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/breathless-2e/REFERENCES.md",
+        "sha256": "678706561724c783984d813f1417b60c6097c98381fbec3386ec6df806a66de3",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "calculator": {
+        "path": "adapters/breathless-2e/math/calculator.py",
+        "sha256": "923497ecc89e17152603680f41007f017c015c5f12e1ea373236117ea0196cad",
+        "notice": "adapters/breathless-2e/math/LICENSE-NOTICE.md",
+        "notice_sha256": "1c70370fd4dcb3cb0fbc5d7ba473c2ed58186db3d8e10347591403ae13439861"
+      },
+      "upstream_git_blob": "cdc1f8b867d81fd15ae7ea91ea7a8faf2c57c704",
+      "upstream_quickstart_git_blob": "009a886c8263d98aecd1029738d1a8d92b32d0c7"
+    },
+    {
+      "id": "wildsea-basic-2023",
+      "edition": "The Wildsea / Free Basic Rules 2023",
+      "path": "adapters/wildsea-basic-2023/ADAPTER.md",
+      "notice": "adapters/wildsea-basic-2023/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "The Wildsea 2023",
+        "Wildsea Basic 2023"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "3600b3326521f6358409d992598917044bc1881c",
+      "sha256": "e17bd9e69a789528b6569169a4e28ae213923a130bf5d0098c9b694618ff4156",
+      "quickstart": {
+        "path": "adapters/wildsea-basic-2023/QUICKSTART.md",
+        "sha256": "4e647177b655b8f195bf65a528c0a9ab3a6a76eb4d5ad551058eb97aeb483c5b",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/wildsea-basic-2023/REFERENCES.md",
+        "sha256": "077b117d5ce222ed7f9fe2212cb9b3c70b67ed59c246a7540cac5d86325d05ee",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "calculator": {
+        "path": "adapters/wildsea-basic-2023/math/calculator.py",
+        "sha256": "7b86242f9e85ae54d4ed116198accefb17985676e1afc49e6e7857f0c559da8f",
+        "notice": "adapters/wildsea-basic-2023/math/LICENSE-NOTICE.md",
+        "notice_sha256": "9d136396934ca98061a2ec0d5e5b451acba9b9eee69a4f1633886c230852459c"
+      },
+      "upstream_git_blob": "7f837d2105a77e0c9e28851cc1d723bd7b027036",
+      "upstream_quickstart_git_blob": "a45e21ea0526aa3bf3dba41e54bc8d246e585990"
+    },
+    {
+      "id": "city-of-mist-original",
+      "edition": "City of Mist / original core 2017–2018",
+      "path": "adapters/city-of-mist-original/ADAPTER.md",
+      "notice": "adapters/city-of-mist-original/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "City of Mist original",
+        "City of Mist core"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "83eec003456513403db2af62e221c8f10291b160",
+      "sha256": "3f28dd649982e9fbc7253dc12ca566a1f4ad9de4b04dd2f07654b655bf424d3c",
+      "quickstart": {
+        "path": "adapters/city-of-mist-original/QUICKSTART.md",
+        "sha256": "eac9cc85bbc08434bef7189ee1ce90e72b24c6120873fe3fc398dcc8c5fa5a83",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/city-of-mist-original/REFERENCES.md",
+        "sha256": "08adf97bcbb2485a2f9564a5e32a0e4dc67a9a5c653521cef13b7acb65b4b53b",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "541e0dcae6045924dc7db0dccc9a434bdfc9e75b",
+      "upstream_quickstart_git_blob": "9694d986c14f2ff9bbab09ff2da64b4c6c7eb49d"
+    },
+    {
+      "id": "pokerole-2e",
+      "edition": "Pokérole / Corebook 2.0 WIP",
+      "path": "adapters/pokerole-2e/ADAPTER.md",
+      "notice": "adapters/pokerole-2e/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Pokérole 2.0",
+        "Pokerole 2e"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "efaa82573cd720f54f85b628f259770dfb39a84c",
+      "sha256": "844137e7ce864af7317f13de1c59dfcf2cf733d9adcb97d8d4d21d7ae3a8f3d6",
+      "quickstart": {
+        "path": "adapters/pokerole-2e/QUICKSTART.md",
+        "sha256": "50796e73f22527fe27ca64282b09825410561bc557f6ffb7cfa65d48d5ba9dc9",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/pokerole-2e/REFERENCES.md",
+        "sha256": "2d8a3b012cc2a8a1b54208597d957c93a34cfa22d7725aca4f4452dd62a4a42b",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "91ebea89951a7ad14bf09fb8faa4ccac8d1a4700",
+      "upstream_quickstart_git_blob": "45f740612ed083266056bd85c68fd4c681d1a606"
+    },
+    {
+      "id": "mythic-gme-2e",
+      "edition": "Mythic Game Master Emulator / second edition",
+      "path": "adapters/mythic-gme-2e/ADAPTER.md",
+      "notice": "adapters/mythic-gme-2e/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Mythic GME 2e",
+        "Mythic Game Master Emulator 2e"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "f275380c96fa86147179e4030d69e2ac3bdfa427",
+      "sha256": "f3bbea931fb5a7bf7f09b064997ae418d8aae58eee3717f10cc7b4ac5020b513",
+      "quickstart": {
+        "path": "adapters/mythic-gme-2e/QUICKSTART.md",
+        "sha256": "cbfe010f43988a9239617a780bdc2ac0bc6bc8dc4e75468ce1b8c2d62785815b",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/mythic-gme-2e/REFERENCES.md",
+        "sha256": "ec9356a214b068a3de59bed19f391fe3fa0a72c1b8f6b6dcd318cf913a9eaea2",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "b5537efa9dc14ec5374864a947aa506a982fb097",
+      "upstream_quickstart_git_blob": "ea84106461b457e4ae751e1e71bc3373cdf2a995"
+    },
+    {
+      "id": "ryuutama-en",
+      "edition": "Ryuutama / Natural Fantasy Roleplay EN",
+      "path": "adapters/ryuutama-en/ADAPTER.md",
+      "notice": "adapters/ryuutama-en/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Ryuutama EN",
+        "Ryuutama Natural Fantasy Roleplay"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "d89fa56d79a3105062eb9123625e04033e2796f3",
+      "sha256": "306f121bed973d187b8d817bfc6fe96831220d9e60e53123d48c3723c94103e3",
+      "quickstart": {
+        "path": "adapters/ryuutama-en/QUICKSTART.md",
+        "sha256": "2993db90a0a83cf9432354170ecfd34fdf4b377091ed3265119489c84e947ea2",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/ryuutama-en/REFERENCES.md",
+        "sha256": "5c6aeaa04e81c4e85d7a62b6ba2f8d36365dfabbb1dd182054a8d4e753539441",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "b799f97c27612328eb6d82670c574e776faf220a",
+      "upstream_quickstart_git_blob": "09e898f8cc4a1a208b23ea27b5bce9358d3c5ba3"
+    },
+    {
+      "id": "cryptid-creeks-2024",
+      "edition": "Cryptid Creeks / 2024",
+      "path": "adapters/cryptid-creeks-2024/ADAPTER.md",
+      "notice": "adapters/cryptid-creeks-2024/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Cryptid Creeks 2024",
+        "Cryptid Creeks"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "95f5f0b4ada6e1ab4735517a02343661f0e7cb37",
+      "sha256": "20a0f48fe1c3281b2dcad8d5203f4c53320b41a96102f64406bb34b22d08f660",
+      "quickstart": {
+        "path": "adapters/cryptid-creeks-2024/QUICKSTART.md",
+        "sha256": "81f7616eee7532ed4c27d63ebcb1a3fc43d834719efc1fd0f23f83022c1b9992",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/cryptid-creeks-2024/REFERENCES.md",
+        "sha256": "d5b452d2a800e258da15a09c9f21223de36af1243cc795c3ed190c52984b6af6",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "de5535d4b256461a8c9be56045407da9dc1b9f08",
+      "upstream_quickstart_git_blob": "091397c6a7b130d4690bc71de9a7acf34b82a5a1"
+    },
+    {
+      "id": "critical-sanctuary-en",
+      "edition": "Critical Sanctuary / Season 1 EN",
+      "path": "adapters/critical-sanctuary-en/ADAPTER.md",
+      "notice": "adapters/critical-sanctuary-en/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Critical Sanctuary EN",
+        "Critical Sanctuary Season 1"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "b66e52406f342a32c9d886e0025e5f5e70a891ed",
+      "sha256": "a64ce3977cf7e7ab588613a97d173886baadf581ff8ee2a3f45412ba34f1e3f6",
+      "quickstart": {
+        "path": "adapters/critical-sanctuary-en/QUICKSTART.md",
+        "sha256": "37768864dc93988315d4a136710ccbe278a8b6d5c23bcf86c7942dcba1a304c7",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/critical-sanctuary-en/REFERENCES.md",
+        "sha256": "196238993eca4e340b75948d04f9200940e4f93cd04517c2c7d5d3195582e352",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "f626086eadfc320acc9d0ebb4f37adde04e9a69e",
+      "upstream_quickstart_git_blob": "a6b0eb442020b46c317b53b0fb13ac04e6d0a567"
+    },
+    {
+      "id": "fate-of-cthulhu",
+      "edition": "Fate of Cthulhu / original core",
+      "path": "adapters/fate-of-cthulhu/ADAPTER.md",
+      "notice": "adapters/fate-of-cthulhu/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Fate of Cthulhu",
+        "Fate of Cthulhu core"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "68742b1913c729f081c4ab99849fd0909958344d",
+      "sha256": "0d09d18276b146d22bb1a0cb77623e288501c25ac8eafce5e161a3715f170679",
+      "quickstart": {
+        "path": "adapters/fate-of-cthulhu/QUICKSTART.md",
+        "sha256": "1519d3ef579aab0f0475acfd70b7c1b5c58c6ff65b49c7cff8febbe96a557c6d",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/fate-of-cthulhu/REFERENCES.md",
+        "sha256": "4c0b394813ae6cfa15ba506fdd86b1d9578d97922f484e7cf4aeb57ad894c699",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "calculator": {
+        "path": "adapters/fate-of-cthulhu/math/calculator.py",
+        "sha256": "100926691a6ba61ddc3c9269981f67f2bdbfb45eb5bd47322e70a2b9389931ea",
+        "notice": "adapters/fate-of-cthulhu/math/LICENSE-NOTICE.md",
+        "notice_sha256": "28b01b78d6a3400a5f1e2c1c47c83fb2b27bb6e92d6e3be93d13232860b3d121"
+      },
+      "upstream_git_blob": "a288783f0f68a83823e62ff6f28a6b70af8ee689",
+      "upstream_quickstart_git_blob": "8a43108f9320763eb9eac1650744f64f69f0935c"
+    },
+    {
+      "id": "pathfinder-2e-remaster",
+      "edition": "Pathfinder / 2e Remaster",
+      "path": "adapters/pathfinder-2e-remaster/ADAPTER.md",
+      "notice": "adapters/pathfinder-2e-remaster/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Pathfinder 2e Remaster",
+        "PF2e Remaster"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "7f6a881af74b527ff5578161f65e73fe00ca7387",
+      "sha256": "fab061fbcbfc0a51ff646cf39dda07a4cf2adb6a34acd0e59decba59645a9e66",
+      "quickstart": {
+        "path": "adapters/pathfinder-2e-remaster/QUICKSTART.md",
+        "sha256": "03161d0d353682fa8075b86601df9ea8e7208438b89fab6ac726d4c96210e29b",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/pathfinder-2e-remaster/REFERENCES.md",
+        "sha256": "eb6c2796a8f95038eefac5c2c72c19bde21422549aa7ea6d8215d7dfcb488327",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "calculator": {
+        "path": "adapters/pathfinder-2e-remaster/math/calculator.py",
+        "sha256": "4b74136d337c9a7575b4e535b4b823b4df0bb74a0028b266a47bbecd3d6f8f9f",
+        "notice": "adapters/pathfinder-2e-remaster/math/LICENSE-NOTICE.md",
+        "notice_sha256": "e1c21256701a02571f81ea5a3b70ae71b8a29a7707ee1e4d611848ec89676ca1"
+      },
+      "upstream_git_blob": "64eda6d5fb5503287ea2c19fbec95734b9be83c0",
+      "upstream_quickstart_git_blob": "e16f3a320ca833cb4256e1a5c9c22977b5c0f6f9"
+    },
+    {
+      "id": "cthulhu-confidential",
+      "edition": "Cthulhu Confidential / original GUMSHOE One-2-One",
+      "path": "adapters/cthulhu-confidential/ADAPTER.md",
+      "notice": "adapters/cthulhu-confidential/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Cthulhu Confidential",
+        "Cthulhu Confidential One-2-One"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "83cce46cfb23cf50afac21feedd146f9be9f8255",
+      "sha256": "2786c21566e6415117d2f524beef6a85cebc7699a4f8265ae57be1899b3591b8",
+      "quickstart": {
+        "path": "adapters/cthulhu-confidential/QUICKSTART.md",
+        "sha256": "09bbdcecfa80136ad9d049c3d251ff4ea9ba018f1c86d00222206f1fa07f3e96",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/cthulhu-confidential/REFERENCES.md",
+        "sha256": "cd4158e7e4f583abc21574ddeea07cb8b46d9c753ca4b6978d441bee41de0b1f",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "891d50e5e06cd7be4feafe3fe284c84222d5de9b",
+      "upstream_quickstart_git_blob": "43fa0c85452bf4796ebab48e972542dcf389d91d"
+    },
+    {
+      "id": "broken-compass-2020",
+      "edition": "Broken Compass / legacy Quickstart 2020",
+      "path": "adapters/broken-compass-2020/ADAPTER.md",
+      "notice": "adapters/broken-compass-2020/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Broken Compass 2020",
+        "Broken Compass Fortune System legacy"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "d8647d9bfcea2644362d79a07c4b9dc4df891e45",
+      "sha256": "e0a0137a4424746e21be9279205db1d06bc6941506401a8e0d1082a6796cf3a1",
+      "quickstart": {
+        "path": "adapters/broken-compass-2020/QUICKSTART.md",
+        "sha256": "8eef3d7414f85215c4c99e68a88eb2ca729aec61a6ecbd12dae6b6d637bbc20d",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/broken-compass-2020/REFERENCES.md",
+        "sha256": "f37fb082fee198821009ad1ace6164e8a80651e87eb50595f4785866dd21d32f",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "95f9e2253db685ebcd6610f6f706e1169747f05c",
+      "upstream_quickstart_git_blob": "e39bf24031c5f4af37b71d920bd8886a44fed7c9"
+    },
+    {
+      "id": "bluebeards-bride",
+      "edition": "Bluebeard’s Bride / original base edition",
+      "path": "adapters/bluebeards-bride/ADAPTER.md",
+      "notice": "adapters/bluebeards-bride/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Bluebeard's Bride",
+        "La Sposa di Barbablù"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "09179fb8984f2c1ce5669f59f1796944b51ce444",
+      "sha256": "29bb6ad0c7dd11645694393fd460d6d2ad37008efa3ba1ecefdd4291d6f641ec",
+      "quickstart": {
+        "path": "adapters/bluebeards-bride/QUICKSTART.md",
+        "sha256": "08d7b56c944969cb77c3be1ae455cf30e507e7bca359f78d19998b62bb83fa72",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/bluebeards-bride/REFERENCES.md",
+        "sha256": "60c9d3a247750d5cee8d773e52982d3e20a3a5dc059ea21b32ee9952158814ea",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "dbc79acbca5cd6d80b929064e97b79f2aaad24d9",
+      "upstream_quickstart_git_blob": "1c039a50686ff38371dec4a8de12bda25d6b11d7"
+    },
+    {
+      "id": "spire-core",
+      "edition": "Spire / The City Must Fall core",
+      "path": "adapters/spire-core/ADAPTER.md",
+      "notice": "adapters/spire-core/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Spire The City Must Fall",
+        "Spire core"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "012f9471102e82620f0f97f2f44095397f6ae006",
+      "sha256": "9b06fbfa1a8bbb5f00d3eb855b9083692b507291caed11498b9bee34f8f94241",
+      "quickstart": {
+        "path": "adapters/spire-core/QUICKSTART.md",
+        "sha256": "dffc4c047e77ee3a0212937258243a28253b65a0a0ec8c6d7157d57288bf0f22",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/spire-core/REFERENCES.md",
+        "sha256": "1da2c9d813a5d08824acb94cdfac68a11e240c5a8757d86bc851618ef9a0c26e",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "67fea5626c27727f173abc53f6064cec06db682b",
+      "upstream_quickstart_git_blob": "d504da4a1967c803d995c733ffd476d222ff8ef4"
+    },
+    {
+      "id": "one-ring-2e",
+      "edition": "The One Ring / second edition",
+      "path": "adapters/one-ring-2e/ADAPTER.md",
+      "notice": "adapters/one-ring-2e/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "The One Ring 2e",
+        "L'Unico Anello 2e",
+        "TOR second edition"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "b27a0bba5c28f48cadbe97dfe8af726cbb38055e",
+      "sha256": "8827a6520e620f6b42ecbbfb69964ed79de4a69e818ad053791ec12f94988372",
+      "quickstart": {
+        "path": "adapters/one-ring-2e/QUICKSTART.md",
+        "sha256": "0aa46d31630fa6febe5f151ed4d56b562b417f9939956d5bb8fc5b584be78533",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/one-ring-2e/REFERENCES.md",
+        "sha256": "804dc8f449e199b372ecbe65a32025dc434bc21d9c9a9972ba157828aca67231",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "8d26fd6e5e4d783254ccb21c3a5e65cb8aa7c362",
+      "upstream_quickstart_git_blob": "d8820663f6be5ff397baf4b61ea68059e19d5742"
+    },
+    {
+      "id": "dolmenwood",
+      "edition": "Dolmenwood / core, edition to be confirmed by table",
+      "path": "adapters/dolmenwood/ADAPTER.md",
+      "notice": "adapters/dolmenwood/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Dolmenwood core",
+        "Dolmenwood"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "c2bc2cfcae921d893ab45dafea725395bcf9a372",
+      "sha256": "4e073db996bc8f1d7aca18ab4e46b238096e8111cb92d18ca2536e9305a8cc3c",
+      "quickstart": {
+        "path": "adapters/dolmenwood/QUICKSTART.md",
+        "sha256": "f33e5f06d2b55c31380549d278bdabed1c49c1e9383e72f09feb2d76690b1059",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/dolmenwood/REFERENCES.md",
+        "sha256": "a92c7475de45a21bf54ccfbe5c85386356966598bd41034d36e439d3848c70a5",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "58e6788606af58f31b9375ac92a137fe9e6dec08",
+      "upstream_quickstart_git_blob": "27ce037d6a82d406b6c576806dc729c5a6673258"
+    },
+    {
+      "id": "end-of-the-world-ffg",
+      "edition": "The End of the World / FFG/Edge line",
+      "path": "adapters/end-of-the-world-ffg/ADAPTER.md",
+      "notice": "adapters/end-of-the-world-ffg/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "The End of the World FFG",
+        "The End of the World RPG"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "4da10a5710d7e249d466f09b69e8ad0ffec2c25d",
+      "sha256": "1b5b68de07a081ca7795b9e1c00378c1f79beb94a657d9f84e59aa7230748519",
+      "quickstart": {
+        "path": "adapters/end-of-the-world-ffg/QUICKSTART.md",
+        "sha256": "38533891c606be0c5848b72100daed815e15df80c0a015742d35afc3e87558b2",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/end-of-the-world-ffg/REFERENCES.md",
+        "sha256": "0714829acce4d375a3c8a40660f87de4ca1da2df3c59cf12b58b5224db59af55",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "70aa360bbd33e436ab3e4c5c6dc28597ee2d7f02",
+      "upstream_quickstart_git_blob": "b89f22cb28d599b8f62808bf954bdae424a81b44"
+    },
+    {
+      "id": "vaesen-2020",
+      "edition": "Vaesen / core 2020",
+      "path": "adapters/vaesen-2020/ADAPTER.md",
+      "notice": "adapters/vaesen-2020/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Vaesen 2020",
+        "Vaesen core"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "2a5846a0faca5772c730c419220ee0087cf1962c",
+      "sha256": "8fff5cb9a75b2c930da7fca8318f4a6a719aaaedaecdf446a806fddb42a8c6bd",
+      "quickstart": {
+        "path": "adapters/vaesen-2020/QUICKSTART.md",
+        "sha256": "33b4baec0922073d125cf9967c10ef7fa95e03074d6c8d841e8e122dc4aa6cbb",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/vaesen-2020/REFERENCES.md",
+        "sha256": "a46542568dade558e203ec0eb2f41f397686bc10b299714066515dee961b0d0c",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "bbef18fd45d96142ad90f9b01ced50d2b7bd2225",
+      "upstream_quickstart_git_blob": "cc645161fa79ce99b4d1128649655ec2e458255b"
+    },
+    {
+      "id": "wilderfeast-qs14",
+      "edition": "Wilderfeast / Quickstart 1.4",
+      "path": "adapters/wilderfeast-qs14/ADAPTER.md",
+      "notice": "adapters/wilderfeast-qs14/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Wilderfeast Quickstart 1.4",
+        "Wilderfeast QS"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "23911c12daf305fbd448c96b0810afaeceebc8cd",
+      "sha256": "0329bb6cc811709867368cae6451f87e158d2588a5f39c22399b8169287b2c16",
+      "quickstart": {
+        "path": "adapters/wilderfeast-qs14/QUICKSTART.md",
+        "sha256": "6af6d07549c65508423c0606b80773940ae666b25c3568c38fbb98478fc99138",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/wilderfeast-qs14/REFERENCES.md",
+        "sha256": "4517d4af4f67ca574c54667d6181e4960f518c10e363860f0f1bd103aefe41cb",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "cc2f17bd08196846acc144580d2d431cdda7ee7d",
+      "upstream_quickstart_git_blob": "8aa60f1df24d58c29a806f47c041b0b3de48de26"
+    },
+    {
+      "id": "heart-core",
+      "edition": "Heart: The City Beneath / original core",
+      "path": "adapters/heart-core/ADAPTER.md",
+      "notice": "adapters/heart-core/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Heart The City Beneath",
+        "Heart core"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "16a6d9a9e96d26f502778607902796acce9cc58a",
+      "sha256": "c85caf3039807efc64e5eb27f117925dafa1edfdce133947d6084e48ad46f9e3",
+      "quickstart": {
+        "path": "adapters/heart-core/QUICKSTART.md",
+        "sha256": "169168a3d2f381f3915603318fe61f43a38ac44a1632327623bc3cffe3da86c6",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/heart-core/REFERENCES.md",
+        "sha256": "754ad1e67aedbe541568b76d68c5d204eb35026d4b9e394728493a81c7d1072c",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "33cf211d8b15e408a9004c2d6b43ca4ddf88c30f",
+      "upstream_quickstart_git_blob": "89a236919eb596ab85a87b96521dd2a3a9a95822"
+    },
+    {
+      "id": "nobi-nobi-thriller-en",
+      "edition": "Nobi Nobi: Thriller / English rules",
+      "path": "adapters/nobi-nobi-thriller-en/ADAPTER.md",
+      "notice": "adapters/nobi-nobi-thriller-en/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Nobi Nobi Thriller EN",
+        "Nobi Nobi Thriller"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "5a70ac7d9ccd50300fd982c1e09d0e331fe145c3",
+      "sha256": "5e4d431a05602cfe53d2337bd594cebbc73f14ecae07c7e3233ab93f824f34f4",
+      "quickstart": {
+        "path": "adapters/nobi-nobi-thriller-en/QUICKSTART.md",
+        "sha256": "f971c169e221a46b45408ed4d3f4d5033f9e166fb630d3376db3e1ac266386b9",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/nobi-nobi-thriller-en/REFERENCES.md",
+        "sha256": "e107d4c77601f3bde6064b9977a6fe6c5e05c419ca31c3395f9a997b9228fbe8",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "a992080cc4c1881870c717fbbaae181adfc12846",
+      "upstream_quickstart_git_blob": "bf80b53af70ccfbbae8858bf150a9b3ded5d6918"
+    },
+    {
+      "id": "cowboy-bebop-quickstart",
+      "edition": "Cowboy Bebop / original Quickstart",
+      "path": "adapters/cowboy-bebop-quickstart/ADAPTER.md",
+      "notice": "adapters/cowboy-bebop-quickstart/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Cowboy Bebop Quickstart",
+        "Cowboy Bebop RPG Quickstart"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "2afbb82fdc60cf1b70d44e858e1f70830c686363",
+      "sha256": "5d54add0a6c443af455fac7807a142c0344caa1ab35282c8b3a19f2ca6151c88",
+      "quickstart": {
+        "path": "adapters/cowboy-bebop-quickstart/QUICKSTART.md",
+        "sha256": "0b901e6fd192f3de2ac5d3a15d899d38edcee6f78945c7adf217ed156410e06f",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/cowboy-bebop-quickstart/REFERENCES.md",
+        "sha256": "2c5014f04434e42d5971941fd3a0e12b71e57d9dfc548abced3685fda4ff9018",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "3695e68b7bfa3eeee38b9cd543e466ab31d74ef0",
+      "upstream_quickstart_git_blob": "7eb446c17788186c4e31c9cbfceed5364f89a113"
+    },
+    {
+      "id": "brindlewood-bay-short",
+      "edition": "Brindlewood Bay / short English rules",
+      "path": "adapters/brindlewood-bay-short/ADAPTER.md",
+      "notice": "adapters/brindlewood-bay-short/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Brindlewood Bay short rules",
+        "Brindlewood Bay short"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "a577d7fdd82ca5f694d1fcf54b9ea6e15b5d0cc2",
+      "sha256": "ca290076256c3827833b07317222e1f28066b92dd1c9213ef1847b9bf2e8b954",
+      "quickstart": {
+        "path": "adapters/brindlewood-bay-short/QUICKSTART.md",
+        "sha256": "20e91df7089f0a9557e6fd09f50181f27946bece324f9f77b9d900c8dc70062f",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/brindlewood-bay-short/REFERENCES.md",
+        "sha256": "2fa22d71b81fa8d74659a314d88481912886bf55b2573f31799922f735fdaac8",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "c2baaabbf0e73d3947ad883a56382ad442bc87db",
+      "upstream_quickstart_git_blob": "defe8a5b2b3af17b3a3f53d409057b2dd5160dff"
+    },
+    {
+      "id": "lovecraftesque-1e",
+      "edition": "Lovecraftesque / first edition",
+      "path": "adapters/lovecraftesque-1e/ADAPTER.md",
+      "notice": "adapters/lovecraftesque-1e/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Lovecraftesque 1e",
+        "Lovecraftesque first edition"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "0bae7b95c41ef20b333771fa12e823b26df076e6",
+      "sha256": "0876cd375c7cb3b842353cb3b064ab8cbb6f07363fc2812a9e63ac3ca9685955",
+      "quickstart": {
+        "path": "adapters/lovecraftesque-1e/QUICKSTART.md",
+        "sha256": "374a1deff6795fb9bedba9127a0d217bc4627c2e44289302342b9006f30d49cf",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/lovecraftesque-1e/REFERENCES.md",
+        "sha256": "5d54a20571cd9826ccbad9e58ac221ac7a6498708896153662c731105e549cfc",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "071bca844165f3c737c4efe34270297bd8fe3533",
+      "upstream_quickstart_git_blob": "18e2f3d266bbb8398bd89fa5654e6c44c71c71c4"
+    },
+    {
+      "id": "wanderhome",
+      "edition": "Wanderhome / original core",
+      "path": "adapters/wanderhome/ADAPTER.md",
+      "notice": "adapters/wanderhome/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Wanderhome",
+        "Wanderhome core"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "cfdd9b375a1d660e2c1d00f9cfa81645cbbc77f8",
+      "sha256": "929a7bce143f058b205786e7ad06b990bb055174daeee6852eecb5f9d14a208c",
+      "quickstart": {
+        "path": "adapters/wanderhome/QUICKSTART.md",
+        "sha256": "7d7eb880edaaebcc4438200d4fd96999693c6b289607d4700c6cd216b9a301a4",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/wanderhome/REFERENCES.md",
+        "sha256": "82ab0f17012db23fdf41b79ee122616cd114ae5d052f62ec8d1ef05b84271606",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "ef0be48be785c90ceb6020a3b04f3ae60f32234a",
+      "upstream_quickstart_git_blob": "32c23c4c9b514eb674c8ebdaa399f197c7efa245"
+    },
+    {
+      "id": "household-2e",
+      "edition": "Household / second edition Fortune System",
+      "path": "adapters/household-2e/ADAPTER.md",
+      "notice": "adapters/household-2e/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Household 2e",
+        "Household second edition"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "6cdc93b5db2f5966254a9bc6297a61d95789cf60",
+      "sha256": "dad108b76d101ae2728ffb28bda88e0c4d3720093b1aa4fafb3f1b6f72dd9e05",
+      "quickstart": {
+        "path": "adapters/household-2e/QUICKSTART.md",
+        "sha256": "befea32c056242d8b3480941cd1f5a83f6a0439510af2cc4faa1ccb70a6b2825",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/household-2e/REFERENCES.md",
+        "sha256": "50234b4a87d4146df9192469de4bf3729b72c1bfd5828883ebbcdbf6de9ca4c7",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "f43ef58bbf82a6df677e3e2f8a594e7edad27398",
+      "upstream_quickstart_git_blob": "88479efe5fa18498c9c46530d2a021bb3a853baf"
+    },
+    {
+      "id": "wfrp4",
+      "edition": "Warhammer Fantasy Roleplay / fourth edition",
+      "path": "adapters/wfrp4/ADAPTER.md",
+      "notice": "adapters/wfrp4/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Warhammer Fantasy Roleplay 4e",
+        "WFRP 4e"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "787db7fa81a1c01e59e4995850488cb03c9f544c",
+      "sha256": "5e2707869c89787f042e9bcb2e9c747ce5988c59a7a6247d38c17cd33820c050",
+      "quickstart": {
+        "path": "adapters/wfrp4/QUICKSTART.md",
+        "sha256": "068cb2dbc5c26b759d7edcec860f5accb459c5aa2bda957032a476de14ed889b",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/wfrp4/REFERENCES.md",
+        "sha256": "f2d2a35046acbdbbdb65494619e8c1c716dbced2b1f3bd773e2e49bba04cedb4",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "b1d7af14d277e81c136360660bb1b7c5f21b961e",
+      "upstream_quickstart_git_blob": "bd835b2e3e2b312ecf2626a28755ea612c443b65"
+    },
+    {
+      "id": "dark-heresy2e",
+      "edition": "Dark Heresy / second edition FFG 2014",
+      "path": "adapters/dark-heresy2e/ADAPTER.md",
+      "notice": "adapters/dark-heresy2e/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Dark Heresy 2e",
+        "Dark Heresy 2014"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "fb7c68d4dcce8513a0b6b3b683773ef736e11ad5",
+      "sha256": "5e4440ede5373a5dec32e0d2e51473f860b7c714e281fa1784e2355fba908f44",
+      "quickstart": {
+        "path": "adapters/dark-heresy2e/QUICKSTART.md",
+        "sha256": "d20c3a867f3087399e9099b566247b4040903e2e7f0201b68c50686417ae6339",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/dark-heresy2e/REFERENCES.md",
+        "sha256": "9e40612304c89bb95c078195e05883a2ac42489f5b6750458d52b098b627b903",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "e2d70c300ef239a32d8248bab65a862bc6817cce",
+      "upstream_quickstart_git_blob": "b68c34084e1dc7030557e9bd60f8346d65b150e8"
+    },
+    {
+      "id": "wrath-glory-2020",
+      "edition": "Wrath & Glory / Cubicle 7 revision 2020",
+      "path": "adapters/wrath-glory-2020/ADAPTER.md",
+      "notice": "adapters/wrath-glory-2020/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Wrath & Glory 2020",
+        "Wrath and Glory 2020"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "c5ff41beeaf2d3ebabf352d8eac72ad8d1682536",
+      "sha256": "c147e58f149fd1dae260a29a6b452cf5aae437130bb1106c8c7be7fdccfe2c09",
+      "quickstart": {
+        "path": "adapters/wrath-glory-2020/QUICKSTART.md",
+        "sha256": "e15a168ac5255ce5c308ffded36fbe6778eaf42647e60161fbc5d71f9e5db47e",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/wrath-glory-2020/REFERENCES.md",
+        "sha256": "6b485ded268f575e766d36a7543a494635484dbd67cc422636189441dbe24850",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "1a1642490a12637bfa58d150908603a099697262",
+      "upstream_quickstart_git_blob": "ed7bf4688f66dd80d5a6450f559f3a9658741379"
+    },
+    {
+      "id": "imperium-maledictum-2023",
+      "edition": "Imperium Maledictum / core 2023",
+      "path": "adapters/imperium-maledictum-2023/ADAPTER.md",
+      "notice": "adapters/imperium-maledictum-2023/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Imperium Maledictum 2023",
+        "Imperium Maledictum"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "7acf298cadfa9e34502a2f0ab0e4d0c75ab7fee8",
+      "sha256": "347cfbbe42e198b786df96509caecc773ab4514278ee7d6e9a402349514b873d",
+      "quickstart": {
+        "path": "adapters/imperium-maledictum-2023/QUICKSTART.md",
+        "sha256": "1dddf0d16540dc9d1da471676b7992302f5e5acc39300b3d3939595091041633",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/imperium-maledictum-2023/REFERENCES.md",
+        "sha256": "6419acd487aeee8824c6708a93f94ee0a33fc7a2e0c4117114a90e3567268852",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "101323d543350be816139148142b880c1b28eb63",
+      "upstream_quickstart_git_blob": "82ef9380263835d1038adbfe4d92f58457d5d7a1"
+    },
+    {
+      "id": "shadowdark",
+      "edition": "Shadowdark / original core",
+      "path": "adapters/shadowdark/ADAPTER.md",
+      "notice": "adapters/shadowdark/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Shadowdark core",
+        "Shadowdark RPG"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "c37aa20cb8ecc13d5fc059c2d19e4e2b39f6c0b2",
+      "sha256": "f047f24156a9788df904db64a1a533899cfea82de76d9d8ae1326fce547804d8",
+      "quickstart": {
+        "path": "adapters/shadowdark/QUICKSTART.md",
+        "sha256": "0937d6ba669afc9dfe33ac3429e48902a451dcd2c1e981403b9ca9bfe9a529d9",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/shadowdark/REFERENCES.md",
+        "sha256": "d7f80f991451dff779700940ae486a804dca64a17a1b50f9892961d43a0ec8e2",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "b43daa9306c755d1447da8549671276191ae3147",
+      "upstream_quickstart_git_blob": "503b33cd2ed6749b37aa04959810e45c1db94372"
+    },
+    {
+      "id": "root-rpg",
+      "edition": "Root: The Roleplaying Game / original core",
+      "path": "adapters/root-rpg/ADAPTER.md",
+      "notice": "adapters/root-rpg/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Root RPG",
+        "Root The Roleplaying Game"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "c97eed8e98ddcee6de8bb498c61ceed1d196c6f4",
+      "sha256": "303541e9829d30f184dbc42dec1c26e3b9c09f35d484a9d41558bf5610635f47",
+      "quickstart": {
+        "path": "adapters/root-rpg/QUICKSTART.md",
+        "sha256": "85c7ca2a2a70699c654986729e93a7baa6707f4769c1605b7b4aa0c2f869e78a",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/root-rpg/REFERENCES.md",
+        "sha256": "42d36bdb7dec86fbdb5aa253a8e1afc7a108a476c028ede998c04559471739c3",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "0ddd87fc352643dbf9c517b2b0e719f4c3acc02c",
+      "upstream_quickstart_git_blob": "9fc22f85749f307be98f2fb00d1123839f459799"
+    },
+    {
+      "id": "non-cedere-al-sonno-2006",
+      "edition": "Don't Rest Your Head / core EN 2006",
+      "path": "adapters/non-cedere-al-sonno-2006/ADAPTER.md",
+      "notice": "adapters/non-cedere-al-sonno-2006/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Don't Rest Your Head 2006",
+        "Non cedere al sonno"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "03dae2093cce76cb0f60e43c8cd731c64c025e68",
+      "sha256": "de54d25771179739ad9fa4aa0130e56fd73cabde6bb452027a35550d761b4faf",
+      "quickstart": {
+        "path": "adapters/non-cedere-al-sonno-2006/QUICKSTART.md",
+        "sha256": "972c88e4725b667b235ccaf1424b50f5b53a83a3d4b2eb61e9f108ffa8ff3245",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/non-cedere-al-sonno-2006/REFERENCES.md",
+        "sha256": "e46bafa0d5145052e7505c65851b50fe065dfcb7b6d5b770b0bae777aba8e848",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "2aabaa43c4f9655205d8352f7ff91fc403ae1219",
+      "upstream_quickstart_git_blob": "1e8af62d7a40fae46dddffbf088b6d669cbb203b"
+    },
+    {
+      "id": "star-wars-ffg",
+      "edition": "Star Wars FFG / EotE/AoR/FaD lines, explicit selection",
+      "path": "adapters/star-wars-ffg/ADAPTER.md",
+      "notice": "adapters/star-wars-ffg/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Star Wars FFG",
+        "Star Wars Edge of the Empire",
+        "Star Wars Age of Rebellion",
+        "Star Wars Force and Destiny"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "bfb3a91492ea72904bd733b6875584ecb3642e12",
+      "sha256": "5fd67f64511ebb509447b43ff5789ab194048c7bbfa69a5ca10e8b5a0df0fc4a",
+      "quickstart": {
+        "path": "adapters/star-wars-ffg/QUICKSTART.md",
+        "sha256": "41d288044bc6dac8f347cacd181812f424b594862bf0e36f213f41ab707f4cf6",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/star-wars-ffg/REFERENCES.md",
+        "sha256": "f726d6e0ba5c2957db220284c97cd1416aae518e212552d612866348691a9305",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "a02f0c8f95ed5fdd8b254a47e89fb4cf84c9a1cd",
+      "upstream_quickstart_git_blob": "d6dda0ab192c39faf99c5deba24588c6b5fc4308"
+    },
+    {
+      "id": "ronin",
+      "edition": "Rōnin / Bare Bones / core 2024, confirm",
+      "path": "adapters/ronin/ADAPTER.md",
+      "notice": "adapters/ronin/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Rōnin Slightly Reckless",
+        "Ronin Bare Bones"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "be100d008e3eee12aeb576fcc565e26d60068154",
+      "sha256": "3b8472612b0469398e2a7d7089f41df7fedbbc52c97b966d8b9ae181ae9251b6",
+      "quickstart": {
+        "path": "adapters/ronin/QUICKSTART.md",
+        "sha256": "1688a7f421c101b0d8c77055e09e6b6887de2435dfc063fe089f79e6f42328f5",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/ronin/REFERENCES.md",
+        "sha256": "8dbfb13e050338c5b0aea588e56e621a0f4819667748d16431d2455e4337268b",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "977189309414a64bcc3453c61cf2a6fa0eb0ccf0",
+      "upstream_quickstart_git_blob": "a5b0d639e91bd01bdf5878a4a57f8c118dcd219e"
+    },
+    {
+      "id": "vampiri-v5",
+      "edition": "Vampire: The Masquerade / fifth edition V5",
+      "path": "adapters/vampiri-v5/ADAPTER.md",
+      "notice": "adapters/vampiri-v5/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Vampire The Masquerade V5",
+        "Vampire V5",
+        "Vampiri V5"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "cd45876fe1e7eb07e05f442ba25403ad69af053c",
+      "sha256": "80d15ccbff5562cd52e5c2b8fb4057bac62402bfed47c3e2f37c4992fc20b840",
+      "quickstart": {
+        "path": "adapters/vampiri-v5/QUICKSTART.md",
+        "sha256": "ede5b6ce087dbd12e9efc2c193ad3f6d1964758dd74448e6a533f1128b38150b",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/vampiri-v5/REFERENCES.md",
+        "sha256": "975030d44339e0b888f9207f535153c52881c2d345dc2e2654e0ea38280f8d98",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "6eb6418eca0b3d244a0b4237ce59c5222e1882d1",
+      "upstream_quickstart_git_blob": "cd4f48f280108407edb5d87e02d43e0dbd6c673d"
+    },
+    {
+      "id": "hunter-h5",
+      "edition": "Hunter: The Reckoning / fifth edition 2022",
+      "path": "adapters/hunter-h5/ADAPTER.md",
+      "notice": "adapters/hunter-h5/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Hunter The Reckoning 5e",
+        "Hunter H5"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "de9598f10c8a85569fb2c5fe2ba9e49f3cc19e9a",
+      "sha256": "044e11bdac03d0d43cf883e20120ea7964e98e826485605f8c548d082a5289a9",
+      "quickstart": {
+        "path": "adapters/hunter-h5/QUICKSTART.md",
+        "sha256": "13c1f3baaabdab4c547132aca71a45fab37d8f5046ee4c36d5634c15448d4405",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/hunter-h5/REFERENCES.md",
+        "sha256": "073da99b93ed40165d6cd92cfd588dea9e9020c92c0665fc732da32f9ba6ab0a",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "76022333998972464fd829ef481d767875686c3b",
+      "upstream_quickstart_git_blob": "4854c0ec8a7087fd12bb4ff2f23620ff1bc89e67"
+    },
+    {
+      "id": "werewolf-w5",
+      "edition": "Werewolf: The Apocalypse / fifth edition W5",
+      "path": "adapters/werewolf-w5/ADAPTER.md",
+      "notice": "adapters/werewolf-w5/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Werewolf The Apocalypse 5e",
+        "Werewolf W5",
+        "Licantropi W5"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "40caaded11ba9e4bf94910e475634956c8d2f38b",
+      "sha256": "51b1dddb9032c7928d955987e482d3da2eac71b13d37726b93a0a6387c084cb9",
+      "quickstart": {
+        "path": "adapters/werewolf-w5/QUICKSTART.md",
+        "sha256": "9a5b13ac12fad6f10fd560a59eb6f024b462b1249edd90c9225e017f4578d175",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/werewolf-w5/REFERENCES.md",
+        "sha256": "db398b0653bd2361429eefe0f035d5cd63e74a4bc1dc12f337e14ac4c221d707",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "d360ed5ddbef24c39b55fa995a91e2c1abe589a0",
+      "upstream_quickstart_git_blob": "9074a7a7770c81ecd08f3f4ebbbec911fce1a729"
+    },
+    {
+      "id": "green-oaks-2022",
+      "edition": "Green Oaks / base Briscola / Super Tombola by explicit choice",
+      "path": "adapters/green-oaks-2022/ADAPTER.md",
+      "notice": "adapters/green-oaks-2022/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Green Oaks",
+        "Green Oaks Briscola",
+        "Green Oaks Super Tombola"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "26c568c1a5bcdaaf1e734afbbbdcc1a0d9598c69",
+      "sha256": "b574a997c89d4af3c678e0280bf87ae656d6d9423036b99ec1452ced372b03d4",
+      "quickstart": {
+        "path": "adapters/green-oaks-2022/QUICKSTART.md",
+        "sha256": "3ea4217380d3f8d4361c89467aa4f0bd8fe4d2914e747c9c6037ec7875b6ca2e",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/green-oaks-2022/REFERENCES.md",
+        "sha256": "2366a5ae0dfb6b5b3ffae51e94940713d538b03634e35d4847708638498d5f36",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "d071a4708ea8da8c9b904a0ba38ab9947cbf4efe",
+      "upstream_quickstart_git_blob": "9d6a7048d86f93c2aab35bc5727e53bf7775ddf7"
+    },
+    {
+      "id": "fabula-ultima",
+      "edition": "Fabula Ultima / core IT 1.4 / EN 1.1, explicit choice",
+      "path": "adapters/fabula-ultima/ADAPTER.md",
+      "notice": "adapters/fabula-ultima/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Fabula Ultima IT 1.4",
+        "Fabula Ultima EN 1.1",
+        "Fabula Ultima"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "1a3345855b889ae7be63616918c72d77bd76e423",
+      "sha256": "f00e34372999ba85a2d311c564bf866882874cdc7f82d004ce013e30469a3c00",
+      "quickstart": {
+        "path": "adapters/fabula-ultima/QUICKSTART.md",
+        "sha256": "bdc32d97c31538d1d583d373384b5dd282ba81b1888153d0cfab8b33d136c30c",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/fabula-ultima/REFERENCES.md",
+        "sha256": "65152991b0122f54bd74afbdceb5bd953c0f0d75c76f08853a7c02ccbbc5e130",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "3d177ba7f815c004ff9e2849c18a5f28124515ce",
+      "upstream_quickstart_git_blob": "64b2267fc90bb23472052620d4469629e68f6fd3"
+    },
+    {
+      "id": "dragonbane",
+      "edition": "Dragonbane / original core",
+      "path": "adapters/dragonbane/ADAPTER.md",
+      "notice": "adapters/dragonbane/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Dragonbane core",
+        "Dragonbane"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "c3109c66e89ea4f490d9350209b131bcc7abd2d8",
+      "sha256": "1e26683fb205ed4cd61b633b466d65006462f04332a3e676e564f2596baf9308",
+      "quickstart": {
+        "path": "adapters/dragonbane/QUICKSTART.md",
+        "sha256": "48a60e3c39e76ea0a02718f4c57f00302f098133317ac9989e651b70c04dcf7e",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/dragonbane/REFERENCES.md",
+        "sha256": "230720e2f43f18381f2318faa9cdbade84679b2cf8949158a7f9a0bfe2293ac7",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "101a7aa151ba5ba1b3963403e4fb925be433145a",
+      "upstream_quickstart_git_blob": "4eac2d8a30d20c4a65f54837eb34bd990cd6cb16"
+    },
+    {
+      "id": "troika",
+      "edition": "Troika! / core, version to confirm",
+      "path": "adapters/troika/ADAPTER.md",
+      "notice": "adapters/troika/NOTICE.md",
+      "source_metadata": null,
+      "review": "English draft from public CP33; independent validation and external terms not revalidated",
+      "aliases": [
+        "Troika! core",
+        "Troika!"
+      ],
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "entry_mode": "assist",
+      "git_blob": "17b83a791f9575cbf6cd2f7a9be9809c8abaa39c",
+      "sha256": "774db52c8d08831bcf625f3eaed73d4bc8d80c1d86442e5686229607e7fc2b45",
+      "quickstart": {
+        "path": "adapters/troika/QUICKSTART.md",
+        "sha256": "2a6f83c8b4140a0d3486a625248d95cf2219fa59f5a18eb68ddffc1b613d2b36",
+        "mode": "assist"
+      },
+      "english_validation": "NOT_EVALUATED",
+      "bibliography": {
+        "path": "adapters/troika/REFERENCES.md",
+        "sha256": "dc15f545c0618ff0f194b0264b15749698041c057b681b0b6eca14797cb132d1",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "upstream_git_blob": "d16f9268027fcb5e6e35c22908ffd1af4c414db1",
+      "upstream_quickstart_git_blob": "9eece8735bae28f454a9f161fd2887ee6bd7c463"
     }
-  ]
+  ],
+  "generic_calculators": {
+    "gumshoe-one-2-one": {
+      "path": "library/calculators/gumshoe-one-2-one/calculator.py",
+      "sha256": "bac76aaf3ac3986136ae7912849db3439d7ef1f1e08911f30a2165a9202367ff",
+      "notice": "library/calculators/gumshoe-one-2-one/LICENSE-NOTICE.md",
+      "notice_sha256": "5573ee790ff5b74659ca10d3abd49616c44d07b0ae0665426d0116b9d5cc7d6e",
+      "scope": "generic_only"
+    }
+  },
+  "setting_guides": {
+    "eberron": {
+      "path": "library/settings/EBERRON.md",
+      "sha256": "5d922a73b00e83607bf5c0a63abda8999d4b25a047dff3c9fb41e779fd268beb"
+    },
+    "journey-to-ragnarok": {
+      "path": "library/settings/JOURNEY-TO-RAGNAROK.md",
+      "sha256": "c30c21cd70e68dcd41b38be25f20313aa9186b38e004cc607e9404b4c4e7f6d3"
+    },
+    "brancalonia": {
+      "path": "adapters/brancalonia-5e2014/GASTROCOMICHE-CRAFT.md",
+      "sha256": "652b1b11e6eb82e5b74053347873a9090039e0ca65b8d2d28a21ab02e86e7455"
+    }
+  }
 }

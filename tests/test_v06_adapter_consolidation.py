@@ -13,7 +13,7 @@ class AdapterConsolidation(unittest.TestCase):
     def test_inventory(self):
         audit=json.loads(read("parity/ADAPTER-V06-AUDIT.json"))
         rows=audit["profiles"]
-        self.assertEqual(len(rows),33)
+        self.assertEqual(len(rows),77)
         self.assertEqual({x["id"] for x in rows},{p.parent.name for p in (ROOT/"adapters").glob("*/QUICKSTART.md")})
         table=read("SYSTEM-QUICKSTARTS.md")
         for row in rows:

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Static QA registry generated from SYSTEM-QUICKSTARTS.md; not a new runtime prerequisite or support claim.",
+  "scope": "Static QA registry for 77 CP33 parity candidate paths; not runtime preload or validation.",
   "profiles": [
     {
       "id": "5e-srd51",
@@ -24,6 +24,62 @@
       "adapter": "adapters/dh-srd20/ADAPTER.md"
     },
     {
+      "id": "blades-in-the-dark",
+      "label": "Blades in the Dark / 2017 base / SRD",
+      "mode": "play",
+      "quickstart": "adapters/blades-in-the-dark/QUICKSTART.md",
+      "adapter": "adapters/blades-in-the-dark/ADAPTER.md"
+    },
+    {
+      "id": "mork-borg",
+      "label": "MÖRK BORG / English 2019 core, classless",
+      "mode": "assist",
+      "quickstart": "adapters/mork-borg/QUICKSTART.md",
+      "adapter": "adapters/mork-borg/ADAPTER.md"
+    },
+    {
+      "id": "mausritter",
+      "label": "Mausritter / SRD / base",
+      "mode": "play",
+      "quickstart": "adapters/mausritter/QUICKSTART.md",
+      "adapter": "adapters/mausritter/ADAPTER.md"
+    },
+    {
+      "id": "dungeonslayers-35",
+      "label": "Dungeonslayers 3.5 / EN 2009, local NC-SA",
+      "mode": "play",
+      "quickstart": "adapters/dungeonslayers-35/QUICKSTART.md",
+      "adapter": "adapters/dungeonslayers-35/ADAPTER.md"
+    },
+    {
+      "id": "dungeonslayers-4",
+      "label": "Dungeonslayers 4 / EN 2012, local NC-SA",
+      "mode": "play",
+      "quickstart": "adapters/dungeonslayers-4/QUICKSTART.md",
+      "adapter": "adapters/dungeonslayers-4/ADAPTER.md"
+    },
+    {
+      "id": "not-the-end",
+      "label": "Not the End / Original Italian / HexSys, local NC-SA",
+      "mode": "play",
+      "quickstart": "adapters/not-the-end/QUICKSTART.md",
+      "adapter": "adapters/not-the-end/ADAPTER.md"
+    },
+    {
+      "id": "brancalonia-5e2014",
+      "label": "Brancalonia / D&D 2014 overlay",
+      "mode": "conditional",
+      "quickstart": "adapters/brancalonia-5e2014/QUICKSTART.md",
+      "adapter": "adapters/brancalonia-5e2014/ADAPTER.md"
+    },
+    {
+      "id": "four-against-darkness",
+      "label": "Four Against Darkness / Classic rev4",
+      "mode": "conditional",
+      "quickstart": "adapters/four-against-darkness/QUICKSTART.md",
+      "adapter": "adapters/four-against-darkness/ADAPTER.md"
+    },
+    {
       "id": "dread-tower",
       "label": "Dread / 2005 / physical tower",
       "mode": "assist",
@@ -38,11 +94,88 @@
       "adapter": "adapters/ten-candles/ADAPTER.md"
     },
     {
+      "id": "sine-requie",
+      "label": "Sine Requie / Anno XIII Gold 2011",
+      "mode": "conditional",
+      "quickstart": "adapters/sine-requie/QUICKSTART.md",
+      "adapter": "adapters/sine-requie/ADAPTER.md"
+    },
+    {
+      "id": "lex-arcana",
+      "label": "Lex Arcana / Classic or V Quickstarter (explicit choice)",
+      "mode": "conditional",
+      "quickstart": "adapters/lex-arcana/QUICKSTART.md",
+      "adapter": "adapters/lex-arcana/ADAPTER.md"
+    },
+    {
+      "id": "l5r-5e-2018",
+      "label": "Legend of the Five Rings / FFG 5e 2018",
+      "mode": "conditional",
+      "quickstart": "adapters/l5r-5e-2018/QUICKSTART.md",
+      "adapter": "adapters/l5r-5e-2018/ADAPTER.md"
+    },
+    {
+      "id": "fiasco-classic",
+      "label": "Fiasco Classic / Classic dice edition",
+      "mode": "assist",
+      "quickstart": "adapters/fiasco-classic/QUICKSTART.md",
+      "adapter": "adapters/fiasco-classic/ADAPTER.md"
+    },
+    {
+      "id": "kids-on-bikes-1e",
+      "label": "Kids on Bikes / Deluxe 2018 / 1e",
+      "mode": "conditional",
+      "quickstart": "adapters/kids-on-bikes-1e/QUICKSTART.md",
+      "adapter": "adapters/kids-on-bikes-1e/ADAPTER.md"
+    },
+    {
+      "id": "kids-on-brooms-2020",
+      "label": "Kids on Brooms / 2020",
+      "mode": "conditional",
+      "quickstart": "adapters/kids-on-brooms-2020/QUICKSTART.md",
+      "adapter": "adapters/kids-on-brooms-2020/ADAPTER.md"
+    },
+    {
+      "id": "teens-in-space-2019",
+      "label": "Teens in Space / 2019",
+      "mode": "conditional",
+      "quickstart": "adapters/teens-in-space-2019/QUICKSTART.md",
+      "adapter": "adapters/teens-in-space-2019/ADAPTER.md"
+    },
+    {
       "id": "alice-is-missing-2020",
       "label": "Alice Is Missing / 2020 base",
       "mode": "assist",
       "quickstart": "adapters/alice-is-missing-2020/QUICKSTART.md",
       "adapter": "adapters/alice-is-missing-2020/ADAPTER.md"
+    },
+    {
+      "id": "symbaroum-original",
+      "label": "Symbaroum / Original core 1.1.0",
+      "mode": "conditional",
+      "quickstart": "adapters/symbaroum-original/QUICKSTART.md",
+      "adapter": "adapters/symbaroum-original/ADAPTER.md"
+    },
+    {
+      "id": "numenera",
+      "label": "Numenera / Discovery & Destiny 2018",
+      "mode": "conditional",
+      "quickstart": "adapters/numenera/QUICKSTART.md",
+      "adapter": "adapters/numenera/ADAPTER.md"
+    },
+    {
+      "id": "yellow-king-rpg",
+      "label": "The Yellow King / QuickShock GUMSHOE SRD v3",
+      "mode": "play",
+      "quickstart": "adapters/yellow-king-rpg/QUICKSTART.md",
+      "adapter": "adapters/yellow-king-rpg/ADAPTER.md"
+    },
+    {
+      "id": "7th-sea-2e",
+      "label": "7th Sea / 2e Core",
+      "mode": "conditional",
+      "quickstart": "adapters/7th-sea-2e/QUICKSTART.md",
+      "adapter": "adapters/7th-sea-2e/ADAPTER.md"
     },
     {
       "id": "call-of-cthulhu-7e",
@@ -80,13 +213,6 @@
       "adapter": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md"
     },
     {
-      "id": "fiasco-classic",
-      "label": "Fiasco Classic / Classic dice edition",
-      "mode": "assist",
-      "quickstart": "adapters/fiasco-classic/QUICKSTART.md",
-      "adapter": "adapters/fiasco-classic/ADAPTER.md"
-    },
-    {
       "id": "tattica-eroica",
       "label": "Heroic Tactics / Original",
       "mode": "play",
@@ -108,130 +234,312 @@
       "adapter": "adapters/passione-e-tradimenti/ADAPTER.md"
     },
     {
-      "id": "kids-on-bikes-1e",
-      "label": "Kids on Bikes / Deluxe 2018 / 1e",
-      "mode": "conditional",
-      "quickstart": "adapters/kids-on-bikes-1e/QUICKSTART.md",
-      "adapter": "adapters/kids-on-bikes-1e/ADAPTER.md"
+      "id": "everyone-is-john-2002",
+      "label": "Everyone Is John / 2002 original",
+      "mode": "assist",
+      "quickstart": "adapters/everyone-is-john-2002/QUICKSTART.md",
+      "adapter": "adapters/everyone-is-john-2002/ADAPTER.md"
     },
     {
-      "id": "kids-on-brooms-2020",
-      "label": "Kids on Brooms / 2020",
-      "mode": "conditional",
-      "quickstart": "adapters/kids-on-brooms-2020/QUICKSTART.md",
-      "adapter": "adapters/kids-on-brooms-2020/ADAPTER.md"
+      "id": "ars-magica-5e-standard",
+      "label": "Ars Magica / 5e Standard",
+      "mode": "assist",
+      "quickstart": "adapters/ars-magica-5e-standard/QUICKSTART.md",
+      "adapter": "adapters/ars-magica-5e-standard/ADAPTER.md"
     },
     {
-      "id": "teens-in-space-2019",
-      "label": "Teens in Space / 2019",
-      "mode": "conditional",
-      "quickstart": "adapters/teens-in-space-2019/QUICKSTART.md",
-      "adapter": "adapters/teens-in-space-2019/ADAPTER.md"
+      "id": "breathless-2e",
+      "label": "Breathless / 2e core",
+      "mode": "assist",
+      "quickstart": "adapters/breathless-2e/QUICKSTART.md",
+      "adapter": "adapters/breathless-2e/ADAPTER.md"
     },
     {
-      "id": "numenera",
-      "label": "Numenera / Discovery & Destiny 2018",
-      "mode": "conditional",
-      "quickstart": "adapters/numenera/QUICKSTART.md",
-      "adapter": "adapters/numenera/ADAPTER.md"
+      "id": "wildsea-basic-2023",
+      "label": "The Wildsea / Free Basic Rules 2023",
+      "mode": "assist",
+      "quickstart": "adapters/wildsea-basic-2023/QUICKSTART.md",
+      "adapter": "adapters/wildsea-basic-2023/ADAPTER.md"
     },
     {
-      "id": "symbaroum-original",
-      "label": "Symbaroum / Original core 1.1.0",
-      "mode": "conditional",
-      "quickstart": "adapters/symbaroum-original/QUICKSTART.md",
-      "adapter": "adapters/symbaroum-original/ADAPTER.md"
+      "id": "city-of-mist-original",
+      "label": "City of Mist / original core 2017–2018",
+      "mode": "assist",
+      "quickstart": "adapters/city-of-mist-original/QUICKSTART.md",
+      "adapter": "adapters/city-of-mist-original/ADAPTER.md"
     },
     {
-      "id": "four-against-darkness",
-      "label": "Four Against Darkness / Classic rev4",
-      "mode": "conditional",
-      "quickstart": "adapters/four-against-darkness/QUICKSTART.md",
-      "adapter": "adapters/four-against-darkness/ADAPTER.md"
+      "id": "pokerole-2e",
+      "label": "Pokérole / Corebook 2.0 WIP",
+      "mode": "assist",
+      "quickstart": "adapters/pokerole-2e/QUICKSTART.md",
+      "adapter": "adapters/pokerole-2e/ADAPTER.md"
     },
     {
-      "id": "lex-arcana",
-      "label": "Lex Arcana / Classic or V Quickstarter (explicit choice)",
-      "mode": "conditional",
-      "quickstart": "adapters/lex-arcana/QUICKSTART.md",
-      "adapter": "adapters/lex-arcana/ADAPTER.md"
+      "id": "mythic-gme-2e",
+      "label": "Mythic Game Master Emulator / second edition",
+      "mode": "assist",
+      "quickstart": "adapters/mythic-gme-2e/QUICKSTART.md",
+      "adapter": "adapters/mythic-gme-2e/ADAPTER.md"
     },
     {
-      "id": "l5r-5e-2018",
-      "label": "Legend of the Five Rings / FFG 5e 2018",
-      "mode": "conditional",
-      "quickstart": "adapters/l5r-5e-2018/QUICKSTART.md",
-      "adapter": "adapters/l5r-5e-2018/ADAPTER.md"
+      "id": "ryuutama-en",
+      "label": "Ryuutama / Natural Fantasy Roleplay EN",
+      "mode": "assist",
+      "quickstart": "adapters/ryuutama-en/QUICKSTART.md",
+      "adapter": "adapters/ryuutama-en/ADAPTER.md"
     },
     {
-      "id": "sine-requie",
-      "label": "Sine Requie / Anno XIII Gold 2011",
-      "mode": "conditional",
-      "quickstart": "adapters/sine-requie/QUICKSTART.md",
-      "adapter": "adapters/sine-requie/ADAPTER.md"
+      "id": "cryptid-creeks-2024",
+      "label": "Cryptid Creeks / 2024",
+      "mode": "assist",
+      "quickstart": "adapters/cryptid-creeks-2024/QUICKSTART.md",
+      "adapter": "adapters/cryptid-creeks-2024/ADAPTER.md"
     },
     {
-      "id": "blades-in-the-dark",
-      "label": "Blades in the Dark / 2017 base / SRD",
-      "mode": "play",
-      "quickstart": "adapters/blades-in-the-dark/QUICKSTART.md",
-      "adapter": "adapters/blades-in-the-dark/ADAPTER.md"
+      "id": "critical-sanctuary-en",
+      "label": "Critical Sanctuary / Season 1 EN",
+      "mode": "assist",
+      "quickstart": "adapters/critical-sanctuary-en/QUICKSTART.md",
+      "adapter": "adapters/critical-sanctuary-en/ADAPTER.md"
     },
     {
-      "id": "mork-borg",
-      "label": "MÖRK BORG / English 2019 core, classless",
-      "mode": "play",
-      "quickstart": "adapters/mork-borg/QUICKSTART.md",
-      "adapter": "adapters/mork-borg/ADAPTER.md"
+      "id": "fate-of-cthulhu",
+      "label": "Fate of Cthulhu / original core",
+      "mode": "assist",
+      "quickstart": "adapters/fate-of-cthulhu/QUICKSTART.md",
+      "adapter": "adapters/fate-of-cthulhu/ADAPTER.md"
     },
     {
-      "id": "dungeonslayers-35",
-      "label": "Dungeonslayers 3.5 / EN 2009, local NC-SA",
-      "mode": "play",
-      "quickstart": "adapters/dungeonslayers-35/QUICKSTART.md",
-      "adapter": "adapters/dungeonslayers-35/ADAPTER.md"
+      "id": "pathfinder-2e-remaster",
+      "label": "Pathfinder / 2e Remaster",
+      "mode": "assist",
+      "quickstart": "adapters/pathfinder-2e-remaster/QUICKSTART.md",
+      "adapter": "adapters/pathfinder-2e-remaster/ADAPTER.md"
     },
     {
-      "id": "dungeonslayers-4",
-      "label": "Dungeonslayers 4 / EN 2012, local NC-SA",
-      "mode": "play",
-      "quickstart": "adapters/dungeonslayers-4/QUICKSTART.md",
-      "adapter": "adapters/dungeonslayers-4/ADAPTER.md"
+      "id": "cthulhu-confidential",
+      "label": "Cthulhu Confidential / original GUMSHOE One-2-One",
+      "mode": "assist",
+      "quickstart": "adapters/cthulhu-confidential/QUICKSTART.md",
+      "adapter": "adapters/cthulhu-confidential/ADAPTER.md"
     },
     {
-      "id": "7th-sea-2e",
-      "label": "7th Sea / 2e Core",
-      "mode": "conditional",
-      "quickstart": "adapters/7th-sea-2e/QUICKSTART.md",
-      "adapter": "adapters/7th-sea-2e/ADAPTER.md"
+      "id": "broken-compass-2020",
+      "label": "Broken Compass / legacy Quickstart 2020",
+      "mode": "assist",
+      "quickstart": "adapters/broken-compass-2020/QUICKSTART.md",
+      "adapter": "adapters/broken-compass-2020/ADAPTER.md"
     },
     {
-      "id": "brancalonia-5e2014",
-      "label": "Brancalonia / D&D 2014 overlay",
-      "mode": "conditional",
-      "quickstart": "adapters/brancalonia-5e2014/QUICKSTART.md",
-      "adapter": "adapters/brancalonia-5e2014/ADAPTER.md"
+      "id": "bluebeards-bride",
+      "label": "Bluebeard’s Bride / original base edition",
+      "mode": "assist",
+      "quickstart": "adapters/bluebeards-bride/QUICKSTART.md",
+      "adapter": "adapters/bluebeards-bride/ADAPTER.md"
     },
     {
-      "id": "mausritter",
-      "label": "Mausritter / SRD / base",
-      "mode": "play",
-      "quickstart": "adapters/mausritter/QUICKSTART.md",
-      "adapter": "adapters/mausritter/ADAPTER.md"
+      "id": "spire-core",
+      "label": "Spire / The City Must Fall core",
+      "mode": "assist",
+      "quickstart": "adapters/spire-core/QUICKSTART.md",
+      "adapter": "adapters/spire-core/ADAPTER.md"
     },
     {
-      "id": "not-the-end",
-      "label": "Not the End / Original Italian / HexSys, local NC-SA",
-      "mode": "play",
-      "quickstart": "adapters/not-the-end/QUICKSTART.md",
-      "adapter": "adapters/not-the-end/ADAPTER.md"
+      "id": "one-ring-2e",
+      "label": "The One Ring / second edition",
+      "mode": "assist",
+      "quickstart": "adapters/one-ring-2e/QUICKSTART.md",
+      "adapter": "adapters/one-ring-2e/ADAPTER.md"
     },
     {
-      "id": "yellow-king-rpg",
-      "label": "The Yellow King / QuickShock GUMSHOE SRD v3",
-      "mode": "play",
-      "quickstart": "adapters/yellow-king-rpg/QUICKSTART.md",
-      "adapter": "adapters/yellow-king-rpg/ADAPTER.md"
+      "id": "dolmenwood",
+      "label": "Dolmenwood / core, edition to be confirmed by table",
+      "mode": "assist",
+      "quickstart": "adapters/dolmenwood/QUICKSTART.md",
+      "adapter": "adapters/dolmenwood/ADAPTER.md"
+    },
+    {
+      "id": "end-of-the-world-ffg",
+      "label": "The End of the World / FFG/Edge line",
+      "mode": "assist",
+      "quickstart": "adapters/end-of-the-world-ffg/QUICKSTART.md",
+      "adapter": "adapters/end-of-the-world-ffg/ADAPTER.md"
+    },
+    {
+      "id": "vaesen-2020",
+      "label": "Vaesen / core 2020",
+      "mode": "assist",
+      "quickstart": "adapters/vaesen-2020/QUICKSTART.md",
+      "adapter": "adapters/vaesen-2020/ADAPTER.md"
+    },
+    {
+      "id": "wilderfeast-qs14",
+      "label": "Wilderfeast / Quickstart 1.4",
+      "mode": "assist",
+      "quickstart": "adapters/wilderfeast-qs14/QUICKSTART.md",
+      "adapter": "adapters/wilderfeast-qs14/ADAPTER.md"
+    },
+    {
+      "id": "heart-core",
+      "label": "Heart: The City Beneath / original core",
+      "mode": "assist",
+      "quickstart": "adapters/heart-core/QUICKSTART.md",
+      "adapter": "adapters/heart-core/ADAPTER.md"
+    },
+    {
+      "id": "nobi-nobi-thriller-en",
+      "label": "Nobi Nobi: Thriller / English rules",
+      "mode": "assist",
+      "quickstart": "adapters/nobi-nobi-thriller-en/QUICKSTART.md",
+      "adapter": "adapters/nobi-nobi-thriller-en/ADAPTER.md"
+    },
+    {
+      "id": "cowboy-bebop-quickstart",
+      "label": "Cowboy Bebop / original Quickstart",
+      "mode": "assist",
+      "quickstart": "adapters/cowboy-bebop-quickstart/QUICKSTART.md",
+      "adapter": "adapters/cowboy-bebop-quickstart/ADAPTER.md"
+    },
+    {
+      "id": "brindlewood-bay-short",
+      "label": "Brindlewood Bay / short English rules",
+      "mode": "assist",
+      "quickstart": "adapters/brindlewood-bay-short/QUICKSTART.md",
+      "adapter": "adapters/brindlewood-bay-short/ADAPTER.md"
+    },
+    {
+      "id": "lovecraftesque-1e",
+      "label": "Lovecraftesque / first edition",
+      "mode": "assist",
+      "quickstart": "adapters/lovecraftesque-1e/QUICKSTART.md",
+      "adapter": "adapters/lovecraftesque-1e/ADAPTER.md"
+    },
+    {
+      "id": "wanderhome",
+      "label": "Wanderhome / original core",
+      "mode": "assist",
+      "quickstart": "adapters/wanderhome/QUICKSTART.md",
+      "adapter": "adapters/wanderhome/ADAPTER.md"
+    },
+    {
+      "id": "household-2e",
+      "label": "Household / second edition Fortune System",
+      "mode": "assist",
+      "quickstart": "adapters/household-2e/QUICKSTART.md",
+      "adapter": "adapters/household-2e/ADAPTER.md"
+    },
+    {
+      "id": "wfrp4",
+      "label": "Warhammer Fantasy Roleplay / fourth edition",
+      "mode": "assist",
+      "quickstart": "adapters/wfrp4/QUICKSTART.md",
+      "adapter": "adapters/wfrp4/ADAPTER.md"
+    },
+    {
+      "id": "dark-heresy2e",
+      "label": "Dark Heresy / second edition FFG 2014",
+      "mode": "assist",
+      "quickstart": "adapters/dark-heresy2e/QUICKSTART.md",
+      "adapter": "adapters/dark-heresy2e/ADAPTER.md"
+    },
+    {
+      "id": "wrath-glory-2020",
+      "label": "Wrath & Glory / Cubicle 7 revision 2020",
+      "mode": "assist",
+      "quickstart": "adapters/wrath-glory-2020/QUICKSTART.md",
+      "adapter": "adapters/wrath-glory-2020/ADAPTER.md"
+    },
+    {
+      "id": "imperium-maledictum-2023",
+      "label": "Imperium Maledictum / core 2023",
+      "mode": "assist",
+      "quickstart": "adapters/imperium-maledictum-2023/QUICKSTART.md",
+      "adapter": "adapters/imperium-maledictum-2023/ADAPTER.md"
+    },
+    {
+      "id": "shadowdark",
+      "label": "Shadowdark / original core",
+      "mode": "assist",
+      "quickstart": "adapters/shadowdark/QUICKSTART.md",
+      "adapter": "adapters/shadowdark/ADAPTER.md"
+    },
+    {
+      "id": "root-rpg",
+      "label": "Root: The Roleplaying Game / original core",
+      "mode": "assist",
+      "quickstart": "adapters/root-rpg/QUICKSTART.md",
+      "adapter": "adapters/root-rpg/ADAPTER.md"
+    },
+    {
+      "id": "non-cedere-al-sonno-2006",
+      "label": "Don't Rest Your Head / core EN 2006",
+      "mode": "assist",
+      "quickstart": "adapters/non-cedere-al-sonno-2006/QUICKSTART.md",
+      "adapter": "adapters/non-cedere-al-sonno-2006/ADAPTER.md"
+    },
+    {
+      "id": "star-wars-ffg",
+      "label": "Star Wars FFG / EotE/AoR/FaD lines, explicit selection",
+      "mode": "assist",
+      "quickstart": "adapters/star-wars-ffg/QUICKSTART.md",
+      "adapter": "adapters/star-wars-ffg/ADAPTER.md"
+    },
+    {
+      "id": "ronin",
+      "label": "Rōnin / Bare Bones / core 2024, confirm",
+      "mode": "assist",
+      "quickstart": "adapters/ronin/QUICKSTART.md",
+      "adapter": "adapters/ronin/ADAPTER.md"
+    },
+    {
+      "id": "vampiri-v5",
+      "label": "Vampire: The Masquerade / fifth edition V5",
+      "mode": "assist",
+      "quickstart": "adapters/vampiri-v5/QUICKSTART.md",
+      "adapter": "adapters/vampiri-v5/ADAPTER.md"
+    },
+    {
+      "id": "hunter-h5",
+      "label": "Hunter: The Reckoning / fifth edition 2022",
+      "mode": "assist",
+      "quickstart": "adapters/hunter-h5/QUICKSTART.md",
+      "adapter": "adapters/hunter-h5/ADAPTER.md"
+    },
+    {
+      "id": "werewolf-w5",
+      "label": "Werewolf: The Apocalypse / fifth edition W5",
+      "mode": "assist",
+      "quickstart": "adapters/werewolf-w5/QUICKSTART.md",
+      "adapter": "adapters/werewolf-w5/ADAPTER.md"
+    },
+    {
+      "id": "green-oaks-2022",
+      "label": "Green Oaks / base Briscola / Super Tombola by explicit choice",
+      "mode": "assist",
+      "quickstart": "adapters/green-oaks-2022/QUICKSTART.md",
+      "adapter": "adapters/green-oaks-2022/ADAPTER.md"
+    },
+    {
+      "id": "fabula-ultima",
+      "label": "Fabula Ultima / core IT 1.4 / EN 1.1, explicit choice",
+      "mode": "assist",
+      "quickstart": "adapters/fabula-ultima/QUICKSTART.md",
+      "adapter": "adapters/fabula-ultima/ADAPTER.md"
+    },
+    {
+      "id": "dragonbane",
+      "label": "Dragonbane / original core",
+      "mode": "assist",
+      "quickstart": "adapters/dragonbane/QUICKSTART.md",
+      "adapter": "adapters/dragonbane/ADAPTER.md"
+    },
+    {
+      "id": "troika",
+      "label": "Troika! / core, version to confirm",
+      "mode": "assist",
+      "quickstart": "adapters/troika/QUICKSTART.md",
+      "adapter": "adapters/troika/ADAPTER.md"
     }
   ]
 }

@@ -32,7 +32,7 @@
 | **Legend of the Five Rings (FFG 5e 2018)** | **65%** — **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; conventional reference only |
 | **Sine Requie (Anno XIII Gold 2011)** | **65%** — **Conditional play / assistance** | **NOT EVALUATED** | Verify prerequisites and permitted sources; conventional reference only |
 | **Blades in the Dark (2017 base / SRD)** | **65%** — scoped experimental profile | **NOT EVALUATED** | Scoped experimental play; applicable source licence; conventional reference only |
-| **MÖRK BORG (English 2019 core, classless)** | **65%** — scoped experimental profile | **NOT EVALUATED** | Scoped experimental play; applicable source licence; conventional reference only |
+| **MÖRK BORG (English 2019 core, classless)** | **NOT EVALUATED** | **NOT EVALUATED** | Independent table assistance; no autonomous-play claim |
 | **Dungeonslayers 3.5 (EN 2009, local NC-SA)** | **65%** — scoped experimental profile | **NOT EVALUATED** | Scoped experimental play; non-commercial local licence; conventional reference only |
 | **Dungeonslayers 4 (EN 2012, local NC-SA)** | **65%** — scoped experimental profile | **NOT EVALUATED** | Scoped experimental play; non-commercial local licence; conventional reference only |
 | **7th Sea (2e Core)** | **65%** — **Conditional play / assistance** | **NOT EVALUATED** | Verify Core prerequisites and permitted sources; conventional reference only |
@@ -98,9 +98,93 @@ Dungeonslayers 3.5 EN 2009 and Dungeonslayers 4 EN 2012 are separate NC-SA modul
 
 7th Sea uses second-edition Core, not 1e, 3e or Khitai. Load the extended PROCEDURE.md selectively after the gate for actual creation, Raise, sequence, duel, Wound, Story or ship questions; no full catalog or pre-gate reading.
 
-All 33 upstream game profiles now have English candidate entry paths; Family & Mixed Age is a separate overlay. The four final adapters are condensed operational ports, not a fully validated line-by-line translation. Brancalonia has English companions for all 66 indexed cultural sections; the original Italian and unindexed specialist sources remain available for selective interpretation. Use current mode and source scope; no new numerical support claim without release gates.
+All 77 upstream game profiles now have English candidate entry paths; Family & Mixed Age is a separate overlay. The 44 new routes are independent table assistance, not autonomous play or a fully validated line-by-line translation. Brancalonia has English companions for all 66 indexed cultural sections; the original Italian and unindexed specialist sources remain available for selective interpretation. Use current mode and source scope; no new numerical support claim without release gates.
 
 ## TUTOR-QUICKSTART-P0 — universal routing constraint
 Every registered profile, discovered system and Family & Mixed Age overlay uses the post-gate CORE teaching contract: know, apply and proactively teach verified distinctive mechanics before decisions and within relevant windows. Experience changes guidance, not the ruleset. The active adapter's hook is a trigger reminder, not a new rules source. Modes, rights and material prerequisites remain unchanged; reference percentages are conventional upstream values, not English measurements. Do not load other adapters.
 
-V0.6 parity update: inherited conventional references are not English measurements. All 33 entries remain independently NOT EVALUATED; mode, rights and minimum state prevail. Other/unavailable systems retain no numeric estimate.
+V0.6 parity update: inherited conventional references are not English measurements. All 77 entries remain independently NOT EVALUATED; mode, rights and minimum state prevail. Other/unavailable systems retain no numeric estimate.
+
+## Canonical route registry — CP33 parity candidate
+
+All 77 entries are independently NOT EVALUATED. New independent-assistance routes have no numerical autonomous-play estimate. Existing conventional upstream estimates are not English measurements. Family & Mixed Age is an overlay, not a route. Never silently substitute a system or select assist-only routes for autonomous play.
+
+| ID | Edition | Scope | Entry | File |
+|---|---|---|---|---|
+| dnd_2014 | D&D 2014 / SRD 5.1 | SRD | play | [ADAPTER.md](adapters/5e-srd51/ADAPTER.md) |
+| dnd_2024 | D&D 2024 / SRD 5.2.1 | SRD | play | [ADAPTER.md](adapters/5e-srd521/ADAPTER.md) |
+| daggerheart_srd20 | Daggerheart / SRD 2.0 | LEGACY | play | [ADAPTER.md](adapters/dh-srd20/ADAPTER.md) |
+| blades-in-the-dark | Blades in the Dark / 2017 base / SRD | SRD | play | [ADAPTER.md](adapters/blades-in-the-dark/ADAPTER.md) |
+| mork-borg | MÖRK BORG / English 2019 core, classless | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/mork-borg/ADAPTER.md) |
+| mausritter | Mausritter / SRD / base | SRD | play | [ADAPTER.md](adapters/mausritter/ADAPTER.md) |
+| dungeonslayers-35 | Dungeonslayers 3.5 / EN 2009, local NC-SA | NC_SA | play | [ADAPTER.md](adapters/dungeonslayers-35/ADAPTER.md) |
+| dungeonslayers-4 | Dungeonslayers 4 / EN 2012, local NC-SA | NC_SA | play | [ADAPTER.md](adapters/dungeonslayers-4/ADAPTER.md) |
+| not-the-end | Not the End / Original Italian / HexSys, local NC-SA | NC_SA | play | [ADAPTER.md](adapters/not-the-end/ADAPTER.md) |
+| brancalonia-5e2014 | Brancalonia / D&D 2014 overlay | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/brancalonia-5e2014/ADAPTER.md) |
+| four-against-darkness | Four Against Darkness / Classic rev4 | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/four-against-darkness/ADAPTER.md) |
+| dread-tower | Dread / 2005 / physical tower | ASSISTITO_FISICO | assist | [ADAPTER.md](adapters/dread-tower/ADAPTER.md) |
+| ten-candles | Ten Candles / 1e 2015 | ASSISTITO_FISICO | assist | [ADAPTER.md](adapters/ten-candles/ADAPTER.md) |
+| sine-requie | Sine Requie / Anno XIII Gold 2011 | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/sine-requie/ADAPTER.md) |
+| lex-arcana | Lex Arcana / Classic or V Quickstarter (explicit choice) | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/lex-arcana/ADAPTER.md) |
+| l5r-5e-2018 | Legend of the Five Rings / FFG 5e 2018 | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/l5r-5e-2018/ADAPTER.md) |
+| fiasco-classic | Fiasco Classic / Classic dice edition | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/fiasco-classic/ADAPTER.md) |
+| kids-on-bikes-1e | Kids on Bikes / Deluxe 2018 / 1e | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/kids-on-bikes-1e/ADAPTER.md) |
+| kids-on-brooms-2020 | Kids on Brooms / 2020 | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/kids-on-brooms-2020/ADAPTER.md) |
+| teens-in-space-2019 | Teens in Space / 2019 | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/teens-in-space-2019/ADAPTER.md) |
+| alice-is-missing-2020 | Alice Is Missing / 2020 base | FACILITATORE | assist | [ADAPTER.md](adapters/alice-is-missing-2020/ADAPTER.md) |
+| symbaroum-original | Symbaroum / Original core 1.1.0 | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/symbaroum-original/ADAPTER.md) |
+| numenera | Numenera / Discovery & Destiny 2018 | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/numenera/ADAPTER.md) |
+| yellow-king-rpg | The Yellow King / QuickShock GUMSHOE SRD v3 | SRD | play | [ADAPTER.md](adapters/yellow-king-rpg/ADAPTER.md) |
+| 7th-sea-2e | 7th Sea / 2e Core | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/7th-sea-2e/ADAPTER.md) |
+| call-of-cthulhu-7e | Call of Cthulhu / 7th edition | INDIPENDENTE_ASSISTITO | conditional | [ADAPTER.md](adapters/call-of-cthulhu-7e/ADAPTER.md) |
+| cyberpunk-red | Cyberpunk RED / RED core and errata | AUSILIO_ASSISTITO | assist | [ADAPTER.md](adapters/cyberpunk-red/ADAPTER.md) |
+| draw-steel | Draw Steel / 2025 | SCELTA_ALTERNATIVA | assist | [ADAPTER.md](adapters/draw-steel/ADAPTER.md) |
+| swade | Savage Worlds / Adventure Edition | SCELTA_ALTERNATIVA | assist | [ADAPTER.md](adapters/swade/ADAPTER.md) |
+| pasion-de-las-pasiones-quickstart | Pasión de las Pasiones / Quickstart | SCELTA_ALTERNATIVA | assist | [ADAPTER.md](adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md) |
+| tattica-eroica | Heroic Tactics / Original | ORIGINALE | play | [ADAPTER.md](adapters/tattica-eroica/ADAPTER.md) |
+| avventura-pulp-esplosiva | Pulp Adventure with Exploding Dice / Original | ORIGINALE | play | [ADAPTER.md](adapters/avventura-pulp-esplosiva/ADAPTER.md) |
+| passione-e-tradimenti | Passion and Betrayal / Original | ORIGINALE | play | [ADAPTER.md](adapters/passione-e-tradimenti/ADAPTER.md) |
+| everyone-is-john-2002 | Everyone Is John / 2002 original | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/everyone-is-john-2002/ADAPTER.md) |
+| ars-magica-5e-standard | Ars Magica / 5e Standard | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/ars-magica-5e-standard/ADAPTER.md) |
+| breathless-2e | Breathless / 2e core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/breathless-2e/ADAPTER.md) |
+| wildsea-basic-2023 | The Wildsea / Free Basic Rules 2023 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/wildsea-basic-2023/ADAPTER.md) |
+| city-of-mist-original | City of Mist / original core 2017–2018 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/city-of-mist-original/ADAPTER.md) |
+| pokerole-2e | Pokérole / Corebook 2.0 WIP | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/pokerole-2e/ADAPTER.md) |
+| mythic-gme-2e | Mythic Game Master Emulator / second edition | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/mythic-gme-2e/ADAPTER.md) |
+| ryuutama-en | Ryuutama / Natural Fantasy Roleplay EN | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/ryuutama-en/ADAPTER.md) |
+| cryptid-creeks-2024 | Cryptid Creeks / 2024 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/cryptid-creeks-2024/ADAPTER.md) |
+| critical-sanctuary-en | Critical Sanctuary / Season 1 EN | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/critical-sanctuary-en/ADAPTER.md) |
+| fate-of-cthulhu | Fate of Cthulhu / original core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/fate-of-cthulhu/ADAPTER.md) |
+| pathfinder-2e-remaster | Pathfinder / 2e Remaster | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/pathfinder-2e-remaster/ADAPTER.md) |
+| cthulhu-confidential | Cthulhu Confidential / original GUMSHOE One-2-One | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/cthulhu-confidential/ADAPTER.md) |
+| broken-compass-2020 | Broken Compass / legacy Quickstart 2020 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/broken-compass-2020/ADAPTER.md) |
+| bluebeards-bride | Bluebeard’s Bride / original base edition | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/bluebeards-bride/ADAPTER.md) |
+| spire-core | Spire / The City Must Fall core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/spire-core/ADAPTER.md) |
+| one-ring-2e | The One Ring / second edition | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/one-ring-2e/ADAPTER.md) |
+| dolmenwood | Dolmenwood / core, edition to be confirmed by table | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/dolmenwood/ADAPTER.md) |
+| end-of-the-world-ffg | The End of the World / FFG/Edge line | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/end-of-the-world-ffg/ADAPTER.md) |
+| vaesen-2020 | Vaesen / core 2020 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/vaesen-2020/ADAPTER.md) |
+| wilderfeast-qs14 | Wilderfeast / Quickstart 1.4 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/wilderfeast-qs14/ADAPTER.md) |
+| heart-core | Heart: The City Beneath / original core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/heart-core/ADAPTER.md) |
+| nobi-nobi-thriller-en | Nobi Nobi: Thriller / English rules | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/nobi-nobi-thriller-en/ADAPTER.md) |
+| cowboy-bebop-quickstart | Cowboy Bebop / original Quickstart | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/cowboy-bebop-quickstart/ADAPTER.md) |
+| brindlewood-bay-short | Brindlewood Bay / short English rules | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/brindlewood-bay-short/ADAPTER.md) |
+| lovecraftesque-1e | Lovecraftesque / first edition | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/lovecraftesque-1e/ADAPTER.md) |
+| wanderhome | Wanderhome / original core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/wanderhome/ADAPTER.md) |
+| household-2e | Household / second edition Fortune System | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/household-2e/ADAPTER.md) |
+| wfrp4 | Warhammer Fantasy Roleplay / fourth edition | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/wfrp4/ADAPTER.md) |
+| dark-heresy2e | Dark Heresy / second edition FFG 2014 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/dark-heresy2e/ADAPTER.md) |
+| wrath-glory-2020 | Wrath & Glory / Cubicle 7 revision 2020 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/wrath-glory-2020/ADAPTER.md) |
+| imperium-maledictum-2023 | Imperium Maledictum / core 2023 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/imperium-maledictum-2023/ADAPTER.md) |
+| shadowdark | Shadowdark / original core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/shadowdark/ADAPTER.md) |
+| root-rpg | Root: The Roleplaying Game / original core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/root-rpg/ADAPTER.md) |
+| non-cedere-al-sonno-2006 | Don't Rest Your Head / core EN 2006 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/non-cedere-al-sonno-2006/ADAPTER.md) |
+| star-wars-ffg | Star Wars FFG / EotE/AoR/FaD lines, explicit selection | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/star-wars-ffg/ADAPTER.md) |
+| ronin | Rōnin / Bare Bones / core 2024, confirm | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/ronin/ADAPTER.md) |
+| vampiri-v5 | Vampire: The Masquerade / fifth edition V5 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/vampiri-v5/ADAPTER.md) |
+| hunter-h5 | Hunter: The Reckoning / fifth edition 2022 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/hunter-h5/ADAPTER.md) |
+| werewolf-w5 | Werewolf: The Apocalypse / fifth edition W5 | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/werewolf-w5/ADAPTER.md) |
+| green-oaks-2022 | Green Oaks / base Briscola / Super Tombola by explicit choice | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/green-oaks-2022/ADAPTER.md) |
+| fabula-ultima | Fabula Ultima / core IT 1.4 / EN 1.1, explicit choice | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/fabula-ultima/ADAPTER.md) |
+| dragonbane | Dragonbane / original core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/dragonbane/ADAPTER.md) |
+| troika | Troika! / core, version to confirm | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/troika/ADAPTER.md) |

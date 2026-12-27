@@ -9,3 +9,5 @@ We take every report seriously and, where necessary, correct, modify or remove t
 Your contribution helps us build a better gaming experience, respecting everyone involved.
 
 This page is available on request and is not shown automatically during play. Mandatory attributions under applicable licences remain in force.
+
+See [publisher collaboration policy](ASSISTANCE-AND-PUBLISHER-POLICY.md) and [Maximum Lawful Assistance](MAXIMUM-LAWFUL-ASSISTANCE.md). Rights reports are separate from feedback and the €1 guarantee; existing terms and channels remain unchanged.

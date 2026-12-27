@@ -17,7 +17,7 @@ class RuntimeManifest(unittest.TestCase):
         self.assertEqual(manifest["pre_gate"],["BOOTSTRAP.md"])
         self.assertEqual(manifest["fast_live_narrative"],["BOOTSTRAP.md"])
         self.assertEqual(manifest["post_gate_order"],CHAIN)
-        self.assertEqual(set(manifest["git_blobs"]),set(REQUIRED))
+        self.assertEqual(set(manifest["git_blobs"]),set(REQUIRED)|set(['library/route_preflight.py', 'library/INDEPENDENT-ASSISTANCE.md', 'library/SETTING-ASSISTANCE.md', 'library/ORIGINAL-GENRE-PLAY.md', 'library/ADVENTURE-TOOLS.md', 'library/GENRE-CRAFT.md']))
         for path,sha in manifest["git_blobs"].items():
             with self.subTest(path=path):
                 self.assertRegex(sha,r"^[0-9a-f]{40}$")
@@ -31,7 +31,7 @@ class RuntimeManifest(unittest.TestCase):
         audit=json.loads((ROOT/"parity/ADAPTER-V06-AUDIT.json").read_text())
         index=json.loads((ROOT/"library/RULES-INDEX.json").read_text())
         pins={f"adapters/{p['id']}/ADAPTER.md":p["reviewed_adapter"] for p in audit["profiles"]}
-        self.assertEqual(len(pins),33)
+        self.assertEqual(len(pins),77)
         self.assertEqual(pins,{p["path"]:p["git_blob"] for p in index["profiles"]})
         for path,sha in pins.items(): self.assertEqual(blob(path),sha)
 if __name__=="__main__":unittest.main()

@@ -1,0 +1,9 @@
+# Attribution and calculator scope
+
+This product is based on Breathless, published by Fari RPGs (https://farirpgs.com/), developed and authored by Rene-Pier Deshaies-Gelinas, and is licensed for use under the Open RPG Creative License. This product is licensed under the ORC License held in the Library of Congress at TX 9-307-067 and available online at various locations including www.azoralaw.com/orclicense and others. All warranties are disclaimed as set forth therein.
+
+ORC applies to Adapted Licensed Material within the relevant Work, not merely the Python file. General licences do not restrict ORC rights. Reserved Material includes project visual identity and trademarks and other ORC Reserved Material, if present; no additional Reserved Material is designated Licensed Material. Original contribution: Divertoscopio — Breathless 2e, Massimiliano Banini and respective contributors, https://github.com/massimilianobanini/divertoscopio; English adaptation RoleVow. No Mythwork Breathless Frightmare Edition material is included or licensed here. Sources: https://farirpgs.com/breathless/creator-kit/license/ ; https://farirpgs.com/breathless/creator-kit/breathless-srd/ ; https://paizo.com/orclicense ; https://www.azoralaw.com/orclicense .
+
+Original calculation code is distinguished from adapted material; the repository-wide MIT licence does not relicense adapted content. The local terms govern the adapted portions. No affiliation, no grant of rights over reserved material, imagery or trademarks. Changes: scoped mathematical implementation and English localization, without manuals, campaigns or assets. Upstream attribution and actual licence scope are preserved; external terms have not been independently revalidated in CP03.
+
+Upstream notice: https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/breathless-2e/math/LICENSE-NOTICE.md

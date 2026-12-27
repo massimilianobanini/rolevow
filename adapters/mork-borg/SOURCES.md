@@ -1,10 +1,5 @@
-# Verification sources — MÖRK BORG
+# Scoped verification — MÖRK BORG
 
-Edition: English 2019 core, classless. Reference links, not evidence of live consultation or general authorization. Relevant official source and errata prevail over community. Distinguish RAW, interpretation, improvement and variant. Use only necessary permitted detail.
+2019 English core. The official [licence](https://morkborg.com/license/) and [content](https://morkborg.com/content/) pages identify resources and conditions, not general authorization for an AI assistant. Free access is not permission for all uses.
 
-- https://www.morkborg.com/content/
-- https://jnohr.itch.io/mrk-borg-free
-
-## Scope
-
-Experimental compatibility within third-party licence scope. No prohibited or unauthorized sources. Uncovered editorial content, catalogs and commercial material not included.
+Independent assistance is limited to permitted functions and lawfully shareable table facts or results. Do not reconstruct unverified rules, tables or procedures. [NOTICE.md](NOTICE.md) explains scope and revision; [REFERENCES.md](REFERENCES.md) is only for explicit further reading or relevant disputes.

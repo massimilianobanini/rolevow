@@ -9,7 +9,7 @@ def read(path):
 class QuickstartTeaching(unittest.TestCase):
     def test_all_profiles_have_teaching_hooks(self):
         paths = list((ROOT / "adapters").glob("*/ADAPTER.md"))
-        self.assertGreaterEqual(len(paths), 34)
+        self.assertEqual(len(paths), 78)
         for path in paths:
             with self.subTest(path=path):
                 self.assertIn(MARK, path.read_text(encoding="utf-8"))
@@ -26,7 +26,7 @@ class QuickstartTeaching(unittest.TestCase):
     def test_v06_scope_consistency(self):
         s = read("core/CORE.md")
         self.assertIn("PUBLIC TECHNICAL PLAYTEST V0.6", s)
-        self.assertIn("33 scoped game entry paths", s)
+        self.assertIn("77 scoped game entry paths", s)
         self.assertIn("table assistance is not autonomous play", s)
         self.assertIn("never offer or activate graphical rendering", s)
         self.assertNotIn("supports only solo play with D&D 5e 2014", s)

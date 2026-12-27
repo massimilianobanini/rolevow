@@ -36,9 +36,9 @@ class InventoryV05(unittest.TestCase):
                 self.assertNotEqual(x["status"],"pending")
                 if x["status"] in ("original-reference-staged-english-localization-pending","upstream-code-staged-localization-pending"):
                     self.assertEqual(blob((ROOT/x["target"]).read_bytes()),x["source_blob"])
-    def test_33_distinct_routes(self):
+    def test_77_distinct_routes(self):
         files=sorted(ROOT.glob("adapters/*/QUICKSTART.md"))
-        self.assertEqual(len(files),33)
+        self.assertEqual(len(files),77)
         catalog=read("CATALOGO-GDR.md")
         quick=read("SYSTEM-QUICKSTARTS.md")
         for p in files:

@@ -8,4 +8,4 @@ The Negative Price Ultra-Guarantee is **ACTIVE since 19 November 2026 (Europe/Ro
 
 For development provenance see Divertoscopio `08814049a1d655d7ac31028b28239a67b08fe7cf` and the source baseline in README. A validated product release requires approval and evidence; a public technical test is not that release.
 
-The catalog contains 33 scoped entry paths, not 33 fully autonomous systems. Separate permitted play, assistance, physical facilitation and alternatives. Measure actual simplicity, teaching, fidelity and recovery before new comparative claims; free access and no own credits are not proven exclusive advantages. No change to active guarantee, budget or terms.
+The catalog contains 77 scoped entry paths, not 77 fully autonomous systems. Separate permitted play, assistance, physical facilitation and alternatives. Measure actual simplicity, teaching, fidelity and recovery before new comparative claims; free access and no own credits are not proven exclusive advantages. No change to active guarantee, budget or terms.

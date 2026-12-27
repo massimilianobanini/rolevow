@@ -74,3 +74,9 @@ At [26a7a15](https://github.com/massimilianobanini/rolevow/commit/26a7a154c0a101
 ## Follow-up — 7th Sea extended procedures
 
 At [7d7b907](https://github.com/massimilianobanini/rolevow/commit/7d7b907ac254afab2d1a78d84a1260440ed5d05d), seven further documents staged in English, including the historical extended Core 2e procedure (Hero creation, Raises, sequences, Hero/Danger Points, Wounds, Brutes, dueling, Stories, Corruption, Villain resources, maritime adventures and Sorcery). 29/33 quickstarts staged; four remain. 67 manifest records pending. The port retains conditional availability and requires rule-specific source validation and independent playtesting. No live guarantee change or main merge.
+
+## CP33 current candidate
+The earlier 361-file/33-route statement above is historical. Current upstream reference: `4de7b730b691338e2d68f59a71c93e738847ff2d`. See PROFILE-REGISTRY.json, ADAPTER-V06-AUDIT.json and the archived PRE-CP33 inventories. Current route count: 77 plus Family & Mixed Age overlay. Independent English actual play, full legal clearance and live Fast Boot evidence remain unvalidated.
+
+## CP33 / CP10 local candidate — 27 December 2026
+The current technical candidate targets 77 scoped game paths plus the separate Family & Mixed Age overlay. The preceding 33-profile checkpoints describe historical releases; do not read them as the current inventory. See the [current route index](../library/RULES-INDEX.json), [current support matrix](../SYSTEM-SUPPORT.md), and [MLA](../MAXIMUM-LAWFUL-ASSISTANCE.md). The latest owner approval, independent English gameplay, real cold-start timing, and format-specific rights clearance must not be inferred from prior releases or fixture results. The candidate is not yet a new public commit.

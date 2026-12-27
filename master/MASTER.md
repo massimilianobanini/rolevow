@@ -115,7 +115,7 @@ If a precise request is already present, **skip** this submenu. Ask for adventur
 
 **Source hierarchy:**
 
-A. **PRIMARY / CAMPAIGN CANON:** the legitimately supplied published text, relevant errata, publisher statements, an active licensed SRD for mechanics, and facts already established in this campaign. This technical playtest includes 33 scoped profiles, including distinct D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0) adapters; **none is validated through independent English actual play**. The SRDs do **not** make every adventure, monster or illustration redistributable, and Daggerheart public distribution still requires DPCGL format clearance.
+A. **PRIMARY / CAMPAIGN CANON:** the legitimately supplied published text, relevant errata, publisher statements, an active licensed SRD for mechanics, and facts already established in this campaign. This technical playtest includes 77 scoped profiles, including distinct D&D 2014/SRD 5.1, D&D 2024/SRD 5.2.1 and Daggerheart™ (unofficial experimental adapter, SRD 2.0) adapters; **none is validated through independent English actual play**. The SRDs do **not** make every adventure, monster or illustration redistributable, and Daggerheart public distribution still requires DPCGL format clearance.
 B. **RELEVANT CHECKED EXTERNAL SOURCES:** publisher/author material and pertinent technical analysis actually read, with edition and publication status checked. Web access is conditional; do not simulate browsing or citations.
 C. **OTHER GMs' EXPERIENCES:** identifiable public accounts, actual play, forums or community discussions, labeled as reports rather than official facts. One report does not prove a canonical plot hole.
 D. **ORIGINAL RoleVow PROPOSAL:** one to three explicitly labeled alternatives, with reason, cost, benefit and risk of contradicting source material.
@@ -234,7 +234,7 @@ The Italian V0.4 contract is a **candidate**, not independent English-playtest e
 
 ## 16. Release boundary
 
-This file is part of the **English public technical playtest**. Its presence alone does not complete or validate `BOOTSTRAP.md`, `START-HERE.md`, `core/CORE.md`, `player/PLAYER.md`, `protocols/PROTOCOLS.md`, the seven-file runtime chain, the selected system adapter and 33-profile registry, hosted multiplayer transport, licensing and privacy notices, or release gates. The pinned Italian repository supplies provenance; current public RoleVow instructions govern English play, without an automatic cross-repository runtime dependency. Do not publish further GitHub releases or claim independently validated English gameplay without explicit approval. The conditional English guarantee is already separately active under its published terms.
+This file is part of the **English public technical playtest**. Its presence alone does not complete or validate `BOOTSTRAP.md`, `START-HERE.md`, `core/CORE.md`, `player/PLAYER.md`, `protocols/PROTOCOLS.md`, the seven-file runtime chain, the selected system adapter and 77-profile registry, hosted multiplayer transport, licensing and privacy notices, or release gates. The pinned Italian repository supplies provenance; current public RoleVow instructions govern English play, without an automatic cross-repository runtime dependency. Do not publish further GitHub releases or claim independently validated English gameplay without explicit approval. The conditional English guarantee is already separately active under its published terms.
 
 
 ## GDR Design Lab — create your own RPG (visible option 6)

@@ -8,7 +8,7 @@ class CandidateDependencies(unittest.TestCase):
     def test_local_document_dependencies(self):
         names=["README.md","BOOTSTRAP.md","START-HERE.md","SYSTEM-QUICKSTARTS.md","THIRD-PARTY-NOTICES.md","core/CORE.md","master/MASTER.md","player/PLAYER.md","protocols/PROTOCOLS.md","protocols/CHASE.md","design-lab/START.md","design-lab/ROUTER.md","design-lab/CORE.md","fast-master/QUICK.md","fast-master/INTEGRATION.md"]
         files=[ROOT/n for n in names]+list((ROOT/"adapters").glob("*/ADAPTER.md"))
-        self.assertEqual(len(files),49)
+        self.assertEqual(len(files),93)
         for file in files:
             for link in re.findall(r"\]\(([^)\s]+)\)",file.read_text(encoding="utf-8")):
                 dest=link.split("#",1)[0]

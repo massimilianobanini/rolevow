@@ -8,8 +8,8 @@ def read(p): return (ROOT/p).read_text(encoding="utf-8")
 class RoutingV051(unittest.TestCase):
     def test_registry_and_modes(self):
         rows=json.loads(read("parity/PROFILE-REGISTRY.json"))["profiles"]
-        self.assertEqual(len(rows),33)
-        self.assertEqual(len({r["id"] for r in rows}),33)
+        self.assertEqual(len(rows),77)
+        self.assertEqual(len({r["id"] for r in rows}),77)
         self.assertEqual({r["id"] for r in rows},{p.parent.name for p in ROOT.glob("adapters/*/QUICKSTART.md")})
         for row in rows:
             with self.subTest(id=row["id"]):

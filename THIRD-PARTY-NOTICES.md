@@ -40,7 +40,7 @@ The RoleVow test candidate contains an **unofficial experimental Daggerheart™ 
 
 Attribution specified for the SRD 2.0:
 
-> This product includes materials from the Daggerheart System Reference Document 2.0, © Critical Role, LLC. under the terms of the Darrington Press Community Gaming (DPCGL) License. More information can be found at https://www.daggerheart.com. There are no previous modifications by others.
+> This product includes materials from the Daggerheart System Reference Document 2.0, © Critical Role, LLC. under the terms of the Darrington Press Community Gaming (DPCGL) License. More information can be found at https://www.daggerheart.com. Previous modifications: Divertoscopio selected and adapted SRD material; RoleVow subsequently localized and adapted that work.
 
 Modifications: relevant SRD mechanics have been selected, paraphrased, rearranged and adapted into independent RoleVow procedures. Third-party Public Game Content and Adaptive Content remain subject to DPCGL where applicable; the general project CC BY 4.0 licence does not extend rights over them. No full Campaign Frames, proprietary art, text of commercial books, logos or protected source material are incorporated by this notice.
 
@@ -54,13 +54,13 @@ See [local notice](adapters/blades-in-the-dark/LICENSE-NOTICE.md). Changes: tran
 
 ## MÖRK BORG — English 2019 classless core
 
-RoleVow is an independent production by Massimiliano Banini and is not affiliated with Ockult Örtmästare Games or Stockholm Kartell. It is published under the MÖRK BORG Third Party License.
+RoleVow is independent and unaffiliated. The current MÖRK BORG path is independent assistance, not published in reliance on the Third Party License; see the local notice and historical scope.
 
 MÖRK BORG is copyright Ockult Örtmästare Games and Stockholm Kartell.
 
 MÖRK BORG is ©2019 Ockult Örtmästare Games and Stockholm Kartell.
 
-See [local notice](adapters/mork-borg/NOTICE.md) and [official licence locator](https://morkborg.com/content/). Original procedural adaptation, without proprietary art, logos, narrative text, adventures or supplement content. Third-party terms prevail for affected material. No affiliation, endorsement or new rights clearance. Review before release.
+See [local notice](adapters/mork-borg/NOTICE.md) and [official licence locator](https://morkborg.com/content/). Independent assistance only, without game-specific procedures, proprietary art, logos, narrative text, adventures or supplement content. Third-party terms prevail for affected material. No affiliation, endorsement or new rights clearance. Review before release.
 
 ## Dungeonslayers 3.5 and 4 — local NC-SA modules
 
@@ -90,3 +90,15 @@ The original project texts/prompts and original software have separate copyright
 **BLOCK RELEASE** if: a mandatory notice is missing or changed; unlicensed third-party content is imported; a mark/logo implies endorsement; the source edition is ambiguous; a draft still claims a third-party adapter is active; the release contains unreviewed images/fonts/audio; or required owner/legal approvals are missing.
 
 **Source verification:** the first-page SRD 5.1 statement was cross-checked against the official PDF on 2026-11-15. This is a documentation check, not a comprehensive legal opinion or a review of every downstream derived passage.
+
+## Scoped calculators — local attribution
+- [ars-magica-5e-standard](adapters/ars-magica-5e-standard/math/LICENSE-NOTICE.md) — applicable local terms and original attributions prevail.
+- [breathless-2e](adapters/breathless-2e/math/LICENSE-NOTICE.md) — applicable local terms and original attributions prevail.
+- [everyone-is-john-2002](adapters/everyone-is-john-2002/math/LICENSE-NOTICE.md) — applicable local terms and original attributions prevail.
+- [fate-of-cthulhu](adapters/fate-of-cthulhu/math/LICENSE-NOTICE.md) — applicable local terms and original attributions prevail.
+- [pathfinder-2e-remaster](adapters/pathfinder-2e-remaster/math/LICENSE-NOTICE.md) — applicable local terms and original attributions prevail.
+- [wildsea-basic-2023](adapters/wildsea-basic-2023/math/LICENSE-NOTICE.md) — applicable local terms and original attributions prevail.
+- [gumshoe-one-2-one](library/calculators/gumshoe-one-2-one/LICENSE-NOTICE.md) — applicable local terms and original attributions prevail.
+
+## DPCGL 2.0 provenance and distribution review — CP10
+The publisher changelog identifies the 2.0 update on 25 August 2026; the linked PDF header states 8/05/2026 and its filename includes AUG_26_2026. These are distinct labels, not evidence of different licence versions. See [publisher licence and changelog](https://darringtonpress.com/license/) and [published DPCGL 2.0 PDF](https://darringtonpress.com/wp-content/uploads/2026/08/DPCGL_2.0_AUG_26_2026.pdf). The attribution above identifies the actual adaptation chain instead of repeating a stock statement denying prior changes. Sections 1.9, 2.1, 2.5 and 4.1 require a release-specific format, name-mark and attribution check. No finding that this GitHub/ChatGPT format is authorized, no endorsement, and no new licensed material. The existing experimental profile is retained for owner review; this is not clearance to publish this candidate.

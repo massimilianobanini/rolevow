@@ -126,3 +126,5 @@ This protocol is not a legal certificate and does not imply illegality. Material
 </details>
 
 Source: [Divertoscopio rights and reporting protocol](https://github.com/massimilianobanini/divertoscopio/blob/6e99a0c1b1680f2e65de934dc3cdc237a27ada51/LEGAL-CLAIMS.md), adapted into English. Existing RoleVow guarantee terms remain applicable until an explicitly announced prospective change.
+
+For a specific request from a verified rights holder, RoleVow collaborates on targeted correction, restriction or voluntary removal of affected material, documenting scope and respecting obligations. No automatic admission, deletion, or legal commitment by AI. Preserve lawful evidence and escalate formal or material issues. See [publisher policy](ASSISTANCE-AND-PUBLISHER-POLICY.md).
