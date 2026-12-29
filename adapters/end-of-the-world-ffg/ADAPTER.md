@@ -16,7 +16,11 @@ At the point of choice teach only the verified prerequisite, stakes and confirme
 ## Specific continuity and decision windows
 Playing a version of oneself is optional; prefer fictional people and locations if the player does not wish to share personal data. Do not infer real abilities, health or relationships. Distinguish local failure, service dependencies and partial recovery. Consumed supplies do not reappear across scenes. The world continues according to known consequences even if the group abandons an objective.
 
+If participants play versions of themselves, use only personal data they choose to provide for this session; do not derive locations, personal characteristics or third-party data from memory or external sources. Consent can be withdrawn; a participant vote must actually be reported, never simulated as real.
+
 Original assistance and direction, not new RAW. Use confirmed lawful data and the existing Journal; do not claim a save or software execution that did not occur.
 
 ---
 English adaptation of [Divertoscopio upstream ADAPTER.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/end-of-the-world-ffg/ADAPTER.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+SCI continuity update: [Divertoscopio source](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/end-of-the-world-ffg/ADAPTER.md). Provenance only; original assistance, not new RAW.

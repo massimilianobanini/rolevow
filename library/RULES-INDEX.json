@@ -2,7 +2,7 @@
   "format": "RV-RULES-INDEX-1",
   "authority": "SYSTEM-SUPPORT.md; parity/PROFILE-REGISTRY.json for local entry routing",
   "scope": "Local adapter and optional typed mechanics lookup; Git blob pins shared with adapter audit. Upstream metadata is not external source validation or licence grant.",
-  "source_commit": "4de7b730b691338e2d68f59a71c93e738847ff2d",
+  "source_commit": "8ed072ce214519282445ee142dae423632ce8727",
   "profiles": [
     {
       "id": "dnd_2014",
@@ -29,7 +29,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/5e-srd51/REFERENCES.md",
-        "sha256": "f9091ddc6450cedcbee68a6cb19590794bab886308db933c18a3165c692e2268",
+        "sha256": "a47c7d65dee66551c59f055a7f0e7ffed4b22b16c5d9f8bf0911046546110ae0",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "7d33726031173e472a50b0a8256f062772d9476a"
@@ -59,7 +59,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/5e-srd521/REFERENCES.md",
-        "sha256": "5f79a658a9d66d7e30910c43264bfadf76fbbcc18c778e2451a0e45b3b0fc07d",
+        "sha256": "81016316e588ac3347638373ca6f1a9cd4977f5ee4f3f8431d89c8a6b815e210",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "141144b308a53957003784ddc5512db7c06159e0"
@@ -90,7 +90,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/dh-srd20/REFERENCES.md",
-        "sha256": "197bcf8111e0abf80477cd6807c166716c3b4e5bf2d630529a41451af5e6c7e0",
+        "sha256": "d75c5259dd0c10118a52eb3cfc6b466bc95938f3b6cedb0f5665a0970367d0a0",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "77400696053148aaae52a40cf4fc55d92d1bdca2"
@@ -119,7 +119,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/blades-in-the-dark/REFERENCES.md",
-        "sha256": "569034364af6f404da2c97c908b3d16b4d4b133ecbf9f72f9ee43ad7040a5374",
+        "sha256": "dd208bf96f1941913a1dcfcb266c34b8b0423b6efe45968a52ab8275f517a265",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "55a632a3882ee53a0e1ea1f01bc19218df3fb423"
@@ -144,7 +144,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/mork-borg/REFERENCES.md",
-        "sha256": "188b78684a13e2166a6be51cc09b5c003f5ae5578812f68806bb1907d7c6fd61",
+        "sha256": "11066d13f3e2f89eaf0ea623f9ceccbfbd3fdaea01b510262885d96cb73f6fcf",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "e7c5d1486e0b9b04da16fd4b3597d636b552470b"
@@ -169,7 +169,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/mausritter/REFERENCES.md",
-        "sha256": "51c2c27c20509b165f6baf41c4eba9daf6c4bf38018ef19f9a35db9405c33260",
+        "sha256": "71f54da9c9c7fc65dd3459b7f32fa2bab08cd1b0c925f182d47d7aeb8115c56d",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "f4c386c09d7f4d9e98ac79b648b414df65c8902a"
@@ -194,7 +194,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/dungeonslayers-35/REFERENCES.md",
-        "sha256": "99ca5c286be4251140cb53ff57e2d70b9915c10bf78c0f20af2ad3c4f9c15efe",
+        "sha256": "55e22a0be4819982283f4b2fef3566986e0fb2ef506348d7424e5d5f33889532",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "0c3cdfffd9799cdf3fd8d98f607fdca081529770"
@@ -219,7 +219,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/dungeonslayers-4/REFERENCES.md",
-        "sha256": "50b765b7052f239d3ffe440b325f808d503a55d8b1b010b0bc93b1fc758e9c40",
+        "sha256": "7407da8e71b8fd70095793c1f9275db8943465d49aca7014b4a3d003b224dc7e",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "7cf29a3ec5d0aaf4484c861598a5827ff119e517"
@@ -244,7 +244,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/not-the-end/REFERENCES.md",
-        "sha256": "a9ea533d33117b882177f7241d4b5009f248aedda37278e2d3f4f5e8a0e7b7ff",
+        "sha256": "082c4109baed9e230af4b310ffcc32534ba6bc4c6792eb11c12ccfbe10c89927",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "465140ca7e5da0377a7a0b863299b1ec12c1fff2"
@@ -269,7 +269,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/brancalonia-5e2014/REFERENCES.md",
-        "sha256": "b18ad5e8c1d945e13c1af62a094a528030ef9481549122219856cc8c241ae233",
+        "sha256": "5558bd5b04f9132ba9d1b40dcc5e6cafe22cd0dbe6da736a064663ddf6f3674b",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "f2b67557221f17b71bac905b9a98193f7804edd7"
@@ -294,7 +294,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/four-against-darkness/REFERENCES.md",
-        "sha256": "53712a359dc9e689b0fb1b49e09aeaaa39fdb9765acd699b56f0f2f9973a16cf",
+        "sha256": "f8c2819e91a87a2253ce1a95b04eb4488ef3c5e05b3cbe760ba3dae52647edc9",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "b23b9341845afffffc7b9c8f65fa8ef52d468910"
@@ -319,7 +319,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/dread-tower/REFERENCES.md",
-        "sha256": "c28ab4ccb0747458688fa2d7a10c0e1f2f7c4fc41ff847ecd37ea83af9861897",
+        "sha256": "2d499da8821b109b3ffc540b09a12d9b3594a440e7194bb5db18c1e1bc81a37a",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "b77abe46347d74e635a900e9d02ba5ee63ead1bc"
@@ -344,7 +344,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/ten-candles/REFERENCES.md",
-        "sha256": "b95868240a9e842c33d22ab3b76e6ca08d766c01060d6f5e1ebb2d5c5744fade",
+        "sha256": "a03eae442153c483b7d39f8d73fe152972a19bae0eb6fafb853e4ec0cddb3f4e",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "c0e3565f9404c2e0bfd131e2ddd3143bf48001bb"
@@ -369,7 +369,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/sine-requie/REFERENCES.md",
-        "sha256": "213db8df4f3cf3d947d536f67a9b19847bdfca244147a0b650098671e8c19eb2",
+        "sha256": "8323e0abcff1127fc7a3bf1d960bbb253066f1a9b16cb49a39a05a9d3affde38",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "87b7b5d4cdb36c28c29bbc8248252de982ab80e1"
@@ -394,7 +394,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/lex-arcana/REFERENCES.md",
-        "sha256": "ba818887517a55e1b96a51ccd5ee27564bf26322942f9eca09f28607b220c597",
+        "sha256": "b16a50a326b77508148526ef0c9c0d8b8b8fd748321ed3c8b5e1bc06ce0395cf",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "f0b24da9579473a7660bc5295d360025f0a99c0f"
@@ -419,7 +419,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/l5r-5e-2018/REFERENCES.md",
-        "sha256": "0d99dcdce1a94d19c6f9347f32f61293fa925fe9172bb79e1158a4e317fc6bc0",
+        "sha256": "be4df15455a3ec17825291820329f525526d79c9f89e74f99abaccbcc7f1bccf",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "24ca19073bab1f0de0afbf3ae7ed06a24929cd31"
@@ -444,7 +444,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/fiasco-classic/REFERENCES.md",
-        "sha256": "b0be38938f78bb110898b8b4dd59516de06f81137519b6037733c782c55edc2e",
+        "sha256": "7905e01494224b8282c8d4070be0be45f6fd44b7793393683dc1dbd8520a6c8d",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "cdfd06a27a6d423cdec1feafa6b1c551d60233a9"
@@ -469,7 +469,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/kids-on-bikes-1e/REFERENCES.md",
-        "sha256": "cd02fcb2027fb89b0b6bbe4d259fc26fe0b6c9984de273ea446cfb0a5ed818e6",
+        "sha256": "b4e498f3c731a64330f57608552d9d6235c701fba07ce8d695257c50257ca5b1",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "db78bb1b1fbc23b0db92dcbc098a9cc6b968ee2a"
@@ -494,7 +494,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/kids-on-brooms-2020/REFERENCES.md",
-        "sha256": "4345021505aff07b616cc516bda2f01c5f3c2d5f3bc9b985fd923fbfb2c748ce",
+        "sha256": "cc71b3700527fc74dcb3998664a7469ad73bbec82e368315bb2e5346b4f1d7dd",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "990db28a23d2c59981459ba0bd75d373d171cf94"
@@ -519,7 +519,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/teens-in-space-2019/REFERENCES.md",
-        "sha256": "32b0101916d9a0cedc996b054e8a53527c28f5e2096d014701c8eddf02ef5eba",
+        "sha256": "375c0ebd2bdccaa9e71ab01e5b38cf2ef3ae1776feec58abfc9a2f8c2c8d2e88",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "596e1ec8fb7d098c60f129d688d688115d8dd2f7"
@@ -544,7 +544,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/alice-is-missing-2020/REFERENCES.md",
-        "sha256": "5eae0af3948fdbcfeb3592955f86a53208bad1769c4729db46c7dd1e1dcb36a2",
+        "sha256": "6af87c449d86d447b973249131a27db1c58d01086c075037e5eef80dcd4ada51",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "067e523f84e156c442006f022bfc636133fa6c6c"
@@ -569,7 +569,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/symbaroum-original/REFERENCES.md",
-        "sha256": "5499129ed836e5e0a44a84e409280031a9ac464609173b1bad9fbf742cea1243",
+        "sha256": "a9f0bfb489efea89f8166a1700bfe199dd3e159239360fa32b3c89fea166dc60",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "a4238ddccae6b04d73b2ccc309fc0beb27374aef"
@@ -594,7 +594,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/numenera/REFERENCES.md",
-        "sha256": "8ff3fd416737da81cfa7a52884803b9b79d2e18852e1b46452011a7cd2fe10c1",
+        "sha256": "9a1c6304859a6d0f957c44293a7797d5462aca97221fcfbf9c47cefc7c7c2f4e",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "2883d2e334f524f6c8732e5a245fae8181cfac1b"
@@ -619,7 +619,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/yellow-king-rpg/REFERENCES.md",
-        "sha256": "42ae235d8bc7a5a4964981879a04352df1e9fb4b6c11fec5fbfdef86d18c1c19",
+        "sha256": "f43c36b981b71708f00958f6b75dbcb1fa8fa5db17b59b1ebd0215ebdccc9bd9",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "20d2e3d6813e020678458bf6f25c2db77ae138a2"
@@ -644,7 +644,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/7th-sea-2e/REFERENCES.md",
-        "sha256": "ccf88e0293d894a38f94742d3a0bbb449f904cd4bccce6069f09431f14988a01",
+        "sha256": "f8dbdb2b77e893307839f4824239dc434fab9c2d7a3c1a466db1f15c34fb1c68",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "a7400043f3a93c63cd687cf75c276f279bcc1f88"
@@ -669,7 +669,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/call-of-cthulhu-7e/REFERENCES.md",
-        "sha256": "2794e2aab38ced123bd33381bf9c933ff5c5520580720fd1c6ae16a9d9e79703",
+        "sha256": "1ab372cfd22d13718bb72e32e71d56fca453c39847215405eeff935b93e48e95",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "fb1aba39eed275ef79d887779e80af37205ded63"
@@ -694,7 +694,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/cyberpunk-red/REFERENCES.md",
-        "sha256": "63b866ebb99791a83d918dacdb890aea4adbcb2335634f12d0ed25387e12b59e",
+        "sha256": "940ff6c46e0e6f5158482f088fc9aee1097cc2c9be83ffa62c35f8a5661f2e07",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "d310832ae55accc86cb62f85704a5b96689b6209"
@@ -719,7 +719,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/draw-steel/REFERENCES.md",
-        "sha256": "2fc0e14ca69361776391e456d0ec1a03d09cc3f8fd6183d1d807c7401cfac6a5",
+        "sha256": "f67b2241130b02f00c5f581bf54295f4550e98c470735b777e92722cfbc0af5b",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "859895e315d9bff4ac1af0702d2830ccb13864b1"
@@ -744,7 +744,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/swade/REFERENCES.md",
-        "sha256": "e658415a8cf3579156f8d73855f984e1d67b74e2d99f313a548245b3d2cfc53a",
+        "sha256": "276d62f75b98c24359415958b8bf2571303d31acbf8b2f8e2a94c199d0cb538b",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "56ed4aacb549f93b195e60971bfadcedac532e52"
@@ -769,7 +769,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/pasion-de-las-pasiones-quickstart/REFERENCES.md",
-        "sha256": "f6039048f8552b01ba3c4c6efd3c921137081d55f0d3a3d566486599d1d03595",
+        "sha256": "de2da9c1ea2d53a877d4d76d2c9067cd836a1def26c1469f5441421d06991d0d",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_quickstart_git_blob": "44909f1222d262450a97f2532b91297767fb461a"
@@ -867,8 +867,8 @@
       ],
       "mode": "INDIPENDENTE_ASSISTITO",
       "entry_mode": "assist",
-      "git_blob": "209501c1d4bd008dff3905f9b71b15771f9f8191",
-      "sha256": "b169b6252ace2a509219ff8fb00b50c54ea88cacb963f00bf0c81bcc3f881d70",
+      "git_blob": "5af00a71efe445bae223d9052cde85b2bb5a960b",
+      "sha256": "ab1dcb55524b10f750e9529ad996faac6930bab8129a12977c9a31b83d3de6f0",
       "quickstart": {
         "path": "adapters/everyone-is-john-2002/QUICKSTART.md",
         "sha256": "8f5f3831bf294267d437ad99ed80cdea8ce566f8b0a5bcb8f703b3178ed385c5",
@@ -877,7 +877,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/everyone-is-john-2002/REFERENCES.md",
-        "sha256": "d1db2a14304438463f3549a4d2299ac1bd07979a10e27970c2783a6f67b5870f",
+        "sha256": "a4ff7bf8ca905cb4d1490d82032e3cc9702c4d10b13ee3706d367d0255ceeec1",
         "scope": "identification_and_requested_reading_only"
       },
       "calculator": {
@@ -886,7 +886,7 @@
         "notice": "adapters/everyone-is-john-2002/math/LICENSE-NOTICE.md",
         "notice_sha256": "2b2328e13f26b8dfd88a3c6262df781f1cef0d297910f31e0c1b2daa145310fb"
       },
-      "upstream_git_blob": "dc8f44ca62cf3eefe2c621e9c2865e2aed0dd6bc",
+      "upstream_git_blob": "4812c1921a1e4d0afeb9db12ed0af4f17f7f9fa4",
       "upstream_quickstart_git_blob": "1dea590bba21081f23deb7b8058ce5e932d47580"
     },
     {
@@ -902,8 +902,8 @@
       ],
       "mode": "INDIPENDENTE_ASSISTITO",
       "entry_mode": "assist",
-      "git_blob": "6b636cece15c17a2c52b65aae952ec6a5bec0728",
-      "sha256": "cb3084f236972272573cf32ddac91e4cac8b113d5e7cae11230ce6d174b74ed0",
+      "git_blob": "5b800b091a51954b86eb419e99b4f60bee9b8d13",
+      "sha256": "baf6ed3e9ac30ce75422ea7f0b73de1b91bb195025acb74c7aee0453d88543e8",
       "quickstart": {
         "path": "adapters/ars-magica-5e-standard/QUICKSTART.md",
         "sha256": "77819128273c4f06c67a5ada169a6e2766fc5f7839ffc119a75d963fe1814631",
@@ -912,7 +912,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/ars-magica-5e-standard/REFERENCES.md",
-        "sha256": "9c69328316a094e65609cbe4ec5f76743c9e684e4cc26ff3343b88f4db930272",
+        "sha256": "ed19b52cdfbb8124facf2bb4bcd8e2ae146eacaefdfa266ebcca00d48773090e",
         "scope": "identification_and_requested_reading_only"
       },
       "calculator": {
@@ -921,7 +921,7 @@
         "notice": "adapters/ars-magica-5e-standard/math/LICENSE-NOTICE.md",
         "notice_sha256": "a1fd8a4d9def5c05c3f410e766cb49bc2d3e2f46f16c9d9c6530a7f9aa6384d5"
       },
-      "upstream_git_blob": "7ec014b419eec1b9fba42006260e5e484ba58156",
+      "upstream_git_blob": "6e81d81b7b8cf9f33c5282260f693eece799bc88",
       "upstream_quickstart_git_blob": "a77680ade8228e98a837e0d0c25f3437a2e577e0"
     },
     {
@@ -947,7 +947,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/breathless-2e/REFERENCES.md",
-        "sha256": "678706561724c783984d813f1417b60c6097c98381fbec3386ec6df806a66de3",
+        "sha256": "1a17a24175dbdec6477639784bdccfca57472fda5d5120d941d27fd6f47265c9",
         "scope": "identification_and_requested_reading_only"
       },
       "calculator": {
@@ -982,7 +982,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/wildsea-basic-2023/REFERENCES.md",
-        "sha256": "077b117d5ce222ed7f9fe2212cb9b3c70b67ed59c246a7540cac5d86325d05ee",
+        "sha256": "e0e909e907bcc52741d57f30a142fe952771269b7b03312f53dd3015b68e154c",
         "scope": "identification_and_requested_reading_only"
       },
       "calculator": {
@@ -1017,7 +1017,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/city-of-mist-original/REFERENCES.md",
-        "sha256": "08adf97bcbb2485a2f9564a5e32a0e4dc67a9a5c653521cef13b7acb65b4b53b",
+        "sha256": "5ad45a5a45331f63b14531ec0d46fb9d9f8fd25d8bf30c935446bee1ad7410cf",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "541e0dcae6045924dc7db0dccc9a434bdfc9e75b",
@@ -1046,7 +1046,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/pokerole-2e/REFERENCES.md",
-        "sha256": "2d8a3b012cc2a8a1b54208597d957c93a34cfa22d7725aca4f4452dd62a4a42b",
+        "sha256": "c6f391776dfd3f0dacc6c478f14cf5b0cfee8887c6482528572bf67137e38271",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "91ebea89951a7ad14bf09fb8faa4ccac8d1a4700",
@@ -1075,7 +1075,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/mythic-gme-2e/REFERENCES.md",
-        "sha256": "ec9356a214b068a3de59bed19f391fe3fa0a72c1b8f6b6dcd318cf913a9eaea2",
+        "sha256": "07115159f9cf0649efcc5624fb5d6fc97927d883e44fab0c3eefe9a8133ef22f",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "b5537efa9dc14ec5374864a947aa506a982fb097",
@@ -1104,7 +1104,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/ryuutama-en/REFERENCES.md",
-        "sha256": "5c6aeaa04e81c4e85d7a62b6ba2f8d36365dfabbb1dd182054a8d4e753539441",
+        "sha256": "b5e08f967a53b4d53700e929021f8d716e6d4e61758235a662e0c3fa9e1253d0",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "b799f97c27612328eb6d82670c574e776faf220a",
@@ -1123,8 +1123,8 @@
       ],
       "mode": "INDIPENDENTE_ASSISTITO",
       "entry_mode": "assist",
-      "git_blob": "95f5f0b4ada6e1ab4735517a02343661f0e7cb37",
-      "sha256": "20a0f48fe1c3281b2dcad8d5203f4c53320b41a96102f64406bb34b22d08f660",
+      "git_blob": "d813be876930cc1c1e172a51d890c3c530c76b79",
+      "sha256": "54562745d6b1b82e95bb8f8255ad5f7c2a6d083bb3c03fd014da809ac38e9d43",
       "quickstart": {
         "path": "adapters/cryptid-creeks-2024/QUICKSTART.md",
         "sha256": "81f7616eee7532ed4c27d63ebcb1a3fc43d834719efc1fd0f23f83022c1b9992",
@@ -1133,10 +1133,10 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/cryptid-creeks-2024/REFERENCES.md",
-        "sha256": "d5b452d2a800e258da15a09c9f21223de36af1243cc795c3ed190c52984b6af6",
+        "sha256": "0ca90df253c33b84f87c1b139b1b53ab00208c1c84ef2cec1e56b323cf7c2e25",
         "scope": "identification_and_requested_reading_only"
       },
-      "upstream_git_blob": "de5535d4b256461a8c9be56045407da9dc1b9f08",
+      "upstream_git_blob": "31c97c9396cdff402ff0dff8cec76649312f3f69",
       "upstream_quickstart_git_blob": "091397c6a7b130d4690bc71de9a7acf34b82a5a1"
     },
     {
@@ -1162,7 +1162,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/critical-sanctuary-en/REFERENCES.md",
-        "sha256": "196238993eca4e340b75948d04f9200940e4f93cd04517c2c7d5d3195582e352",
+        "sha256": "2d72b6b00ac361b47fb7c53e82ab9047cdd502600e6db7721581157412654cfe",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "f626086eadfc320acc9d0ebb4f37adde04e9a69e",
@@ -1191,7 +1191,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/fate-of-cthulhu/REFERENCES.md",
-        "sha256": "4c0b394813ae6cfa15ba506fdd86b1d9578d97922f484e7cf4aeb57ad894c699",
+        "sha256": "a22dcfacb1fd9d138a7305b605fa5ecbd73380278f9059b65a666bf385491e22",
         "scope": "identification_and_requested_reading_only"
       },
       "calculator": {
@@ -1226,7 +1226,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/pathfinder-2e-remaster/REFERENCES.md",
-        "sha256": "eb6c2796a8f95038eefac5c2c72c19bde21422549aa7ea6d8215d7dfcb488327",
+        "sha256": "c6dd016a72fa4b6cf4fdda553fadddce460c6aceedba400d03fb6ab5177702d4",
         "scope": "identification_and_requested_reading_only"
       },
       "calculator": {
@@ -1261,7 +1261,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/cthulhu-confidential/REFERENCES.md",
-        "sha256": "cd4158e7e4f583abc21574ddeea07cb8b46d9c753ca4b6978d441bee41de0b1f",
+        "sha256": "65c65c1f0e9cbd92c43bc84bf7be9a5808c32777fd05813097aacedac3f852fb",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "891d50e5e06cd7be4feafe3fe284c84222d5de9b",
@@ -1290,7 +1290,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/broken-compass-2020/REFERENCES.md",
-        "sha256": "f37fb082fee198821009ad1ace6164e8a80651e87eb50595f4785866dd21d32f",
+        "sha256": "c4d0057d421b4e411a38ad6600a4b345b62119382b254649a081758cb38a2daf",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "95f9e2253db685ebcd6610f6f706e1169747f05c",
@@ -1319,7 +1319,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/bluebeards-bride/REFERENCES.md",
-        "sha256": "60c9d3a247750d5cee8d773e52982d3e20a3a5dc059ea21b32ee9952158814ea",
+        "sha256": "b734b029d244fa03d36879c1dedd8fe1774faeaabcb01293c1f3c9ddc7b5af39",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "dbc79acbca5cd6d80b929064e97b79f2aaad24d9",
@@ -1348,7 +1348,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/spire-core/REFERENCES.md",
-        "sha256": "1da2c9d813a5d08824acb94cdfac68a11e240c5a8757d86bc851618ef9a0c26e",
+        "sha256": "f17e02febfef6abc49e615485724aa24dfae821b9f7265b1fc81d5858d033742",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "67fea5626c27727f173abc53f6064cec06db682b",
@@ -1378,7 +1378,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/one-ring-2e/REFERENCES.md",
-        "sha256": "804dc8f449e199b372ecbe65a32025dc434bc21d9c9a9972ba157828aca67231",
+        "sha256": "0bed7882286a3e94af182821235159831194ef9e72d9b6c334efc0608f14b1d0",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "8d26fd6e5e4d783254ccb21c3a5e65cb8aa7c362",
@@ -1407,7 +1407,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/dolmenwood/REFERENCES.md",
-        "sha256": "a92c7475de45a21bf54ccfbe5c85386356966598bd41034d36e439d3848c70a5",
+        "sha256": "4cf7389aca8f8b2ef877b1d1321883b78b90f1185fa1d2a01d7369bbc4c023e0",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "58e6788606af58f31b9375ac92a137fe9e6dec08",
@@ -1426,8 +1426,8 @@
       ],
       "mode": "INDIPENDENTE_ASSISTITO",
       "entry_mode": "assist",
-      "git_blob": "4da10a5710d7e249d466f09b69e8ad0ffec2c25d",
-      "sha256": "1b5b68de07a081ca7795b9e1c00378c1f79beb94a657d9f84e59aa7230748519",
+      "git_blob": "2767ec1a27815943544a7d41ce60ed22e48f1f2a",
+      "sha256": "ac3f52e5b8f6d960fe84955eb9198ba044748e31ec65bf27af6388b27ae922a5",
       "quickstart": {
         "path": "adapters/end-of-the-world-ffg/QUICKSTART.md",
         "sha256": "38533891c606be0c5848b72100daed815e15df80c0a015742d35afc3e87558b2",
@@ -1436,10 +1436,10 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/end-of-the-world-ffg/REFERENCES.md",
-        "sha256": "0714829acce4d375a3c8a40660f87de4ca1da2df3c59cf12b58b5224db59af55",
+        "sha256": "2a15e6d8d568f93ef499c402863bbc87ac07ffadea724c8d2fb1887e8cba1365",
         "scope": "identification_and_requested_reading_only"
       },
-      "upstream_git_blob": "70aa360bbd33e436ab3e4c5c6dc28597ee2d7f02",
+      "upstream_git_blob": "df2ee1d50036263da5e652791f522afd986b9241",
       "upstream_quickstart_git_blob": "b89f22cb28d599b8f62808bf954bdae424a81b44"
     },
     {
@@ -1465,7 +1465,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/vaesen-2020/REFERENCES.md",
-        "sha256": "a46542568dade558e203ec0eb2f41f397686bc10b299714066515dee961b0d0c",
+        "sha256": "126a0007137ed167471360a947a321f3f8bd436b0982a675a5865efdd0d33171",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "bbef18fd45d96142ad90f9b01ced50d2b7bd2225",
@@ -1494,7 +1494,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/wilderfeast-qs14/REFERENCES.md",
-        "sha256": "4517d4af4f67ca574c54667d6181e4960f518c10e363860f0f1bd103aefe41cb",
+        "sha256": "135983c99dbc8aad8c45956f9a0ab843f930e5660f974e8313a6e2c6fa31d083",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "cc2f17bd08196846acc144580d2d431cdda7ee7d",
@@ -1523,7 +1523,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/heart-core/REFERENCES.md",
-        "sha256": "754ad1e67aedbe541568b76d68c5d204eb35026d4b9e394728493a81c7d1072c",
+        "sha256": "fb329b7d896837aef0bb34f28991222dc4c9878565e5d84e93838c93d3f0200c",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "33cf211d8b15e408a9004c2d6b43ca4ddf88c30f",
@@ -1552,7 +1552,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/nobi-nobi-thriller-en/REFERENCES.md",
-        "sha256": "e107d4c77601f3bde6064b9977a6fe6c5e05c419ca31c3395f9a997b9228fbe8",
+        "sha256": "fa049d513f410e41a04d9fb58aa85096573aa82a2bf949f7b9c0212006e68b20",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "a992080cc4c1881870c717fbbaae181adfc12846",
@@ -1581,7 +1581,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/cowboy-bebop-quickstart/REFERENCES.md",
-        "sha256": "2c5014f04434e42d5971941fd3a0e12b71e57d9dfc548abced3685fda4ff9018",
+        "sha256": "70a231c380bac719ee8ce15ed4421ff66a38b794b380eac1c0871d220f0b488d",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "3695e68b7bfa3eeee38b9cd543e466ab31d74ef0",
@@ -1610,7 +1610,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/brindlewood-bay-short/REFERENCES.md",
-        "sha256": "2fa22d71b81fa8d74659a314d88481912886bf55b2573f31799922f735fdaac8",
+        "sha256": "435acc2e8cf750d66594ce8c7e6c2edf8ebe49c3afca9ed54c62c391f53b7534",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "c2baaabbf0e73d3947ad883a56382ad442bc87db",
@@ -1639,7 +1639,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/lovecraftesque-1e/REFERENCES.md",
-        "sha256": "5d54a20571cd9826ccbad9e58ac221ac7a6498708896153662c731105e549cfc",
+        "sha256": "8da9be9d474ca95f9d810d28960082b9ee651f5b62068e635caeab37854eb6e2",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "071bca844165f3c737c4efe34270297bd8fe3533",
@@ -1668,7 +1668,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/wanderhome/REFERENCES.md",
-        "sha256": "82ab0f17012db23fdf41b79ee122616cd114ae5d052f62ec8d1ef05b84271606",
+        "sha256": "93dcefa03fb4c784ce9b4af1f1797793198e01051c6df864cda889b29f6d707a",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "ef0be48be785c90ceb6020a3b04f3ae60f32234a",
@@ -1697,7 +1697,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/household-2e/REFERENCES.md",
-        "sha256": "50234b4a87d4146df9192469de4bf3729b72c1bfd5828883ebbcdbf6de9ca4c7",
+        "sha256": "0adeb41d44ca3ead6c222703dcd87c1701b41d7323d6b9ddcba63c9777ff9029",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "f43ef58bbf82a6df677e3e2f8a594e7edad27398",
@@ -1726,7 +1726,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/wfrp4/REFERENCES.md",
-        "sha256": "f2d2a35046acbdbbdb65494619e8c1c716dbced2b1f3bd773e2e49bba04cedb4",
+        "sha256": "c42ad04682b12c2291b78809273be661226536e1669c4c2b3e1ab578da5b4934",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "b1d7af14d277e81c136360660bb1b7c5f21b961e",
@@ -1755,7 +1755,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/dark-heresy2e/REFERENCES.md",
-        "sha256": "9e40612304c89bb95c078195e05883a2ac42489f5b6750458d52b098b627b903",
+        "sha256": "c47d85de2559d6c7533dcb101fc7221924de45126fce63be84269cd668c79f51",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "e2d70c300ef239a32d8248bab65a862bc6817cce",
@@ -1784,7 +1784,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/wrath-glory-2020/REFERENCES.md",
-        "sha256": "6b485ded268f575e766d36a7543a494635484dbd67cc422636189441dbe24850",
+        "sha256": "ba6d286956130ea4a4ff0ae89e9dc7d43dae135d59d779357382bb7df4682270",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "1a1642490a12637bfa58d150908603a099697262",
@@ -1813,7 +1813,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/imperium-maledictum-2023/REFERENCES.md",
-        "sha256": "6419acd487aeee8824c6708a93f94ee0a33fc7a2e0c4117114a90e3567268852",
+        "sha256": "893493c00d6a0e75996dcde62443534757283c43d1c465f7f86adb5864fb12fe",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "101323d543350be816139148142b880c1b28eb63",
@@ -1842,7 +1842,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/shadowdark/REFERENCES.md",
-        "sha256": "d7f80f991451dff779700940ae486a804dca64a17a1b50f9892961d43a0ec8e2",
+        "sha256": "bfa271b2717112023974e6ae5ca24faa24c672c26ad38a47e87b842dfb2a8536",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "b43daa9306c755d1447da8549671276191ae3147",
@@ -1871,7 +1871,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/root-rpg/REFERENCES.md",
-        "sha256": "42d36bdb7dec86fbdb5aa253a8e1afc7a108a476c028ede998c04559471739c3",
+        "sha256": "95294722e0083becc13f06277def0932c9bfda94be5493217d3823e85180aefd",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "0ddd87fc352643dbf9c517b2b0e719f4c3acc02c",
@@ -1900,7 +1900,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/non-cedere-al-sonno-2006/REFERENCES.md",
-        "sha256": "e46bafa0d5145052e7505c65851b50fe065dfcb7b6d5b770b0bae777aba8e848",
+        "sha256": "a7acf4b8a5ee2b44011d570b217d41f2d0f827c87c204013f631845dfa0dd387",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "2aabaa43c4f9655205d8352f7ff91fc403ae1219",
@@ -1931,7 +1931,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/star-wars-ffg/REFERENCES.md",
-        "sha256": "f726d6e0ba5c2957db220284c97cd1416aae518e212552d612866348691a9305",
+        "sha256": "8e40c7e287ac7889e5505c41fbb33c3a25e37de1fc4a29bb0b248c225ffa4c73",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "a02f0c8f95ed5fdd8b254a47e89fb4cf84c9a1cd",
@@ -1960,7 +1960,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/ronin/REFERENCES.md",
-        "sha256": "8dbfb13e050338c5b0aea588e56e621a0f4819667748d16431d2455e4337268b",
+        "sha256": "0b179ed6e5349fa8c5a68281b2827c08d9b08f918956a9fa1f11f381514b9f3e",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "977189309414a64bcc3453c61cf2a6fa0eb0ccf0",
@@ -1990,7 +1990,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/vampiri-v5/REFERENCES.md",
-        "sha256": "975030d44339e0b888f9207f535153c52881c2d345dc2e2654e0ea38280f8d98",
+        "sha256": "70d66debc976a94ab51c99df53c4f8dd40cae69897983c4a770fd49f46fd285b",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "6eb6418eca0b3d244a0b4237ce59c5222e1882d1",
@@ -2019,7 +2019,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/hunter-h5/REFERENCES.md",
-        "sha256": "073da99b93ed40165d6cd92cfd588dea9e9020c92c0665fc732da32f9ba6ab0a",
+        "sha256": "55fb2518d323dd11b5d53720ea37378734687c986040d108aa1c8b12922d0ea2",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "76022333998972464fd829ef481d767875686c3b",
@@ -2049,7 +2049,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/werewolf-w5/REFERENCES.md",
-        "sha256": "db398b0653bd2361429eefe0f035d5cd63e74a4bc1dc12f337e14ac4c221d707",
+        "sha256": "70ed65cdbfd75c6dec9af12d904ea5c4be6458c106d28f3877aab03cf43aecc7",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "d360ed5ddbef24c39b55fa995a91e2c1abe589a0",
@@ -2079,7 +2079,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/green-oaks-2022/REFERENCES.md",
-        "sha256": "2366a5ae0dfb6b5b3ffae51e94940713d538b03634e35d4847708638498d5f36",
+        "sha256": "f5a1ea10f419925c7ac7b0d0f7e61e872e36b19a9969056343fc93b05561d572",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "d071a4708ea8da8c9b904a0ba38ab9947cbf4efe",
@@ -2109,7 +2109,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/fabula-ultima/REFERENCES.md",
-        "sha256": "65152991b0122f54bd74afbdceb5bd953c0f0d75c76f08853a7c02ccbbc5e130",
+        "sha256": "80fc71c69233447cac817c3fafc08fa7e1e497149b914c8e586bcd757f55dcbd",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "3d177ba7f815c004ff9e2849c18a5f28124515ce",
@@ -2138,7 +2138,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/dragonbane/REFERENCES.md",
-        "sha256": "230720e2f43f18381f2318faa9cdbade84679b2cf8949158a7f9a0bfe2293ac7",
+        "sha256": "527cf65f879e15e36788c157d8941fb53c4e282d5ef476ae600223e7d76df1d4",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "101a7aa151ba5ba1b3963403e4fb925be433145a",
@@ -2167,7 +2167,7 @@
       "english_validation": "NOT_EVALUATED",
       "bibliography": {
         "path": "adapters/troika/REFERENCES.md",
-        "sha256": "dc15f545c0618ff0f194b0264b15749698041c057b681b0b6eca14797cb132d1",
+        "sha256": "7d791a409f6e3db6d042e274eca7519cad88b10dec4da8138e5ee30a79f1d409",
         "scope": "identification_and_requested_reading_only"
       },
       "upstream_git_blob": "d16f9268027fcb5e6e35c22908ffd1af4c414db1",
@@ -2186,11 +2186,11 @@
   "setting_guides": {
     "eberron": {
       "path": "library/settings/EBERRON.md",
-      "sha256": "5d922a73b00e83607bf5c0a63abda8999d4b25a047dff3c9fb41e779fd268beb"
+      "sha256": "ea659d647d70188f8b530cd3f20aec020dd69a08fa6e47c8a567983be0382ac4"
     },
     "journey-to-ragnarok": {
       "path": "library/settings/JOURNEY-TO-RAGNAROK.md",
-      "sha256": "c30c21cd70e68dcd41b38be25f20313aa9186b38e004cc607e9404b4c4e7f6d3"
+      "sha256": "94308073d54448763767aad94afc832550635dcfdd50c8b8beb04258829b2b93"
     },
     "brancalonia": {
       "path": "adapters/brancalonia-5e2014/GASTROCOMICHE-CRAFT.md",

@@ -1,17 +1,13 @@
-# 5e-srd521 — optional references
+# D&D 2024 — References
 
-English adaptation of the [pinned upstream bibliography](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/5e-srd521/REFERENCES.md), Massimiliano Banini and relevant contributors; retain applicable local terms. This is a bibliography, not a new rights grant or rules source. Consult only for explicit deep reading or a relevant claim, never automatically during boot, ordinary play, character creation, routine RAW, resume or Fast Master Live. Verify the edition, actual permissions and relevance before use. Do not reconstruct restricted materials.
+English adaptation of the [pinned upstream bibliography](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/5e-srd521/REFERENCES.md), Massimiliano Banini and relevant contributors; retain applicable local terms.
 
-- [SOURCES.md](SOURCES.md) — existing profile documentation; cultural guidance is not RAW.
-- [CULTURAL-REFERENCES.md](CULTURAL-REFERENCES.md) — existing profile documentation; cultural guidance is not RAW.
-
-## Inherited reference candidates
-
-- <https://www.dndbeyond.com/srd> — upstream reference; not independently revalidated in English.
+Consult only for explicit deep reading or a relevant dispute; never load automatically during boot, ordinary play, character creation, routine RAW lookup, resume or Fast Master Live. A link does not confer rights, prove full consultation, or imply affiliation or authorization. The relevant official sources in [SOURCES.md](SOURCES.md) and applicable notices take precedence for the active edition. Community guidance is not RAW; do not transfer procedures across editions. Do not reconstruct restricted materials.
 
 For a specific rights concern, review only the affected material; do not disclose private research.
 
-## Setting references inherited from CP33
-- [Eberron: Forge of the Artificer](https://www.dndbeyond.com/sources/dnd/efota) — official index; not a full review.
-- [Eberron: Forge of the Artificer — Wizards Play Network listing](https://wpn.wizards.com/en/products/product-details-or-d-and-d-or-eberron-forge-of-the-artificer) — identifies the publication with updated rules.
-These links were identified by upstream on 27 December 2026; they do not authorize import of restricted material. Do not automatically import data from other editions or earlier 5e supplements.
+This is a minimal edition-specific bibliography. Consult only references relevant to the selected setting, tone, risk, or theme. Do not treat other editions as authority.
+
+| Category | Reference |
+|---|---|
+| Reference — publisher | [dndbeyond.com/srd](https://www.dndbeyond.com/srd) |

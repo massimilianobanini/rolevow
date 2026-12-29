@@ -691,29 +691,35 @@
       "id": "everyone-is-john-2002",
       "mode": "assist",
       "upstream_mode": "assist",
-      "current_upstream_adapter": "dc8f44ca62cf3eefe2c621e9c2865e2aed0dd6bc",
+      "current_upstream_adapter": "4812c1921a1e4d0afeb9db12ed0af4f17f7f9fa4",
       "current_upstream_quickstart": "1dea590bba21081f23deb7b8058ce5e932d47580",
-      "reviewed_adapter": "209501c1d4bd008dff3905f9b71b15771f9f8191",
+      "reviewed_adapter": "5af00a71efe445bae223d9052cde85b2bb5a960b",
       "reviewed_quickstart": "c744526ef2ed6a66bf656c7f0a4468be2f1a0708",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "dc8f44ca62cf3eefe2c621e9c2865e2aed0dd6bc",
       "source_quickstart": "1dea590bba21081f23deb7b8058ce5e932d47580",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "pre_cp34_reviewed_adapter": "209501c1d4bd008dff3905f9b71b15771f9f8191",
+      "pre_cp34_upstream_adapter": "dc8f44ca62cf3eefe2c621e9c2865e2aed0dd6bc",
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
     },
     {
       "id": "ars-magica-5e-standard",
       "mode": "assist",
       "upstream_mode": "assist",
-      "current_upstream_adapter": "7ec014b419eec1b9fba42006260e5e484ba58156",
+      "current_upstream_adapter": "6e81d81b7b8cf9f33c5282260f693eece799bc88",
       "current_upstream_quickstart": "a77680ade8228e98a837e0d0c25f3437a2e577e0",
-      "reviewed_adapter": "6b636cece15c17a2c52b65aae952ec6a5bec0728",
+      "reviewed_adapter": "5b800b091a51954b86eb419e99b4f60bee9b8d13",
       "reviewed_quickstart": "2ff34ebf37985054d7523302f9b11e8c3d605241",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "7ec014b419eec1b9fba42006260e5e484ba58156",
       "source_quickstart": "a77680ade8228e98a837e0d0c25f3437a2e577e0",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "pre_cp34_reviewed_adapter": "6b636cece15c17a2c52b65aae952ec6a5bec0728",
+      "pre_cp34_upstream_adapter": "7ec014b419eec1b9fba42006260e5e484ba58156",
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
     },
     {
       "id": "breathless-2e",
@@ -804,15 +810,18 @@
       "id": "cryptid-creeks-2024",
       "mode": "assist",
       "upstream_mode": "assist",
-      "current_upstream_adapter": "de5535d4b256461a8c9be56045407da9dc1b9f08",
+      "current_upstream_adapter": "31c97c9396cdff402ff0dff8cec76649312f3f69",
       "current_upstream_quickstart": "091397c6a7b130d4690bc71de9a7acf34b82a5a1",
-      "reviewed_adapter": "95f5f0b4ada6e1ab4735517a02343661f0e7cb37",
+      "reviewed_adapter": "d813be876930cc1c1e172a51d890c3c530c76b79",
       "reviewed_quickstart": "e18cde679007d1b4f153a7124f743c05d0e2cc07",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "de5535d4b256461a8c9be56045407da9dc1b9f08",
       "source_quickstart": "091397c6a7b130d4690bc71de9a7acf34b82a5a1",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "pre_cp34_reviewed_adapter": "95f5f0b4ada6e1ab4735517a02343661f0e7cb37",
+      "pre_cp34_upstream_adapter": "de5535d4b256461a8c9be56045407da9dc1b9f08",
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
     },
     {
       "id": "critical-sanctuary-en",
@@ -947,15 +956,18 @@
       "id": "end-of-the-world-ffg",
       "mode": "assist",
       "upstream_mode": "assist",
-      "current_upstream_adapter": "70aa360bbd33e436ab3e4c5c6dc28597ee2d7f02",
+      "current_upstream_adapter": "df2ee1d50036263da5e652791f522afd986b9241",
       "current_upstream_quickstart": "b89f22cb28d599b8f62808bf954bdae424a81b44",
-      "reviewed_adapter": "4da10a5710d7e249d466f09b69e8ad0ffec2c25d",
+      "reviewed_adapter": "2767ec1a27815943544a7d41ce60ed22e48f1f2a",
       "reviewed_quickstart": "03516a0262a072379fd48389c246bf4b8aa21d93",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "70aa360bbd33e436ab3e4c5c6dc28597ee2d7f02",
       "source_quickstart": "b89f22cb28d599b8f62808bf954bdae424a81b44",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "pre_cp34_reviewed_adapter": "4da10a5710d7e249d466f09b69e8ad0ffec2c25d",
+      "pre_cp34_upstream_adapter": "70aa360bbd33e436ab3e4c5c6dc28597ee2d7f02",
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
     },
     {
       "id": "vaesen-2020",
@@ -1391,7 +1403,7 @@
   },
   "onboarding_inventory_commit": "7f82b562443bccc5a7b5bba5c9c9bcc1911ddd31",
   "onboarding_upstream_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
-  "pin_scope": "CP33 staged candidate hashes, not reviewed human gameplay.",
-  "current_upstream_commit": "4de7b730b691338e2d68f59a71c93e738847ff2d",
-  "current_scope": "77 current candidate pins; historical review preserved separately. No independent validation or legal clearance."
+  "pin_scope": "CP34 staged candidate hashes, not reviewed human gameplay.",
+  "current_upstream_commit": "8ed072ce214519282445ee142dae423632ce8727",
+  "current_scope": "77 current candidate pins; CP33 and historical review preserved separately. No independent validation or legal clearance."
 }

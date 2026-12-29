@@ -1,0 +1,5 @@
+# Journey to Ragnarok — sources and scope
+
+Optional setting, not a standalone adapter. The public profile is tied to D&D 2014. Distinguish the 2018 Core and the 2017 Italian Quickstart; a request for 2024 does not authorize automatic conversion. [Mana Project Studio](https://manaprojectstudio.com/) and [Il Grigio Viandante quickstart](https://www.needgames.it/prodotto/il-grigio-viandante-jtr-quickstart/) are identification references, not general permission grants. Consult the official source for the version, applicable errata and declared rulings. Separate myth, history, published text and table variants. No bibliographic loading at boot.
+
+Adapted from [Divertoscopio, SCI update](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/library/settings/journey-to-ragnarok/SOURCES.md), Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization; provenance only, not independent source or legal revalidation.

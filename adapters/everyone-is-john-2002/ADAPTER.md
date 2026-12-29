@@ -7,6 +7,8 @@ Voices, private objectives, current control and confirmed resources. Do not crea
 ## Assistance procedure
 The facilitator collects bids separately and reveals them together; record current control and verified objectives without exposing secrets. Record the settled outcome and expenditure before handing over the turn. Record event ID, decision owner, source, resource before/after and outcome in the existing Journal when actually available. No unauthorized action or expenditure. On retry reuse a settled receipt; do not ask for another roll. Never claim a source was consulted when it was not.
 
+The human GM collects and confirms bids outside the shared chat before their simultaneous reveal; after revealing them, the GM does not silently change them. If no genuinely separate channel exists, do not promise secrecy: suspend the contest and ask the table to agree on a procedure.
+
 ## Specific boundaries
 At least two human voices and a human GM are required. No AI voice posing as a real participant; no equivalence between the 2002 and 2019 editions. Avoid stereotypes about mental illness. Keep objectives and unrevealed bids out of a shared chat. If a material fact is missing or not permitted, do not reconstruct the rule. Leave only the affected branch pending or accept the table’s lawful decision. Do not request restricted uploads or silently transfer data from other editions.
 
@@ -23,3 +25,5 @@ Checks, probabilities, already-revealed bids and scoring. Consult [calculator gu
 
 ---
 English adaptation of [Divertoscopio upstream ADAPTER.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/everyone-is-john-2002/ADAPTER.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+SCI continuity update: [Divertoscopio source](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/everyone-is-john-2002/ADAPTER.md). Provenance only; original assistance, not new RAW.

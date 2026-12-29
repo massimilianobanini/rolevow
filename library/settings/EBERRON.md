@@ -23,3 +23,9 @@ For a canonical location choose at most three genuinely attested actionable deta
 For historical or religious disputes distinguish artifact provenance, individual beliefs, testimony and confirmed facts; do not infer values or behaviour from species. Check local magical effects against their actual source and scope; do not generalize to other regions. Record adopted interpretations as campaign decisions, not publisher errata. For a single line or detail return just that, without opening a mission or menu.
 
 Adapted from Divertoscopio by Massimiliano Banini and contributors, CC BY 4.0, English localization: https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/library/settings/EBERRON.md .
+
+## Optional further reading
+
+Only after the gate and on a relevant request: [sources](eberron/SOURCES.md), [cultural references](eberron/CULTURAL-REFERENCES.md) and [bibliography](eberron/REFERENCES.md). Never load automatically; no change of edition, route or scope.
+
+Adapted from [Divertoscopio, SCI update](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/library/settings/EBERRON.md), Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization; provenance only, not independent source or legal revalidation.

@@ -12,3 +12,18 @@ Use 2014 rules; do not import 2024 or other systems.
 Conflicting curse witnesses; bridge tradeoff; ruins with flood and negotiation; fraud disclosure threatens water supply; lost access stamp, no additional bureaucracy after success; luminous migration reveals ford. For 2024 also rival guides, failing dam, ally debt, tide market and literal official misunderstanding.
 
 [Public upstream provenance](https://github.com/massimilianobanini/divertoscopio/blob/6e99a0c1b1680f2e65de934dc3cdc237a27ada51/adapters/5e-srd51/CULTURAL-REFERENCES.md). Condensed English operational localization; consult exact original section for omitted specifics when required.
+
+
+## Cultural analogies and original direction
+
+Optional scene-direction guidance, after the gate only when relevant; not RAW, not a rights grant, and never an automatic external reading requirement.
+
+- *The Adventures of Robin Hood*: factions and authorities with distinct motives; offer obstacles that can also be resolved through negotiation.
+- *The Princess Bride*: verbal duels and tests of trust; do not imitate dialogue.
+- *La storia fantastica* is the Italian title of the same film, not a second independent reference.
+- *Labyrinth*: routes with legible consequences; no predetermined solution.
+- *Dragon Quest*: progress from local problems to broader goals; do not import video game statistics.
+- *Baldur’s Gate II*: party relationships and competing interests; do not assume SRD 5.1 compatibility.
+- Original technique: after a risky choice, distinguish material consequences, NPC reactions and new opportunities. In dungeons, provide alternative routes only if consistent with the map; never arbitrarily relocate a reward.
+
+[SCI upstream additions](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/5e-srd51/CULTURAL-REFERENCES.md) — provenance only.

@@ -12,3 +12,17 @@ Historical build advice is not authority: verify species/background, feats, mast
 Conflicting curse witnesses; bridge tradeoff; ruins with flood and negotiation; fraud disclosure threatens water supply; lost access stamp, no additional bureaucracy after success; luminous migration reveals ford. For 2024 also rival guides, failing dam, ally debt, tide market and literal official misunderstanding.
 
 [Public upstream provenance](https://github.com/massimilianobanini/divertoscopio/blob/6e99a0c1b1680f2e65de934dc3cdc237a27ada51/adapters/5e-srd521/CULTURAL-REFERENCES.md). Condensed English operational localization; consult exact original section for omitted specifics when required.
+
+
+## Cultural analogies and original direction
+
+Optional scene-direction guidance, after the gate only when relevant; not RAW, not a rights grant, and never an automatic external reading requirement.
+
+- *The Legend of Vox Machina*: alternate tension and party relationships without reproducing episodes or characters; not a RAW source.
+- *The Dark Crystal*: cultures with different interests and beliefs; avoid mechanical stereotypes.
+- *Frieren*: time affects relationships and promises; introduce time skips only with consent and without erasing obligations.
+- *Dungeons & Dragons: Honor Among Thieves*: complementary goals, surprises and cooperation; the film does not establish a rule.
+- *Dragon Age: Origins*: incompatible alliances and political consequences; no automatic transfer of classes or powers.
+- Original technique: distinguish obstacle, decision and cost; allow complementary skills to matter without requiring everyone to roll or intervene. Character identity and progression remain those of the agreed 2024 sheet.
+
+[SCI upstream additions](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/5e-srd521/CULTURAL-REFERENCES.md) — provenance only.

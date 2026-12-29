@@ -11,3 +11,11 @@ Edition: second-edition Core. Reference links, not evidence of live consultation
 ## Scope
 
 Scoped original procedures and assistance with unverified rules; not reproduction or complete RAW engine. No prohibited or unauthorized sources. Uncovered editorial content, catalogs and commercial material not included.
+
+## Targeted references on request
+
+After the gate, only when relevant to the table’s source and edition; these are not new permissions, RAW procedures or startup prerequisites.
+
+- [Publisher terms and distinct licensing programmes](https://www.chaosium.com/fan-use-and-licensing/)
+
+Adapted from [Divertoscopio, SCI update](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/7th-sea-2e/SOURCES.md), Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization; provenance only, not independent source or legal revalidation.

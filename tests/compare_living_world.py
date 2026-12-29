@@ -3,7 +3,7 @@ import argparse,json,subprocess,sys,tempfile
 from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
-UPSTREAM='4de7b730b691338e2d68f59a71c93e738847ff2d'
+UPSTREAM='8ed072ce214519282445ee142dae423632ce8727'
 
 def worker(root,operation,directory,cid=None):
     root=Path(root).resolve()

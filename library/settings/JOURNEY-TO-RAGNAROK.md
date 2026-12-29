@@ -21,3 +21,9 @@ Separate completed travel events from the next decision window. For multiple obl
 When a character option must be chosen before an outcome is known, preserve that window and do not reveal restricted information prematurely. Order comes from verified rules or explicit rulings, not chat reply order. An uncertain effect after spending requires reconciliation of the same receipt, not another charge or trigger advancement. Give each owner only their own offer. Do not arbitrarily convert turns to rounds or minutes; reassess only affected effects when state changes. Rest, deadlines and recovery follow the active base and confirmed source; reputation alone does not grant bonuses or penalties. Zero health does not automatically mean death: apply the active base's rule or table-declared outcome.
 
 Adapted from Divertoscopio by Massimiliano Banini and contributors, CC BY 4.0, English localization: https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/library/settings/JOURNEY-TO-RAGNAROK.md .
+
+## Optional further reading
+
+Only after the gate and on a relevant request: [sources](journey-to-ragnarok/SOURCES.md), [cultural references](journey-to-ragnarok/CULTURAL-REFERENCES.md) and [bibliography](journey-to-ragnarok/REFERENCES.md). Never load automatically; no change of edition, route or scope.
+
+Adapted from [Divertoscopio, SCI update](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/library/settings/JOURNEY-TO-RAGNAROK.md), Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization; provenance only, not independent source or legal revalidation.

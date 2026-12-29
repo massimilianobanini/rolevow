@@ -16,7 +16,11 @@ At the point of choice teach only the verified prerequisite, stakes and confirme
 ## Specific continuity and decision windows
 Record each observation with source and recipients. If the adopted rules support emergent mysteries, wait for the table’s explicit input before establishing a solution. Do not spend investigation resources or reuse evidence without requisite consent and source. If a theory changes, preserve clues and reassess only inferences; do not impose hidden truth inconsistent with the agreed method.
 
+When the table-confirmed procedure links multiple investigative questions, retain the relevant prerequisites in the existing clue log; do not treat the next question as unlocked until the table confirms the requirement. A change of theory does not rewrite observations or conditions already satisfied.
+
 Original assistance and direction, not new RAW. Use confirmed lawful data and the existing Journal; do not claim a save or software execution that did not occur.
 
 ---
 English adaptation of [Divertoscopio upstream ADAPTER.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/cryptid-creeks-2024/ADAPTER.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+SCI continuity update: [Divertoscopio source](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/cryptid-creeks-2024/ADAPTER.md). Provenance only; original assistance, not new RAW.

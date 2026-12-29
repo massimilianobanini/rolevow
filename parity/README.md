@@ -80,3 +80,6 @@ The earlier 361-file/33-route statement above is historical. Current upstream re
 
 ## CP33 / CP10 local candidate — 27 December 2026
 The current technical candidate targets 77 scoped game paths plus the separate Family & Mixed Age overlay. The preceding 33-profile checkpoints describe historical releases; do not read them as the current inventory. See the [current route index](../library/RULES-INDEX.json), [current support matrix](../SYSTEM-SUPPORT.md), and [MLA](../MAXIMUM-LAWFUL-ASSISTANCE.md). The latest owner approval, independent English gameplay, real cold-start timing, and format-specific rights clearance must not be inferred from prior releases or fixture results. The candidate is not yet a new public commit.
+
+## CP34 SCI candidate
+The current SCI upstream reference is `8ed072ce214519282445ee142dae423632ce8727`. The CP33 attribution above and in original localized files remains historical. Current index and audit pins describe local staging identity, not independent playtesting, legal clearance or external source verification. SCI references remain optional; the startup route is unchanged.

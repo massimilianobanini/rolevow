@@ -13,7 +13,9 @@ class CP10Scope(unittest.TestCase):
                 base=Path(row['path']).parent
                 for name in ('ADAPTER.md','QUICKSTART.md','NOTICE.md','SOURCES.md','REFERENCES.md','CULTURAL-REFERENCES.md'):
                     text=read(base/name)
-                    self.assertIn('4de7b730b691338e2d68f59a71c93e738847ff2d',text)
+                    # Bibliographies were localized anew in CP34; other files retain original CP33 attribution.
+                    expected = '8ed072ce214519282445ee142dae423632ce8727' if name == 'REFERENCES.md' else '4de7b730b691338e2d68f59a71c93e738847ff2d'
+                    self.assertIn(expected,text)
                 for name in ('ADAPTER.md','QUICKSTART.md'):
                     text=read(base/name)
                     for token in ('No promise of autonomous GM play','No loading before the gate','Never silently activate another system'):

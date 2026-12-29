@@ -16,3 +16,11 @@ The [optional calculator guide](math/README.md) defines the implemented scope. U
 
 ---
 English adaptation of [Divertoscopio upstream SOURCES.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/ars-magica-5e-standard/SOURCES.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+## Targeted references on request
+
+After the gate, only when relevant to the table’s source and edition; these are not new permissions, RAW procedures or startup prerequisites.
+
+- [Atlas Games — Open Ars Magica, distinct corpus and trademarks](https://www.atlas-games.com/arsmagica/openars/)
+
+Adapted from [Divertoscopio, SCI update](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/ars-magica-5e-standard/SOURCES.md), Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization; provenance only, not independent source or legal revalidation.

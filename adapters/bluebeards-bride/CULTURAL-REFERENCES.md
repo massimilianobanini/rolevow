@@ -9,3 +9,20 @@ Do not transfer mechanics from another setting. Do not reconstruct rooms, sheets
 
 ---
 English adaptation of [Divertoscopio upstream CULTURAL-REFERENCES.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/bluebeards-bride/CULTURAL-REFERENCES.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+
+## Cultural analogies and original direction
+
+Optional scene-direction guidance, after the gate only when relevant; not RAW, not a rights grant, and never an automatic external reading requirement.
+
+- Perrault’s *Bluebeard*: prohibition, curiosity and power imbalance; verify edition rights.
+- *Rebecca*: an absent presence and pressure from domestic expectations.
+- *Crimson Peak*: domestic space expresses secrets and hierarchies.
+- *The Company of Wolves*: dark fairy tale and transformation symbolism.
+- *The Bloody Chamber*: critical reworking of fairy tales, without reproducing text.
+- *The Haunting of Hill House*: tension between perceptions and relationships.
+- *The Others*: rooms, thresholds and incomplete knowledge.
+- *Jane Eyre*: autonomy and inequality within social constraints, without imitating the plot.
+Original direction: describe a place through one concrete detail, one social expectation and one possible act of autonomy; await the choice of whoever has authority. Do not equate pressure with consent or escalate beyond agreed limits.
+
+[SCI upstream additions](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/bluebeards-bride/CULTURAL-REFERENCES.md) — provenance only.

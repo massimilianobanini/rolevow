@@ -1,14 +1,13 @@
-# family-mixed-age — optional references
+# Family & Mixed Age — References
 
-English adaptation of the [pinned upstream bibliography](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/family-mixed-age/REFERENCES.md), Massimiliano Banini and relevant contributors; retain applicable local terms. This is a bibliography, not a new rights grant or rules source. Consult only for explicit deep reading or a relevant claim, never automatically during boot, ordinary play, character creation, routine RAW, resume or Fast Master Live. Verify the edition, actual permissions and relevance before use. Do not reconstruct restricted materials.
+English adaptation of the [pinned upstream bibliography](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/family-mixed-age/REFERENCES.md), Massimiliano Banini and relevant contributors; retain applicable local terms.
 
-- [SOURCES.md](SOURCES.md) — existing profile documentation; cultural guidance is not RAW.
-- [CULTURAL-REFERENCES.md](CULTURAL-REFERENCES.md) — existing profile documentation; cultural guidance is not RAW.
-
-## Inherited reference candidates
-
-- <https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages> — upstream reference; not independently revalidated in English.
-
-Overlay, not a game route. Apply current platform and supervision requirements; do not infer eligibility from a game choice.
+Consult only for explicit deep reading or a relevant dispute; never load automatically during boot, ordinary play, character creation, routine RAW lookup, resume or Fast Master Live. A link does not confer rights, prove full consultation, or imply affiliation or authorization. The relevant official sources in [SOURCES.md](SOURCES.md) and applicable notices take precedence for the active edition. Community guidance is not RAW; do not transfer procedures across editions. Do not reconstruct restricted materials.
 
 For a specific rights concern, review only the affected material; do not disclose private research.
+
+This is a cross-system overlay, not a standalone game or ruleset.
+
+| Category | Reference |
+|---|---|
+| Reference — publisher | [help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages](https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages) |

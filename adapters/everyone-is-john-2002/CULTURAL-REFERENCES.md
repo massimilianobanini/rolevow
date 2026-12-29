@@ -9,3 +9,13 @@ Do not transfer mechanics from another setting. At least two human voices and a 
 
 ---
 English adaptation of [Divertoscopio upstream CULTURAL-REFERENCES.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/everyone-is-john-2002/CULTURAL-REFERENCES.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+
+## Cultural analogies and original direction
+
+Optional scene-direction guidance, after the gate only when relevant; not RAW, not a rights grant, and never an automatic external reading requirement.
+
+*Inside Out*: inner perspectives as metaphor, not diagnosis; *The Stanley Parable*: narrative authority; *The Emperor’s New Groove*: comedy; *The Truman Show*: external influence; *Being John Malkovich*: fantastic identity; *The Muppet Show*: ensemble chaos; *Mr. Bean*: comic mishaps; *Monty Python*: absurdity. Original seed: different voices try to guide an imaginary character through an improvisation contest.
+Thematic analogies, not claims about the authors' influences; no literal reproduction.
+
+[SCI upstream additions](https://github.com/massimilianobanini/divertoscopio/blob/8ed072ce214519282445ee142dae423632ce8727/adapters/everyone-is-john-2002/CULTURAL-REFERENCES.md) — provenance only.
