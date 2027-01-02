@@ -10,3 +10,5 @@ Each scene contains a question and a clue accessible through a relevant action; 
 
 ## The invention fair — quick comic card variant
 A demonstration deck of six numbered cards 1–6, shuffled; draw without replacement. 1–2 setback, 3–4 result at a cost, 5–6 success. If empty, reshuffle discards. Each turn declare an invention and a feared consequence, draw and narrate consistently with the result; others suggest consequences, the current author chooses a compatible one. "Pass" ends one's turn without drawing or inventing an object. End after three turns per person, including passes. Hypothesis: comedy from unexpected consequences, not imposed stereotypes.
+
+Original opt-in examples: [The lighthouse trail](HYBRID-PERCORSO.md), [Two promises at the sluice](LITERARY-CHIUSA.md), [The Last Feast](EATING-ABBUFFATA.md). Each uses existing Rule Engine and Project IO, not a commercial game or ordinary-play preload.

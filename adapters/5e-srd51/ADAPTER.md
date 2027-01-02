@@ -186,3 +186,6 @@ When a chase subsystem is needed use [CHASE](../../protocols/CHASE.md), 2014 sec
 
 ## TUTOR-QUICKSTART-P0 — distinctive mechanics
 Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Teach action economy, bonus actions and reactions when available; checks, saving throws, advantage/disadvantage, actual abilities, spells/slots/concentration, recovery, conditions and movement under SRD 5.1. Explain options, costs and closing windows before relevant choices; do not force combat. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.
+
+## Reaction and concentration window — 2014 / SRD 5.1 only
+Before a potentially reactive event is resolved, verify perceptible trigger, actor, available resource and timing of the actual feature in [COMBAT-CLASSES.md](COMBAT-CLASSES.md). For Readying a spell verify casting time, slot, concentration and expiry under 2014. For multiple damage events or conditions, check separate concentration triggers and results. Close or preserve pending choices before advancing; no assumed bonus action, reaction, slot or reset, no 2024 import, no repeated consequence on retry.

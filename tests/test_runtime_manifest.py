@@ -17,7 +17,7 @@ class RuntimeManifest(unittest.TestCase):
         self.assertEqual(manifest["pre_gate"],["BOOTSTRAP.md"])
         self.assertEqual(manifest["fast_live_narrative"],["BOOTSTRAP.md"])
         self.assertEqual(manifest["post_gate_order"],CHAIN)
-        self.assertEqual(set(manifest["git_blobs"]),set(REQUIRED)|set(['library/route_preflight.py', 'library/INDEPENDENT-ASSISTANCE.md', 'library/SETTING-ASSISTANCE.md', 'library/ORIGINAL-GENRE-PLAY.md', 'library/ADVENTURE-TOOLS.md', 'library/GENRE-CRAFT.md']))
+        self.assertEqual(set(manifest["git_blobs"]),set(REQUIRED)|set(['library/sheet_check.py', 'library/calculators/partition-tools/calculator.py', 'library/calculators/partition-tools/LICENSE-NOTICE.md', 'library/calculators/partition-tools/README.md', 'design-lab/CORE.md', 'design-lab/ROUTER.md', 'design-lab/START.md', 'design-lab/HYBRID/START.md', 'design-lab/HYBRID/SPEC.md', 'design-lab/LITERARY/START.md', 'design-lab/EATING/START.md', 'design-lab/TOOLS/hybrid_check.py', 'design-lab/TOOLS/README.md', 'design-lab/EXAMPLES/HYBRID-PLAN.json', 'design-lab/EXAMPLES/HYBRID-PERCORSO.json', 'design-lab/EXAMPLES/LITERARY-CHIUSA.json', 'design-lab/EXAMPLES/EATING-ABBUFFATA.json', 'adapters/cyberpunk-red/NOTICE.md'])|set(['library/route_preflight.py', 'library/INDEPENDENT-ASSISTANCE.md', 'library/SETTING-ASSISTANCE.md', 'library/ORIGINAL-GENRE-PLAY.md', 'library/ADVENTURE-TOOLS.md', 'library/GENRE-CRAFT.md']))
         for path,sha in manifest["git_blobs"].items():
             with self.subTest(path=path):
                 self.assertRegex(sha,r"^[0-9a-f]{40}$")

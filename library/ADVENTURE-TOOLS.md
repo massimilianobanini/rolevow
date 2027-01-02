@@ -37,3 +37,6 @@ Use [Genre Craft](GENRE-CRAFT.md) after the gate only for the agreed genre. It i
 Before confirming a costly choice, check whether its enabling information and resources still hold. If another actor changes a prerequisite, preserve recorded costs and rolls and ask only for the affected branch. Individual agreement is not collective consent. Journal only authorized results. Distinguish fictional deadlines, wall-clock time and message execution time; a new message does not advance fictional time automatically. For settings and versions see [Setting Assistance](SETTING-ASSISTANCE.md) when necessary.
 
 Adapted from Divertoscopio by Massimiliano Banini and contributors, CC BY 4.0, English localization: https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/library/ADVENTURE-TOOLS.md .
+
+## Original thematic conflicts
+On explicit literary inspiration request, optionally consult [LITERARY/START.md](../design-lab/LITERARY/START.md). Turn themes into original playable choices, costs and consequences; no forced ending, lecture, citation or imitation by default. Inspiration is not a RAW effect.

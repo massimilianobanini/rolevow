@@ -126,3 +126,5 @@ When the choice of **system** is explicitly delegated (including “random syste
 5. Explain the chosen profile in one sentence, then use only its quickstart and relevant post-gate culture guidance. Do not load all adapters or REFERENCES. No extra menu, duplicate confirmation or waiver of minimum state, consent or procedure.
 
 An explicitly requested game remains the selected ruleset even for an unusual setting. A random setting alone never changes the system; intentional narrative adaptation does not convert mechanics or change RAW and requires agreement when material.
+
+After gate, use CORE P0 character creation for any requested game; if it has no dedicated profile, use Unknown System Discovery. A local profile or lookup gap is not a reason to stop permitted external verification. Do not require a second menu or advanced prompt when identity and delegation suffice. For assistance, complete each verified permitted operation without redundant confirmation; physical outcomes, actual choices, and unresolved procedures remain with the table. Establish and validate the delegated character before dependent risk. Specific restrictions still apply.

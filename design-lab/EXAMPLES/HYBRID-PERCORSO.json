@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.2",
+  "project_id": "sentiero-fari-demo",
+  "title": "The lighthouse trail",
+  "rules_version": "0.1.1",
+  "revision": 1,
+  "goal": "Original path and narrative choice prototype; isolated comparison with board-game variant.",
+  "mode": "DESIGN",
+  "decisions": [
+    {
+      "id": "movement",
+      "area": "ME",
+      "status": "DECISA",
+      "text": "Travel: move one space for 1 energy or two for 2; never past space 5. Then scene phase.",
+      "depends_on": []
+    },
+    {
+      "id": "scene",
+      "area": "ME",
+      "status": "DECISA",
+      "text": "Spaces 1–4: rest (+2 energy up to 5), observe, or collect the code at 2–3 (cost 1, once). Space 5: transmit with code or give up. One scene choice.",
+      "depends_on": [
+        "movement"
+      ]
+    },
+    {
+      "id": "end",
+      "area": "ME",
+      "status": "DECISA",
+      "text": "Win by transmitting the signal; otherwise lose by giving up, completing five turns, or having zero energy at travel start. Success takes priority. No action after ending.",
+      "depends_on": [
+        "scene"
+      ]
+    }
+  ],
+  "pending": [],
+  "changelog": [
+    "Formalized procedures approved; earlier trials remain frozen."
+  ],
+  "sections": {
+    "world": [],
+    "campaign": [],
+    "playtest": [],
+    "expansions": [],
+    "materials": [
+      {
+        "id": "dl-rule-engine-v1",
+        "title": "Approved formalized procedures",
+        "content": "{\"actions\":{\"abandon\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":0,\"field\":\"phase\"},{\"expr\":1,\"field\":\"abandoned\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"derived.defeat\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.phase\"},1],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.position\"},5],\"op\":\"eq\"}],\"inputs\":{},\"rule\":\"scene\"},\"dash\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.position\"},2],\"op\":\"add\"},\"field\":\"position\"},{\"expr\":{\"args\":[{\"ref\":\"state.energy\"},2],\"op\":\"sub\"},\"field\":\"energy\"},{\"expr\":1,\"field\":\"phase\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"derived.defeat\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.phase\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.position\"},3],\"op\":\"le\"},{\"args\":[{\"ref\":\"state.energy\"},2],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"movement\"},\"observe\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":0,\"field\":\"phase\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"derived.defeat\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.phase\"},1],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.position\"},5],\"op\":\"lt\"}],\"inputs\":{},\"rule\":\"scene\"},\"rest\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":0,\"field\":\"phase\"},{\"expr\":{\"args\":[5,{\"args\":[{\"ref\":\"state.energy\"},2],\"op\":\"add\"}],\"op\":\"min\"},\"field\":\"energy\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"derived.defeat\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.phase\"},1],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.position\"},5],\"op\":\"lt\"}],\"inputs\":{},\"rule\":\"scene\"},\"scout\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":0,\"field\":\"phase\"},{\"expr\":{\"args\":[{\"ref\":\"state.energy\"},1],\"op\":\"sub\"},\"field\":\"energy\"},{\"expr\":1,\"field\":\"code\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"derived.defeat\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.phase\"},1],\"op\":\"eq\"},{\"args\":[{\"args\":[{\"ref\":\"state.position\"},2],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.position\"},3],\"op\":\"eq\"}],\"op\":\"or\"},{\"args\":[{\"ref\":\"state.code\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.energy\"},1],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"scene\"},\"send\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":0,\"field\":\"phase\"},{\"expr\":1,\"field\":\"signal\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"derived.defeat\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.phase\"},1],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.position\"},5],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.code\"},1],\"op\":\"eq\"}],\"inputs\":{},\"rule\":\"scene\"},\"walk\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.position\"},1],\"op\":\"add\"},\"field\":\"position\"},{\"expr\":{\"args\":[{\"ref\":\"state.energy\"},1],\"op\":\"sub\"},\"field\":\"energy\"},{\"expr\":1,\"field\":\"phase\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"derived.defeat\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.phase\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.position\"},4],\"op\":\"le\"},{\"args\":[{\"ref\":\"state.energy\"},1],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"movement\"}},\"approved_sha256\":\"5c153da9f2c45b312876cfe55d7c2a315bf74ec48875c4c875a25c7e711f27a6\",\"derived\":[{\"expr\":{\"args\":[{\"ref\":\"state.signal\"},1],\"op\":\"eq\"},\"id\":\"victory\",\"rule\":\"end\"},{\"expr\":{\"args\":[{\"args\":[{\"ref\":\"derived.victory\"}],\"op\":\"not\"},{\"args\":[{\"args\":[{\"ref\":\"state.abandoned\"},1],\"op\":\"eq\"},{\"args\":[{\"args\":[{\"ref\":\"state.turn\"},5],\"op\":\"eq\"},{\"args\":[{\"args\":[{\"ref\":\"state.phase\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.energy\"},0],\"op\":\"eq\"}],\"op\":\"and\"}],\"op\":\"or\"}],\"op\":\"or\"}],\"op\":\"and\"},\"id\":\"defeat\",\"rule\":\"end\"}],\"fields\":{\"abandoned\":{\"initial\":0,\"max\":1,\"min\":0},\"code\":{\"initial\":0,\"max\":1,\"min\":0},\"energy\":{\"initial\":5,\"max\":5,\"min\":0},\"phase\":{\"initial\":0,\"max\":1,\"min\":0},\"position\":{\"initial\":0,\"max\":5,\"min\":0},\"signal\":{\"initial\":0,\"max\":1,\"min\":0},\"turn\":{\"initial\":0,\"max\":5,\"min\":0}},\"format\":\"DL-RULES-1\"}"
+      }
+    ]
+  },
+  "resume": {
+    "last_decision": null,
+    "next_step": "Start an isolated trial after explicit author choice.",
+    "warnings": []
+  },
+  "lineage": null
+}

@@ -1,0 +1,4 @@
+# Two promises at the sluice — original prototype
+A drought leaves two water units. A keeper promised water to the clinic and fields. Each has plausible needs; no correct moral answer or imposed role/emotions. Two turns: deliver 1 or 2 to either recipient once per recipient if available, wait or leave; each choice advances one turn. End at zero water, two turns or leave; remaining water stays in cistern. Record actual deliveries and consequences, not moral scores. [Project](LITERARY-CHIUSA.json), actions clinic1, clinic2, farm1, farm2, wait, leave, empty inputs. Only approved isolated trial; no dice, no adaptation, no automatic campaign changes.
+
+Adapted from [Divertoscopio public source](https://github.com/massimilianobanini/divertoscopio/blob/5e6f20e6f9c0dd43920753c89060973e3df1f5e6/design-lab/EXAMPLES/LITERARY-CHIUSA.md), Massimiliano Banini and contributors; English adaptation under applicable project licence, no third-party rights implied.

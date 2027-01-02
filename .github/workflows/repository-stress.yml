@@ -85,7 +85,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: massimilianobanini/divertoscopio
-          ref: 8ed072ce214519282445ee142dae423632ce8727
+          ref: 5e6f20e6f9c0dd43920753c89060973e3df1f5e6
           path: upstream
           persist-credentials: false
       - name: Compare independent executable utilities

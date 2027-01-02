@@ -4,3 +4,5 @@ Distinguish verified official rule, active official option, unverified interpret
 
 ## Source and status
 Condensed English candidate based on [pinned upstream contract](https://github.com/massimilianobanini/divertoscopio/blob/0d847fd6c5d4612ffd2a9c892231f64736cc8551/fast-master/RULES.md). Not yet a complete line-by-line translation or independent English playtest. Use verified local procedures; missing tool or source does not permit invented results.
+
+For a material rules or creation question after gate, perform targeted lawful lookup as CORE specifies, including unknown systems, before asking for a fact the available sources can establish. Respect editorial restrictions and table authority. Optional sheet arithmetic and partition tools return advisory checks only. On interruption reconcile private Journal receipt and pending window; do not re-roll or charge twice.

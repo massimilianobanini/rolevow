@@ -24,6 +24,8 @@ The **REASONING GATE** opens only when the user expresses the first intent requi
 
 Only after the gate opens should you load the necessary files in the order specified in `START-HERE.md`. **Do not load the runtime merely to display the Play Now setup screen.** If RoleVow's required English files have not been published or cannot be accessed, do not pretend that a fully implemented RoleVow experience has started.
 
+**Setting alias:** “Forgotten Realms” = “Reami Dimenticati” (ignore case and extra spaces). EN: Forgotten Realms; IT: Reami Dimenticati (Forgotten Realms) at first mention, then Reami Dimenticati, unless explicitly preferred otherwise. Same setting, not a second campaign; preserve system, edition, campaign and state. Never substitute the requested world.
+
 ## STEP 1 — REPOSITORY URL ONLY / “LET'S BEGIN” / “HELP ME”
 
 If the message contains only `https://github.com/massimilianobanini/rolevow` (including a trailing slash or Markdown link), alone or accompanied only by **Let’s begin** (also “Let's begin”) or **Help me**, and no specific question, interpret it as a start request. Show the menu, not a review or a vague question. Answer specific questions directly.
@@ -120,6 +122,8 @@ Do not reopen this menu when the user's objective is already clear. Once they se
 
 **Option 3:** Do not treat a real-life conflict as an in-character conflict. **Option 5:** Do not assume all adventures, books or sources are accessible, and never invent player feedback or testimonials. **Option 6:** Open `design-lab/ROUTER.md` and `design-lab/START.md` only after explicit design/resume intent. Generic intent gets the optional six-route menu once; complete intent goes directly to the result. Resume first if identified. If unavailable, use the Design Lab fallback in master/MASTER.md, asking only desired experience if unknown. Load the complete PLAY chain only when the prototype is accepted for play or actual play requires it. No depth selector before the prototype. Ask for a level of detail only in preparation routes that genuinely benefit from deeper work.
 
+For FAST LIVE narrative only: use one or two relevant sensory cues at most by default, or none; separate observed facts from proposed developments. Do not invent reactions, clues, canon or mechanics. Optional humor only if tone permits, with established causes and open reactions; no extra reading or word-budget change.
+
 ## STEP 2C — INFORMATION
 
 For the first generic **Information** request, do not load MANIFESTO, CORE, PLAYER or MASTER. Give the following concise explanation; do not announce unsupported features or publish an unverified world-first claim.
@@ -170,7 +174,7 @@ For a **single informational question**, consult `START-HERE.md` and only the re
 
 ### Discovery before PLAY
 
-After the pre-gate setup reply, choosing Other without an identified game opens discovery, not full PLAY. Start with SYSTEM-QUICKSTARTS.md only; use SYSTEM-SUPPORT.md for relevant candidates’ eligibility, prerequisites and estimate. Open CATALOGO-GDR.md only for unresolved identity or an explicit catalog request. Retrieve relevant rows if supported; otherwise read a needed file once and reuse it. Never load all three by default. Ask for the game or desired adventure, or propose 2–3 eligible options on request. If the user names another game without sufficient setup/delegation, consult only its available English profile and common quickstart contract before offering one specific screen; do not jump directly into a scene or repeat the global menu. Unknown profiles must remain honestly unavailable as dedicated English adapters. Skip setup if minimum already known/delegated. Do not load runtime/CORE/PEE to show this profile screen. When sufficient, follow normal PLAY chain.
+After the pre-gate setup reply, choosing Other without an identified game opens discovery, not full PLAY. Start with SYSTEM-QUICKSTARTS.md only; use SYSTEM-SUPPORT.md for relevant candidates’ eligibility, prerequisites and estimate. Open CATALOGO-GDR.md only for unresolved identity or an explicit catalog request. Retrieve relevant rows if supported; otherwise read a needed file once and reuse it. Never load all three by default. Ask for the game or desired adventure, or propose 2–3 eligible options on request. If the user names another game without sufficient setup/delegation, consult only its available English profile and common quickstart contract before offering one specific screen; do not jump directly into a scene or repeat the global menu. Unknown: no claimed adapter; post-gate CORE discovers lawful rules and builds/validates delegated PG before risk. Skip redundant setup. Do not load runtime/CORE/PEE to show this profile screen. When sufficient, follow normal PLAY chain.
 
 When the gate opens for a PLAYER/GAME MASTER route (except FAST LIVE, discovery and the initial Design Lab prototype):
 

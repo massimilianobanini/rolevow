@@ -113,6 +113,6 @@ def lookup_calculator(profile,*,expected_edition,gate_passed=False,scope_confirm
 
 def lookup_generic_calculator(tool,*,gate_passed=False,scope_confirmed=False,root=ROOT):
     flags(gate_passed,scope_confirmed)
-    if tool!='gumshoe-one-2-one' or not gate_passed or not scope_confirmed:raise ValueError('Explicit generic tool and scope required')
+    if tool not in ('gumshoe-one-2-one','partition-tools') or not gate_passed or not scope_confirmed:raise ValueError('Explicit generic tool and scope required')
     root=Path(root).resolve(); j,_=registry(root);item=j.get('generic_calculators',{}).get(tool)
-    return {'status':'FOUND','tool':tool,'calculator':_calculator(root,item,Path('library/calculators/gumshoe-one-2-one'),True),'applied':False,'roll_generated':False,'route_selected':False}
+    return {'status':'FOUND','tool':tool,'calculator':_calculator(root,item,Path('library/calculators')/tool,True),'applied':False,'roll_generated':False,'route_selected':False}

@@ -22,3 +22,8 @@ Only by explicit choice, offer “Original companions and creatures” in [Origi
 
 ---
 English adaptation of [Divertoscopio upstream ADAPTER.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/pokerole-2e/ADAPTER.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+## Selective arithmetic and original character scope
+Do not generate official statistics or complete missing information from franchise lore. When permitted, verify only table-supplied values and actual requirements; use generic paired comparison or sheet arithmetic only on caller-verified data. No fabricated official character, result or permission; keep unresolved fields pending. Original alternative remains explicit and distinct.
+
+For tactical assistance, check rank, version, stats and ability availability within NOTICE. Present all and only the single actor's lawfully confirmed available options, with known effect, cost, restriction, accuracy/damage where relevant and non-offensive alternatives. Mark incomplete sets partial. Verify pool, modifiers, target and actual consent before a guided roll; keep initiative, action, reaction and damage separate by actor/window. Retry reuses the receipt. Regional/generational preference can guide original weather, habitat and sensory narration only, not franchise reconstruction.

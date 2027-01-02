@@ -737,3 +737,6 @@ Use [CHASE](../../protocols/CHASE.md), 2024 section. Preserve 2024 actions/movem
 
 ## TUTOR-QUICKSTART-P0 — distinctive mechanics
 Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Teach actions, reactions, conditions, abilities, Heroic Inspiration, surprise, Hide, unarmed strikes, concentration, slots, rests and relevant options under SRD 5.2.1; never import 2014 rules. Explain differences only when relevant; verify prerequisites before choice. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.
+
+## Reaction and concentration window — 2024 / SRD 5.2.1 only
+Verify each actual feature's perceptible trigger, actor, resource and timing in [COMBAT-CLASSES.md](COMBAT-CLASSES.md), not Ready timing for all reactions. Preserve casting, spent resources, concentration and release window for a readied spell; do not spend a second slot at release or retry. Verify damage/condition concentration trigger and result before dependent effects. Close or preserve windows before advancing. No 2014 ability, condition or exception import, no presumed action or reset.

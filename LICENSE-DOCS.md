@@ -77,3 +77,6 @@ The following terms apply to the relevant adapted portions, not automatically to
 | Generic GUMSHOE One-2-One arithmetic | CC BY 3.0 SRD; not Cthulhu Confidential product rights | [Notice](library/calculators/gumshoe-one-2-one/LICENSE-NOTICE.md) |
 
 For ORC, identify the entire pertinent game-related portion of this multi-system product when determining the Work; do not presume directory separation solves scope. For ShareAlike, identify all applicable adapted contributions, regardless of folder. Check actual ownership, reserved material, downstream conditions and the release format before distribution. The register is a locator and declared scope, not an external legal clearance.
+
+## Independent partition tools and new original utilities
+The original arithmetic implementation, sheet checks, hybrid plan review and translated examples are adapted from Divertoscopio public commit `5e6f20e6f9c0dd43920753c89060973e3df1f5e6` under applicable project terms. See `library/calculators/partition-tools/LICENSE-NOTICE.md`. No third-party licence is implied; the new Cyberpunk RED notice is not independent proof of permission for conversational AI.

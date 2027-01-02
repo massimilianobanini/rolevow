@@ -1,0 +1,89 @@
+{
+  "format": "DL-HYBRID-PLAN-1",
+  "mode": "D",
+  "reference_status": "ORIGINAL_ONLY",
+  "sources": [],
+  "phases": [
+    {
+      "id": "travel",
+      "authority": "rule_engine",
+      "time_model": "SEQUENTIAL",
+      "writes": [
+        "position",
+        "energy",
+        "phase"
+      ]
+    },
+    {
+      "id": "scene",
+      "authority": "rule_engine",
+      "time_model": "SEQUENTIAL",
+      "writes": [
+        "energy",
+        "phase",
+        "turn",
+        "code",
+        "signal",
+        "abandoned"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "position",
+      "authority": "rule_engine"
+    },
+    {
+      "id": "energy",
+      "authority": "rule_engine"
+    },
+    {
+      "id": "turn",
+      "authority": "rule_engine"
+    },
+    {
+      "id": "phase",
+      "authority": "rule_engine"
+    },
+    {
+      "id": "code",
+      "authority": "rule_engine"
+    },
+    {
+      "id": "signal",
+      "authority": "rule_engine"
+    },
+    {
+      "id": "abandoned",
+      "authority": "rule_engine"
+    }
+  ],
+  "bridges": [
+    {
+      "id": "arrive",
+      "from_phase": "travel",
+      "to_phase": "scene",
+      "resource": "phase",
+      "authority": "rule_engine",
+      "effect_key": "arrival_transition"
+    },
+    {
+      "id": "continue",
+      "from_phase": "scene",
+      "to_phase": "travel",
+      "resource": "phase",
+      "authority": "rule_engine",
+      "effect_key": "scene_completion"
+    }
+  ],
+  "terminal": {
+    "success": "Signal transmitted",
+    "failure": "Give up, five turns or zero energy at travel start",
+    "priority": "SUCCESS_FIRST",
+    "max_turns": 5
+  },
+  "hidden_information": {
+    "present": false,
+    "handling": "NONE"
+  }
+}

@@ -148,3 +148,17 @@ These entries reconcile precise upstream labels that were abbreviated, renamed, 
 ## Final decision rule
 
 A technique is useful only if it solves the human GM's actual problem with an acceptable prep/accuracy/agency/safety trade-off. Retrieve **one to three techniques**, adapt to the active ruleset, and give an immediately usable result before theory. The Italian library remains the canonical source if semantic discrepancies emerge during review; report them rather than silently overriding it.
+
+## Selective comedy direction — dialogue, listening and reveals
+Optional, any genre within Core COMEDY DIRECTION, not rules or separate authority. Select only useful techniques under the existing on-demand procedure.
+
+### Interrupted speech and reinterpretation
+An impulsive NPC starts an awkward sentence; another supplies a plausible alternative consistent with their motive. Original example: “His plan is absur—”; a colleague cuts in: “Absurdly ambitious, Captain.” The recipient may accept, suspect or ask. Never finish the player's PC sentence or take away their opportunity to speak. No guaranteed social success.
+
+### Perceptual misunderstanding and delayed reveal
+A cartographer wears felt earplugs to avoid a verbose companion, nodding out of habit during a briefing. Later at the fork they may remove the plugs and ask the agreed route, offer an independently supported solution from their map, or act on actual knowledge. Establish impediment, scope and time first, never invent a cause retroactively. A gesture does not establish comprehension, assent or consent. No secrets or words they could not perceive without an established independent source. Silence or disability does not imply incompetence; the humor comes from contextual misunderstanding, not disability.
+
+### Callback and consequences
+A trait may recur or remain color. A reveal can turn misunderstanding into opportunity, error or competent intervention; no compulsory result, bypassed rule or group obligation. Omit if tone conflicts. Preserve only material facts, knowledge, threads and changed impediments on resume when state exists. FAST LIVE: relevant idea only within existing budget, no preload.
+Adapted from Divertoscopio by Massimiliano Banini and relevant contributors, [source](https://github.com/massimilianobanini/divertoscopio/blob/5e6f20e6f9c0dd43920753c89060973e3df1f5e6/library/MASTER-CRAFT-TOOLBOX.md), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: English localization and RoleVow integration.
+

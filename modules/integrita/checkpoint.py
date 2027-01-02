@@ -8,7 +8,7 @@ import re
 import stat
 import tempfile
 from pathlib import Path
-from engine import Journal, canonical, digest, require, MAX_EVENTS, MAX_SNAPSHOT_BYTES
+from engine import Journal, canonical, digest, require, neutral_id, MAX_EVENTS, MAX_SNAPSHOT_BYTES
 
 MAX_FILE=MAX_SNAPSHOT_BYTES+100_000
 MAX_CHAIN=32
@@ -34,16 +34,45 @@ def _directory(directory):
     return path.resolve()
 
 
-def _context(context,snapshot):
+def _context(context,snapshot,*,validate_refs=True):
     require(type(context) is dict and set(context)=={'campaign','system','edition','scene','location','fiction_time','pending','notes'},'incompatible context')
     initial=snapshot['data']['initial']
     require(context['campaign']==initial['campaign'] and context['system']==initial['system'],'different campaign or system')
     for k in ('campaign','system','edition','scene','location','fiction_time','notes'):
         require(type(context[k]) is str and len(context[k])<=32000 and (k=='notes' or bool(context[k].strip())),'invalid context')
     p=context['pending']
-    require(p is None or type(p) is dict and set(p)=={'action_id','phase','owner','decision'} and all(type(v) is str and 0<len(v)<=4000 for v in p.values()),'incompatible pending action')
+    legacy={'action_id','phase','owner','decision'}
+    extended=legacy|{'actor','roll_id','commit_event_id','commit_fingerprint'}
+    require(p is None or type(p) is dict and set(p) in (legacy,extended) and all(type(p[k]) is str and 0<len(p[k])<=4000 for k in legacy),'incompatible pending action')
+    if validate_refs and p is not None and set(p)==extended:
+        _pending_review(Journal.restore(snapshot),p)
     require(len(canonical(context))<=64000,'context too large')
     return context
+
+
+def _pending_review(j,p):
+    """Private consistency check on a verified Journal. No roll, debit or commit."""
+    if p is None:return 'NO_PENDING'
+    if 'actor' not in p:return 'LEGACY_REVIEW_REQUIRED'
+    require(neutral_id(p['action_id']) and p['phase'] in ('choice','roll','resolution','commit')
+            and isinstance(p['actor'],str) and p['actor'] in j._state['actors']
+            and j._state['actors'][p['actor']]['owner']==p['owner'],'incompatible pending window')
+    rid,eid,fp=p['roll_id'],p['commit_event_id'],p['commit_fingerprint']
+    require(rid is None or neutral_id(rid),'invalid roll reference')
+    require((eid is None and fp is None) or (neutral_id(eid) and isinstance(fp,str) and re.fullmatch(r'[0-9a-f]{64}',fp) is not None),'invalid event reference')
+    require((p['phase']=='commit')==(eid is not None),'incompatible phase or event')
+    require(p['phase']!='choice' or rid is None,'roll in wrong phase')
+    require(p['phase']!='roll' or rid is not None,'roll ID required')
+    roll=j._state['rolls'].get(rid) if rid is not None else None
+    require(roll is None or roll['actor']==p['actor'],'roll of another actor')
+    require(p['phase'] not in ('resolution','commit') or rid is None or roll is not None,'unrecorded roll')
+    if eid is not None and eid in j._receipts:
+        require(j._receipts[eid][0]==fp,'conflicting pending event')
+        historical=j._events[j._receipts[eid][1]-1]
+        require(historical['id']==eid and digest(historical)==fp and all(c['op']!='roll' for c in historical['changes']),'conflicting pending event')
+        return 'EVENT_ALREADY_COMMITTED'
+    if p['phase']=='roll' and roll is not None:return 'ROLL_ALREADY_RECORDED'
+    return 'REVIEW_'+p['phase'].upper()
 
 
 def _snapshot(s):
@@ -86,7 +115,7 @@ def load_checkpoint(directory,checkpoint_id,*,authorized=False,expected_campaign
         else:
             # Validate the patch context before indexing it; even a recomputed
             # checksum cannot make an incomplete or ill-typed context valid.
-            _same_context(previous,_context(b['context'],s));p=b['payload'];require(type(p) is dict and set(p)=={'base_checksum','base_revision','events'},'incompatible patch')
+            _same_context(previous,_context(b['context'],s,validate_refs=False));p=b['payload'];require(type(p) is dict and set(p)=={'base_checksum','base_revision','events'},'incompatible patch')
             require(p['base_checksum']==s['checksum'] and type(p['base_revision']) is int and p['base_revision']==len(s['data']['events']) and type(p['events']) is list,'incompatible patch base')
             data={**s['data'],'events':s['data']['events']+p['events']};require(len(data['events'])<=MAX_EVENTS,'Journal limit')
             s=_snapshot({'data':data,'checksum':digest(data)})
@@ -126,3 +155,27 @@ def write_checkpoint(directory,snapshot,context,*,parent_id=None,full=False,auth
         raise
     finally:
         if temp is not None:temp.unlink(missing_ok=True)
+
+def review_resume(directory,checkpoint_id,*,expected_campaign,expected_system,expected_edition,
+                  expected_revision_lock=None,working_snapshot=None,working_context=None,authorized=False):
+    """Private, on-demand comparison. Never restores over a working head.
+    A caller may lack any evidence of progress after the last verified file.
+    """
+    require(authorized is True and all(isinstance(v,str) and v.strip() for v in
+            (expected_campaign,expected_system,expected_edition)), 'identity required')
+    saved=load_checkpoint(directory,checkpoint_id,authorized=True,expected_campaign=expected_campaign,
+                          expected_system=expected_system,expected_edition=expected_edition,
+                          expected_revision_lock=expected_revision_lock)
+    s,c=saved['snapshot'],saved['context']
+    status='WORKING_HEAD_UNKNOWN'
+    require((working_snapshot is None)==(working_context is None),'testa di lavoro incompleta')
+    if working_snapshot is not None:
+        w=_snapshot(working_snapshot);wc=_context(working_context,w);_same_context(c,wc)
+        a,b=s['data'],w['data']
+        if a['initial']!=b['initial'] or a['events']!=b['events'][:len(a['events'])]:status='CONFLICT'
+        elif len(b['events'])>len(a['events']):status='UNSAVED_EVENTS'
+        elif wc!=c:status='UNSAVED_CONTEXT'
+        else:status='VERIFIED_MATCH'
+    # Inspect the saved window only; do not propose a resume from it when the live head differs.
+    return {'status':status,'checkpoint_id':checkpoint_id,'pending_status':_pending_review(Journal.restore(s),c['pending']),
+            'saved_revision':len(s['data']['events']),'automatic_resume':False}

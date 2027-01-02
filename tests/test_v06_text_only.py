@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def read(p): return (ROOT/p).read_text(encoding="utf-8")
 class V06Contracts(unittest.TestCase):
     def test_module_inventory(self):
-        for folder,n in [('fast-master',17),('design-lab',58)]:
+        for folder,n in [('fast-master',17),('design-lab',73)]:
             files=[p for p in (ROOT/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc']
             self.assertEqual(len(files),n)
         self.assertTrue((ROOT/'design-lab/HOMEBREW-PROPOSALS.md').is_file())

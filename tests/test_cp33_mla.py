@@ -53,7 +53,7 @@ class CP33MLAGates(unittest.TestCase):
         self.assertTrue(all(r['english_validation']=='NOT_EVALUATED' for r in self.rows.values()))
         self.assertNotIn('It is published under the MÖRK BORG Third Party License.',(ROOT/'index.html').read_text())
     def test_differential_pin(self):
-        source=self.index['source_commit'];self.assertEqual(source,'8ed072ce214519282445ee142dae423632ce8727')
+        source=self.index['source_commit'];self.assertEqual(source,'5e6f20e6f9c0dd43920753c89060973e3df1f5e6')
         self.assertIn('ref: '+source,(ROOT/'.github/workflows/repository-stress.yml').read_text())
         self.assertIn('UPSTREAM="'+source+'"',(ROOT/'tests/compare_upstream.py').read_text())
         self.assertIn("UPSTREAM='"+source+"'",(ROOT/'tests/compare_living_world.py').read_text())

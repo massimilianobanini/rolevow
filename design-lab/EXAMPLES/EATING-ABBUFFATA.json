@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.2",
+  "project_id": "ultima-abbuffata-demo",
+  "title": "The Last Feast — original trial",
+  "rules_version": "0.1.1",
+  "revision": 1,
+  "goal": "Comic culinary fantasy: restore flavours through choices, with no required real consumption.",
+  "mode": "DESIGN",
+  "decisions": [
+    {
+      "id": "eat-loop",
+      "area": "ME",
+      "status": "DECISA",
+      "text": "Two chapters, four scenes each, 3 Flavour tokens per chapter. For each uncertain scene use actual d6: 1–2 complication, 3–4 costly success, 5–6 full success. Optional power costs one token; refill once at chapter transition, end after chapter two or leave.",
+      "depends_on": []
+    }
+  ],
+  "pending": [],
+  "changelog": [
+    "Formalized procedures approved; earlier trials remain frozen."
+  ],
+  "sections": {
+    "world": [],
+    "campaign": [],
+    "playtest": [],
+    "expansions": [],
+    "materials": [
+      {
+        "id": "eat-menu",
+        "title": "Sample symbolic menu",
+        "content": "1 = protection (bread); 2 = insight (chocolate); 3 = bond (pasta). Imagined food or agreed symbolic token can represent the same options."
+      },
+      {
+        "id": "dl-rule-engine-v1",
+        "title": "Approved formalized procedures",
+        "content": "{\"actions\":{\"advance\":{\"effects\":[{\"expr\":2,\"field\":\"chapter\"},{\"expr\":0,\"field\":\"turn\"},{\"expr\":3,\"field\":\"flavor\"},{\"expr\":0,\"field\":\"last_power\"},{\"expr\":0,\"field\":\"last_outcome\"}],\"guards\":[{\"args\":[{\"ref\":\"state.abandoned\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.chapter\"},1],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.turn\"},4],\"op\":\"eq\"}],\"inputs\":{},\"rule\":\"eat-loop\"},\"leave\":{\"effects\":[{\"expr\":1,\"field\":\"abandoned\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"}],\"inputs\":{},\"rule\":\"eat-loop\"},\"resolve\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.flavor\"},{\"args\":[{\"ref\":\"input.power\"},0],\"op\":\"gt\"}],\"op\":\"sub\"},\"field\":\"flavor\"},{\"expr\":{\"args\":[{\"ref\":\"state.complications\"},{\"args\":[{\"ref\":\"input.die\"},2],\"op\":\"le\"}],\"op\":\"add\"},\"field\":\"complications\"},{\"expr\":{\"args\":[{\"ref\":\"state.successes\"},{\"args\":[{\"ref\":\"input.die\"},3],\"op\":\"ge\"}],\"op\":\"add\"},\"field\":\"successes\"},{\"expr\":{\"args\":[{\"ref\":\"state.costs\"},{\"args\":[{\"args\":[{\"ref\":\"input.die\"},3],\"op\":\"ge\"},{\"args\":[{\"ref\":\"input.die\"},4],\"op\":\"le\"}],\"op\":\"and\"}],\"op\":\"add\"},\"field\":\"costs\"},{\"expr\":{\"args\":[{\"ref\":\"state.openings\"},{\"args\":[{\"ref\":\"input.power\"},0],\"op\":\"gt\"}],\"op\":\"add\"},\"field\":\"openings\"},{\"expr\":{\"ref\":\"input.power\"},\"field\":\"last_power\"},{\"expr\":{\"args\":[1,{\"args\":[{\"args\":[{\"ref\":\"input.die\"},3],\"op\":\"ge\"},{\"args\":[{\"ref\":\"input.die\"},5],\"op\":\"ge\"}],\"op\":\"add\"}],\"op\":\"add\"},\"field\":\"last_outcome\"}],\"guards\":[{\"args\":[{\"args\":[{\"ref\":\"state.abandoned\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.turn\"},4],\"op\":\"lt\"}],\"op\":\"and\"},{\"args\":[{\"ref\":\"state.flavor\"},{\"args\":[{\"ref\":\"input.power\"},0],\"op\":\"gt\"}],\"op\":\"ge\"}],\"inputs\":{\"die\":{\"max\":6,\"min\":1},\"power\":{\"max\":3,\"min\":0}},\"rule\":\"eat-loop\"}},\"approved_sha256\":\"be9d5b2ce959bc777accd14f58e5712e79054f3857c918495e6e764928591593\",\"derived\":[{\"expr\":{\"args\":[{\"args\":[{\"ref\":\"state.abandoned\"},1],\"op\":\"eq\"},{\"args\":[{\"args\":[{\"ref\":\"state.chapter\"},2],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.turn\"},4],\"op\":\"eq\"}],\"op\":\"and\"}],\"op\":\"or\"},\"id\":\"terminal\",\"rule\":\"eat-loop\"}],\"fields\":{\"abandoned\":{\"initial\":0,\"max\":1,\"min\":0},\"chapter\":{\"initial\":1,\"max\":2,\"min\":1},\"complications\":{\"initial\":0,\"max\":8,\"min\":0},\"costs\":{\"initial\":0,\"max\":8,\"min\":0},\"flavor\":{\"initial\":3,\"max\":3,\"min\":0},\"last_outcome\":{\"initial\":0,\"max\":3,\"min\":0},\"last_power\":{\"initial\":0,\"max\":3,\"min\":0},\"openings\":{\"initial\":0,\"max\":6,\"min\":0},\"successes\":{\"initial\":0,\"max\":8,\"min\":0},\"turn\":{\"initial\":0,\"max\":4,\"min\":0}},\"format\":\"DL-RULES-1\"}"
+      }
+    ]
+  },
+  "resume": {
+    "last_decision": null,
+    "next_step": "Approve the symbolic trial and menu, then choose the first action.",
+    "warnings": []
+  },
+  "lineage": null
+}

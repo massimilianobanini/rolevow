@@ -102,3 +102,8 @@ Selective structured data covers a few Blades 2017/SRD procedures, advisory pref
 Compatible Italian Journal snapshots can be restored in English with unchanged roll fingerprints. The pinned Italian engine can read an English checkpoint, but may reject retry of an English-origin roll because it reconstructs the localized event reason. Never reroll; use the existing committed receipt and reconcile, or stop. Bidirectional retry is not claimed.
 
 CP33 parity candidate: 44 new experimental independent-assistance paths; no full RAW or autonomous-play promise. No independent English playtest or external licence revalidation inferred from static tests.
+
+The multi-sensory, comedy and setting guidance is an instruction contract, not demonstrated independent conversational behavior. Independent chat and actual-play tests remain necessary; no improvement in fun, canon fidelity or LLM latency is established by static checks.
+Adapted from Divertoscopio by Massimiliano Banini and relevant contributors, [source](https://github.com/massimilianobanini/divertoscopio/blob/5e6f20e6f9c0dd43920753c89060973e3df1f5e6/KNOWN-LIMITATIONS.md), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: English localization and RoleVow integration.
+
+Unknown System Discovery, optional character validation, private recovery and hybrid design are experimental contracts/utilities, not a guarantee of official character creation for every game. They require actual permitted sources, execution where needed, and verification of semantic prerequisites. No automatic external lookup, save or authorized action by deterministic utilities. Independent conversational parity and LLM latency remain unvalidated.

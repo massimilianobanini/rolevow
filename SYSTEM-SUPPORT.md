@@ -188,3 +188,5 @@ All 77 entries are independently NOT EVALUATED. New independent-assistance route
 | fabula-ultima | Fabula Ultima / core IT 1.4 / EN 1.1, explicit choice | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/fabula-ultima/ADAPTER.md) |
 | dragonbane | Dragonbane / original core | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/dragonbane/ADAPTER.md) |
 | troika | Troika! / core, version to confirm | INDIPENDENTE_ASSISTITO | assist | [ADAPTER.md](adapters/troika/ADAPTER.md) |
+
+The conventional reference is a descriptive estimate, not a functional ceiling. For unknown/unregistered games use CORE Unknown System Discovery after gate, without inventing a dedicated adapter or percentage. For any registered game perform each permitted, verified operation without avoidable confirmation; the declared mode and specific editorial restrictions still apply. Independent English validation remains separate.

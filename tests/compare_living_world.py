@@ -3,7 +3,7 @@ import argparse,json,subprocess,sys,tempfile
 from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
-UPSTREAM='8ed072ce214519282445ee142dae423632ce8727'
+UPSTREAM='5e6f20e6f9c0dd43920753c89060973e3df1f5e6'
 
 def worker(root,operation,directory,cid=None):
     root=Path(root).resolve()
@@ -70,7 +70,7 @@ def run_pair(upstream,role=ROOT):
             target=Path(d)/tag;target.mkdir();a=run(first,'create',target);b=run(second,'resume_reverse' if tag=='EN→IT' else 'resume',target,a['checkpoint_id']);c=run(first,'read',target,b['checkpoint_id'])
             assert a['snapshot']==b['snapshot']==c['snapshot'] and b['chain']==c['chain']==2 and c['context']['pending'] is None
             if b['retry_status']=='REPLAYED':assert a['roll']==b['roll']
-            elif tag!='EN→IT':raise AssertionError('Unexpected blocked retry')
+            else:raise AssertionError('Unexpected blocked retry')
             cases.append({'direction':tag,'snapshot_unchanged':True,'retry_status':b['retry_status'],'chain':2,'rng_not_called':True})
         a=run(upstream,'mechanics',d);b=run(role,'mechanics',d);assert a==b,'Localized mechanical structure/projection differs'
     return {'cross_language_checkpoints':cases,'mechanics_event_cases':len(a['records']),'window_cases':len(a['windows']),'filtered_views_equal':True,'corrupt_receipt_rejected':True}

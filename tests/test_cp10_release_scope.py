@@ -36,7 +36,7 @@ class CP10Scope(unittest.TestCase):
         text=read('LICENSE-DOCS.md')
         index=json.loads(read('library/RULES-INDEX.json'))
         items=[p['calculator'] for p in index['profiles'] if 'calculator' in p]+list(index['generic_calculators'].values())
-        self.assertEqual(len(items),7)
+        self.assertEqual(len(items),8)
         for item in items:
             self.assertIn(item['notice'],text)
             self.assertTrue((ROOT/item['notice']).is_file())

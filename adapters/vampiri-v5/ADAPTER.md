@@ -20,3 +20,8 @@ Original assistance and direction, not new RAW. Use confirmed lawful data and th
 
 ---
 English adaptation of [Divertoscopio upstream ADAPTER.md](https://github.com/massimilianobanini/divertoscopio/blob/4de7b730b691338e2d68f59a71c93e738847ff2d/adapters/vampiri-v5/ADAPTER.md), pinned at `4de7b730b691338e2d68f59a71c93e738847ff2d`. Original project attribution: Massimiliano Banini and relevant contributors; retain applicable local and third-party terms. English localization and checkpoint scope changes. Not independently playtested or legally revalidated.
+
+## Selective V5 creation and teaching
+Within assisted scope, on delegation propose original identity/relationships, retrieve permitted material V5 creation constraints, calculate derived values and check numeric and nonnumeric requirements before the dependent risk. Do not reproduce publisher sheets, Discipline catalogues or proprietary text; an official fillable sheet is optional for the table, not a grant. If a source does not establish the creation procedure, retain a draft and ask only for the indispensable permitted input. Verify the applicable Hunger, blood use, Willpower, critical/bestial outcomes, bonds and chronicle principles before the relevant choice; do not assume eligibility or cost. Keep recorded results and any authorized change distinct; table confirms physical results and unresolved procedures. No V20 import.
+
+For the selected V5 character type and period, verify which special capabilities, merits/flaws, bonds, derived resources and other profile-specific requirements apply. Do not assume one standard creation applies to all types; verify allocation and pool arithmetic and each nonnumeric prerequisite separately. Partial numerical consistency is not complete creation.

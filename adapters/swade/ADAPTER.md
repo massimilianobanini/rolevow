@@ -24,3 +24,8 @@ Original alternative, only by explicit selection: [Pulp Adventure with Exploding
 
 ## TUTOR-QUICKSTART-P0 — distinctive mechanics
 Apply the mandatory [CORE](../../core/CORE.md) contract during play or within the permitted assistance scope: proactively teach, never simplify rules. Respect the specific prohibition on processing Pinnacle publications. For official SWADE do not promise RAW teaching, explain unauthorized rules or request manuals; assist the table only with permitted data/outcomes. Autonomous teaching of the original alternative requires explicit selection and must not be called SWADE. These are reminders of verified procedures, not new rules or broader support. Explain before the relevant choice; no repeated lectures, new menus, illegal options or silent rulings.
+
+## Official-system boundary
+Within the recorded Pinnacle no-processing restriction do not retrieve, summarize or reconstruct prohibited publications or teach unverified official creation. Use permitted original session data, table outcomes and independent arithmetic where allowed; never make the player repeat verified permitted calculations. A requested official sheet remains incomplete if material permitted evidence is absent. The original alternative is not SWADE and requires explicit selection.
+
+If the table needs an official sheet, point optionally to the licensed human-facing tool listed in SOURCES; organize lawful own-character data and perform independent arithmetic without claiming RAW validation or processing Pinnacle material. Keep narrative decisions confirmed when a dependent mechanical branch remains unresolved.

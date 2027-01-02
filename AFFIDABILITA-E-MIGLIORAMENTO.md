@@ -17,3 +17,5 @@ Only applicable version governs; manual payment decision. Missing official rule 
 
 ## Functional parity
 Measure contract coverage, deterministic results, narrative quality and real satisfaction separately. Theoretical support estimate is not probability of correctness or enjoyment. Preserve choices and characteristic mechanics without reconstructing commercial product. Community improvements not RAW without agreement. Add regression for each fix.
+
+For a material missing rule, try targeted permitted retrieval before asking the user to research or calculate it. Record actual source, edition, scope and unresolved limitations; general AI output is not evidence. Compare ordinary entry, advanced prompt and equal-source generalist with independent sessions; do not present static or synthetic tests as demonstrated conversational parity.

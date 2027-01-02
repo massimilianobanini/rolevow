@@ -9,19 +9,20 @@
       "upstream_mode": "play",
       "source_adapter": "1fd3908a2aff0719a42ab6edc3d1b7592e6ae327",
       "source_quickstart": "7d33726031173e472a50b0a8256f062772d9476a",
-      "reviewed_adapter": "d8ced9fce4dd7cb2b49783aa47d76058559cd2d3",
+      "reviewed_adapter": "ebaa42614e079fb94b45967746667aa012280c23",
       "reviewed_quickstart": "71adf0d95aed38d381c9bc0cd199cc8ceb4cb284",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "02d50443459b52a1766f978ad503dbc2d73daf66",
       "pre_teaching_reviewed_quickstart": "71adf0d95aed38d381c9bc0cd199cc8ceb4cb284",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
-      "current_upstream_adapter": "3c38c240b0ee1d066fa1e13a3a9dccc6932ade62",
+      "current_upstream_adapter": "83d5aca41c70165f3a78321e230c1b2eb206b86e",
       "current_upstream_quickstart": "7d33726031173e472a50b0a8256f062772d9476a",
       "pre_cp33_reviewed_adapter": "d8ced9fce4dd7cb2b49783aa47d76058559cd2d3",
       "pre_cp33_reviewed_quickstart": "71adf0d95aed38d381c9bc0cd199cc8ceb4cb284",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "5e-srd521",
@@ -29,19 +30,20 @@
       "upstream_mode": "play",
       "source_adapter": "3be32089a8eef563bc1c0e421b1dab9da38608e7",
       "source_quickstart": "141144b308a53957003784ddc5512db7c06159e0",
-      "reviewed_adapter": "8ba356f1da6b706ddfc0f2af3aa1ad25f60357d8",
+      "reviewed_adapter": "a9282c495a6c18ad7b76146e0a526c68cd28aba0",
       "reviewed_quickstart": "dbb37c86c661a6eb9404ac302ec04cd8c04a774d",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "c23ec47f20e8e40327befd8634452becb020524e",
       "pre_teaching_reviewed_quickstart": "dbb37c86c661a6eb9404ac302ec04cd8c04a774d",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
-      "current_upstream_adapter": "956681462a0ffb4787daf1e042ec676083073cd3",
+      "current_upstream_adapter": "f7354339597c86d03b0cfcc7dddf147164118a5a",
       "current_upstream_quickstart": "141144b308a53957003784ddc5512db7c06159e0",
       "pre_cp33_reviewed_adapter": "8ba356f1da6b706ddfc0f2af3aa1ad25f60357d8",
       "pre_cp33_reviewed_quickstart": "dbb37c86c661a6eb9404ac302ec04cd8c04a774d",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "dh-srd20",
@@ -58,13 +60,14 @@
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "bdec1d195169f48652b8aa1c913ec8233c1a19b9",
       "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
-      "current_upstream_adapter": "a3f76b68e876dd11c0cdc0c3b390d8350e8610f7",
+      "current_upstream_adapter": "3721a16ad1df79b74c9b4d34bf4b41f1b036544b",
       "current_upstream_quickstart": "77400696053148aaae52a40cf4fc55d92d1bdca2",
       "pre_cp33_reviewed_adapter": "ec247e79ebabbc1a0d86029e101c374cc8e721cd",
       "pre_cp33_reviewed_quickstart": "1732e67d371b767b1a504b6d416dfeac3b209313",
       "pre_cp33_mode": "play",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Upstream pin updated; previously public adapter unchanged. No new DPCGL-derived content or release clearance."
     },
     {
       "id": "blades-in-the-dark",
@@ -72,20 +75,21 @@
       "upstream_mode": "play",
       "source_adapter": "b3c238a057dd972b89c55b46366de9ae3ec6a6aa",
       "source_quickstart": "55a632a3882ee53a0e1ea1f01bc19218df3fb423",
-      "reviewed_adapter": "471701c8fdc89500a38fdff2c17791fff50a7b87",
+      "reviewed_adapter": "f88409a8e5b53cc5e9c2148090ee7174549dd221",
       "reviewed_quickstart": "ac1592dfb05e69611d194492e12f0d2f9ecf1076",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "ba45398e15f918a36ee8a1a122952c31b82d4284",
       "pre_teaching_reviewed_quickstart": "ac1592dfb05e69611d194492e12f0d2f9ecf1076",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
-      "current_upstream_adapter": "a3a02ae7d48a28a28b33a2b2d3b3eb7c7812ea66",
+      "current_upstream_adapter": "9b11f51137d9f20d8fba2b994c139360280c0df9",
       "current_upstream_quickstart": "55a632a3882ee53a0e1ea1f01bc19218df3fb423",
       "living_world_update_scope": "Translated selective SRD mechanics and advisory windows; no independent actual-play or new rights claim.",
       "pre_cp33_reviewed_adapter": "471701c8fdc89500a38fdff2c17791fff50a7b87",
       "pre_cp33_reviewed_quickstart": "ac1592dfb05e69611d194492e12f0d2f9ecf1076",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "mork-borg",
@@ -94,7 +98,7 @@
       "source_adapter": "a2aab68f71c66793c8a86daec51b823cdd348792",
       "source_quickstart": "67e4c076c6b98b464845fada8c7d1e9c49ccde7b",
       "reviewed_adapter": "ffb01a90983b38633deca249e6f86b3734760880",
-      "reviewed_quickstart": "3a8627c9622b193d22ab6845bf36b2330190a5c2",
+      "reviewed_quickstart": "9fd70037a161880a18065b4b893288d188f46e81",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "84715f0e706c86a6b4523534c49c31e1abafa116",
@@ -105,7 +109,9 @@
       "pre_cp33_reviewed_adapter": "4d1c48b13c7ae7a8a18ece1f127aced6ab0de1c0",
       "pre_cp33_reviewed_quickstart": "c39967acca30cec3d7bb1edccea03e7b6cc02704",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation.",
+      "cp07_review_scope": "Scoped lookup clarification; independent-assistance and publisher restrictions retained; no legal or actual-play validation."
     },
     {
       "id": "mausritter",
@@ -127,7 +133,8 @@
       "pre_cp33_reviewed_adapter": "3a07c9411db62911b3b4a23dd50757ea637e3342",
       "pre_cp33_reviewed_quickstart": "2d08cc2a9726adf90676aafef836fe743926de99",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "dungeonslayers-35",
@@ -147,7 +154,8 @@
       "pre_cp33_reviewed_adapter": "c3c089e78a4cc78588fc0228b51b9eef179b9cbb",
       "pre_cp33_reviewed_quickstart": "e2d3d5065622e24c8113cafa67b86b24c4bbf765",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "dungeonslayers-4",
@@ -167,7 +175,8 @@
       "pre_cp33_reviewed_adapter": "9116229b266ac3047d6d90f5581762baf0aeae83",
       "pre_cp33_reviewed_quickstart": "b39e773aa739ec9e3eea241a3496bd35cb26cbb4",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "not-the-end",
@@ -191,7 +200,8 @@
       "pre_cp33_reviewed_adapter": "ffcc8d1a0ae8705727602c77063ae78ee91f2a45",
       "pre_cp33_reviewed_quickstart": "9446f163dad61fca6f67c94ea15059466fdc1cb1",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "brancalonia-5e2014",
@@ -213,7 +223,8 @@
       "pre_cp33_reviewed_adapter": "da29e74cee37890b5761d344f81f39e1caaf9044",
       "pre_cp33_reviewed_quickstart": "3eb5d63983dd103523c3f9a632b768e60f9971c7",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "four-against-darkness",
@@ -235,7 +246,8 @@
       "pre_cp33_reviewed_adapter": "dc5d9661106bc983712b52843a77fbd6c5c61ac6",
       "pre_cp33_reviewed_quickstart": "6cc794ca56c786f2e126000ce2a6d12f54c51c10",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "dread-tower",
@@ -255,7 +267,8 @@
       "pre_cp33_reviewed_adapter": "bc4ab431a60baf0198577e0cfe1ac6a081999bce",
       "pre_cp33_reviewed_quickstart": "4ec658bd625ae0d41db39d8a8a321e431147feed",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "ten-candles",
@@ -275,7 +288,8 @@
       "pre_cp33_reviewed_adapter": "a9b2fe04f918dd6d32c85e7b3a09338b1b5e3f59",
       "pre_cp33_reviewed_quickstart": "2b2e7d4551db650a081a2013e8e92b4daf33dbbc",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "sine-requie",
@@ -297,7 +311,8 @@
       "pre_cp33_reviewed_adapter": "e69d040fad61867faa7362c6a0e783ec24969a2c",
       "pre_cp33_reviewed_quickstart": "da29786ac6050886940c21533a44a201de6565b3",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "lex-arcana",
@@ -317,7 +332,8 @@
       "pre_cp33_reviewed_adapter": "e5e878b57aa4168d9a12ad45d3d5f37a028b16c5",
       "pre_cp33_reviewed_quickstart": "4c8585d9a2a7e485a2cd161c53f9150316e4141c",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "l5r-5e-2018",
@@ -339,7 +355,8 @@
       "pre_cp33_reviewed_adapter": "1a3246b966b830e552b5b1fff4c7c58d40dc6be9",
       "pre_cp33_reviewed_quickstart": "20cb163ff0cd44afba88d6f0d4d522c245d1706d",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "fiasco-classic",
@@ -359,7 +376,8 @@
       "pre_cp33_reviewed_adapter": "ecb02218cb347ffc7224c79f10e70eedeb0bce24",
       "pre_cp33_reviewed_quickstart": "50346f0a9ac738204d650ea86486e333aa974be0",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "kids-on-bikes-1e",
@@ -379,7 +397,8 @@
       "pre_cp33_reviewed_adapter": "057e105294967abf1831db842c1b9a15709abf1d",
       "pre_cp33_reviewed_quickstart": "227fa81830704c84da17257238dc4b86e6511e59",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "kids-on-brooms-2020",
@@ -399,7 +418,8 @@
       "pre_cp33_reviewed_adapter": "acd59c7570b9fa54e7ee9cd354dab17f3118d512",
       "pre_cp33_reviewed_quickstart": "bec3942f9a0cea1dd3046e8ddec4a383882bbd2e",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "teens-in-space-2019",
@@ -419,7 +439,8 @@
       "pre_cp33_reviewed_adapter": "d9381e44cd4f1781271b09e7b8351fff334e4f2e",
       "pre_cp33_reviewed_quickstart": "dc251a99d344498834acce33e348febd7e6fa005",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "alice-is-missing-2020",
@@ -439,7 +460,8 @@
       "pre_cp33_reviewed_adapter": "1d222782e51403edf6d22d3a36373d0671a2ffc4",
       "pre_cp33_reviewed_quickstart": "445ba15030b01e2fb7a71f4a02fc61b020e28886",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "symbaroum-original",
@@ -459,7 +481,8 @@
       "pre_cp33_reviewed_adapter": "98d782bad396e6cd06db82abfe0b96947df052ec",
       "pre_cp33_reviewed_quickstart": "2938a7eac4665380c3b91eb28c87e4609fd7a0f9",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "numenera",
@@ -481,7 +504,8 @@
       "pre_cp33_reviewed_adapter": "61fd441d836acd9ef07793747e6bd71791f11147",
       "pre_cp33_reviewed_quickstart": "987e3567265da8dfcf3d7f00605f34a349d81b44",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "yellow-king-rpg",
@@ -503,7 +527,8 @@
       "pre_cp33_reviewed_adapter": "97b75e90ea41c01605d535447fca99df6dc74ed4",
       "pre_cp33_reviewed_quickstart": "72ab05140c437edb4fbf24a255d8aaf0ca4f7653",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "7th-sea-2e",
@@ -511,7 +536,7 @@
       "upstream_mode": "conditional",
       "source_adapter": "bc35267ee54c256ccd8d48227479569390776b89",
       "source_quickstart": "f377fe86ab763fe884fb304ac30313dfc0c7d89d",
-      "reviewed_adapter": "c6346c9d79c3d30e3f5b5f2eb989e46ed27fb6c4",
+      "reviewed_adapter": "1a4996730a151bdf40413801933ddaa46a7d6602",
       "reviewed_quickstart": "7bcba57f8c427602b32d23bf461a3ba8ae1f2245",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
@@ -520,12 +545,13 @@
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
       "pre_onboarding_reviewed_adapter": "30b93f5fd745b8f4f479fb1131969ef753b0362e",
       "onboarding_update_scope": "English onboarding port; inventory refresh only; no new semantic or gameplay certification",
-      "current_upstream_adapter": "d3ea0aaff5dee515899ff92919f282e57d106c94",
+      "current_upstream_adapter": "56dd2ce7da2464bbb9d926c9fd57963defe4435c",
       "current_upstream_quickstart": "a7400043f3a93c63cd687cf75c276f279bcc1f88",
       "pre_cp33_reviewed_adapter": "c6346c9d79c3d30e3f5b5f2eb989e46ed27fb6c4",
       "pre_cp33_reviewed_quickstart": "7bcba57f8c427602b32d23bf461a3ba8ae1f2245",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "call-of-cthulhu-7e",
@@ -545,7 +571,8 @@
       "pre_cp33_reviewed_adapter": "64e8065c8cdae06399c7432038ef877cf450fbc5",
       "pre_cp33_reviewed_quickstart": "b3be6b6378506fe80877a38d5cb78a725e1cdbfb",
       "pre_cp33_mode": "conditional",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "cyberpunk-red",
@@ -553,19 +580,20 @@
       "upstream_mode": "assist",
       "source_adapter": "1582d3e7c7ee8cbbec08e05559d8f00d92847205",
       "source_quickstart": "d310832ae55accc86cb62f85704a5b96689b6209",
-      "reviewed_adapter": "46da8f4d7219aa6c1558bfccb2ebb39aa6f49d21",
-      "reviewed_quickstart": "a894663404d54850af17ad16f186c9421b88d8ad",
+      "reviewed_adapter": "04f1222910725d53c3ffa95b881951c7d7ae40c0",
+      "reviewed_quickstart": "568e7113821b209aa42189c8c492cd4459355489",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "e04c7207477b591291eed60dc2dbc605bb806666",
       "pre_teaching_reviewed_quickstart": "a894663404d54850af17ad16f186c9421b88d8ad",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
-      "current_upstream_adapter": "16be58e6f28474e06534247bb37d0b4d9fad0e80",
+      "current_upstream_adapter": "dd95cc1f384bf17e1d6e323d649854cf08166924",
       "current_upstream_quickstart": "d310832ae55accc86cb62f85704a5b96689b6209",
       "pre_cp33_reviewed_adapter": "46da8f4d7219aa6c1558bfccb2ebb39aa6f49d21",
       "pre_cp33_reviewed_quickstart": "a894663404d54850af17ad16f186c9421b88d8ad",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "draw-steel",
@@ -585,7 +613,8 @@
       "pre_cp33_reviewed_adapter": "c945fc336d187169e7113afa1095a1aca83d015c",
       "pre_cp33_reviewed_quickstart": "c9fcac21cfdae47165bae6506b5c11bbbe3cbdf4",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "swade",
@@ -593,19 +622,20 @@
       "upstream_mode": "assist",
       "source_adapter": "b1fa417eea01aeec8b347697a364fe402e60fda4",
       "source_quickstart": "56ed4aacb549f93b195e60971bfadcedac532e52",
-      "reviewed_adapter": "ab5177afe6c894f84f41460d06609c138bb46981",
+      "reviewed_adapter": "4b217025ffb840d60745a2b5a25b53633ec335ca",
       "reviewed_quickstart": "35f2791471cd684cbb61d8eb9c69103484811fff",
       "review_scope": "selected-operational-procedure-comparison; not exhaustive or actual-play validated",
       "actual_play": "not-validated",
       "pre_teaching_reviewed_adapter": "02cfd16f701444becd20d1bc88179ce99b959733",
       "pre_teaching_reviewed_quickstart": "35f2791471cd684cbb61d8eb9c69103484811fff",
       "teaching_update_scope": "proactive teaching hook port and inventory pin only; earlier semantic review scope unchanged; actual play not validated",
-      "current_upstream_adapter": "0f1c11387e6426b8e4ce2dd24fc44117d75b9eed",
+      "current_upstream_adapter": "bb29b83cc07c09f8cac57c7cef64c66b885dae52",
       "current_upstream_quickstart": "56ed4aacb549f93b195e60971bfadcedac532e52",
       "pre_cp33_reviewed_adapter": "ab5177afe6c894f84f41460d06609c138bb46981",
       "pre_cp33_reviewed_quickstart": "35f2791471cd684cbb61d8eb9c69103484811fff",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "pasion-de-las-pasiones-quickstart",
@@ -625,7 +655,8 @@
       "pre_cp33_reviewed_adapter": "6b0b5e29de4a2f39582efa0f63ec990cf9323cb4",
       "pre_cp33_reviewed_quickstart": "6f9683b028fc0145e3c63a6a3906bdab80d1c56a",
       "pre_cp33_mode": "assist",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "tattica-eroica",
@@ -645,7 +676,8 @@
       "pre_cp33_reviewed_adapter": "d811912e8e5bce7f306fd93c0618ae37d6459aff",
       "pre_cp33_reviewed_quickstart": "9c7faf3597f66c1d3e9ea97b8bbdb78e2fb1b4de",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "avventura-pulp-esplosiva",
@@ -665,7 +697,8 @@
       "pre_cp33_reviewed_adapter": "0d562d20e6710408c8f34434ba967bc99a3c7d42",
       "pre_cp33_reviewed_quickstart": "7539493fa3ccb7f4607c7b1d7e992ed1895731c3",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "passione-e-tradimenti",
@@ -685,16 +718,17 @@
       "pre_cp33_reviewed_adapter": "f373110de1f005778e4bc31483f193f61b945301",
       "pre_cp33_reviewed_quickstart": "5a904fb925b19538b8e26f626f5cd7b816240d9e",
       "pre_cp33_mode": "play",
-      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation."
+      "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "everyone-is-john-2002",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "4812c1921a1e4d0afeb9db12ed0af4f17f7f9fa4",
-      "current_upstream_quickstart": "1dea590bba21081f23deb7b8058ce5e932d47580",
+      "current_upstream_quickstart": "289a8deec2ff654a5e1eece73758c2c36d88a176",
       "reviewed_adapter": "5af00a71efe445bae223d9052cde85b2bb5a960b",
-      "reviewed_quickstart": "c744526ef2ed6a66bf656c7f0a4468be2f1a0708",
+      "reviewed_quickstart": "a14951daa76b402b51dc5303fbd58cde51689a47",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "dc8f44ca62cf3eefe2c621e9c2865e2aed0dd6bc",
@@ -702,16 +736,17 @@
       "review_scope": "English draft localization; independent review pending",
       "pre_cp34_reviewed_adapter": "209501c1d4bd008dff3905f9b71b15771f9f8191",
       "pre_cp34_upstream_adapter": "dc8f44ca62cf3eefe2c621e9c2865e2aed0dd6bc",
-      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "ars-magica-5e-standard",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "6e81d81b7b8cf9f33c5282260f693eece799bc88",
-      "current_upstream_quickstart": "a77680ade8228e98a837e0d0c25f3437a2e577e0",
+      "current_upstream_quickstart": "dc9d7622fbc1128a106cb275260f945595a06e02",
       "reviewed_adapter": "5b800b091a51954b86eb419e99b4f60bee9b8d13",
-      "reviewed_quickstart": "2ff34ebf37985054d7523302f9b11e8c3d605241",
+      "reviewed_quickstart": "86744f25f870b0832504dd5819a18ccfba9eeedd",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "7ec014b419eec1b9fba42006260e5e484ba58156",
@@ -719,101 +754,108 @@
       "review_scope": "English draft localization; independent review pending",
       "pre_cp34_reviewed_adapter": "6b636cece15c17a2c52b65aae952ec6a5bec0728",
       "pre_cp34_upstream_adapter": "7ec014b419eec1b9fba42006260e5e484ba58156",
-      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "breathless-2e",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "cdc1f8b867d81fd15ae7ea91ea7a8faf2c57c704",
-      "current_upstream_quickstart": "009a886c8263d98aecd1029738d1a8d92b32d0c7",
+      "current_upstream_quickstart": "f92b5f8ed48d9a29798757c37fe3e3a3edbaa6f1",
       "reviewed_adapter": "cdbf60d4dd6be79818606e4d23c56bd0f27da179",
-      "reviewed_quickstart": "e12bda376b964e8020480e432e562dc728a800e4",
+      "reviewed_quickstart": "9b6d94d6d0664dbfca299cbee29e5415f66b0382",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "cdc1f8b867d81fd15ae7ea91ea7a8faf2c57c704",
       "source_quickstart": "009a886c8263d98aecd1029738d1a8d92b32d0c7",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "wildsea-basic-2023",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "7f837d2105a77e0c9e28851cc1d723bd7b027036",
-      "current_upstream_quickstart": "a45e21ea0526aa3bf3dba41e54bc8d246e585990",
+      "current_upstream_quickstart": "6ccfa9791670b867f68a7eb33513db147a3bfc9b",
       "reviewed_adapter": "3600b3326521f6358409d992598917044bc1881c",
-      "reviewed_quickstart": "a522148769aa03b0c41637c2194581f368a51c49",
+      "reviewed_quickstart": "83fdfd872a7815dedebfef681f5dff63564ffb6c",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "7f837d2105a77e0c9e28851cc1d723bd7b027036",
       "source_quickstart": "a45e21ea0526aa3bf3dba41e54bc8d246e585990",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "city-of-mist-original",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "541e0dcae6045924dc7db0dccc9a434bdfc9e75b",
-      "current_upstream_quickstart": "9694d986c14f2ff9bbab09ff2da64b4c6c7eb49d",
+      "current_upstream_quickstart": "71c52feb1272ec962dc943503e5ed7d2b51a9c54",
       "reviewed_adapter": "83eec003456513403db2af62e221c8f10291b160",
-      "reviewed_quickstart": "e6618eb627cc51426ae8c3f636875596d5c9645d",
+      "reviewed_quickstart": "35a04ad544a8804c9a3d5ed3b16576fbcb3e312d",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "541e0dcae6045924dc7db0dccc9a434bdfc9e75b",
       "source_quickstart": "9694d986c14f2ff9bbab09ff2da64b4c6c7eb49d",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "pokerole-2e",
       "mode": "assist",
       "upstream_mode": "assist",
-      "current_upstream_adapter": "91ebea89951a7ad14bf09fb8faa4ccac8d1a4700",
-      "current_upstream_quickstart": "45f740612ed083266056bd85c68fd4c681d1a606",
-      "reviewed_adapter": "efaa82573cd720f54f85b628f259770dfb39a84c",
-      "reviewed_quickstart": "f3fd03a48e61b28040d85100184976a66ea62b1a",
+      "current_upstream_adapter": "4c2278f32578da391728805ca3e5570e23144c41",
+      "current_upstream_quickstart": "cc6b06862cd80057c0abfa1e60e92238ad1ab104",
+      "reviewed_adapter": "047d1fad2514e1a7f9c3c7b995121fa6574c4bff",
+      "reviewed_quickstart": "193e8331af105fe4891c00ae4e2169b470506fa1",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "91ebea89951a7ad14bf09fb8faa4ccac8d1a4700",
       "source_quickstart": "45f740612ed083266056bd85c68fd4c681d1a606",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "mythic-gme-2e",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "b5537efa9dc14ec5374864a947aa506a982fb097",
-      "current_upstream_quickstart": "ea84106461b457e4ae751e1e71bc3373cdf2a995",
+      "current_upstream_quickstart": "fa6bfa75066ee1fb9813c9bb6a6658dd7eabcd11",
       "reviewed_adapter": "f275380c96fa86147179e4030d69e2ac3bdfa427",
-      "reviewed_quickstart": "ab0647b15fadc59c58a38729bf60dd9d70f1c4d9",
+      "reviewed_quickstart": "50a42e763ed6c717649cf491513719d84d73ff70",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "b5537efa9dc14ec5374864a947aa506a982fb097",
       "source_quickstart": "ea84106461b457e4ae751e1e71bc3373cdf2a995",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "ryuutama-en",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "b799f97c27612328eb6d82670c574e776faf220a",
-      "current_upstream_quickstart": "09e898f8cc4a1a208b23ea27b5bce9358d3c5ba3",
+      "current_upstream_quickstart": "3d93a6142e4f009381062f52f613af3ffa2b4f16",
       "reviewed_adapter": "d89fa56d79a3105062eb9123625e04033e2796f3",
-      "reviewed_quickstart": "81908419e8d33045f8334e080af655cd0714d31e",
+      "reviewed_quickstart": "3a73099b0c4116e78af495ca963e95673249c6c9",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "b799f97c27612328eb6d82670c574e776faf220a",
       "source_quickstart": "09e898f8cc4a1a208b23ea27b5bce9358d3c5ba3",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "cryptid-creeks-2024",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "31c97c9396cdff402ff0dff8cec76649312f3f69",
-      "current_upstream_quickstart": "091397c6a7b130d4690bc71de9a7acf34b82a5a1",
+      "current_upstream_quickstart": "003b3504634f39ec6da8af4b2391322b90b1981e",
       "reviewed_adapter": "d813be876930cc1c1e172a51d890c3c530c76b79",
-      "reviewed_quickstart": "e18cde679007d1b4f153a7124f743c05d0e2cc07",
+      "reviewed_quickstart": "af74460b9ea60b4c4985617f28797b41c8a2e1df",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "de5535d4b256461a8c9be56045407da9dc1b9f08",
@@ -821,145 +863,155 @@
       "review_scope": "English draft localization; independent review pending",
       "pre_cp34_reviewed_adapter": "95f5f0b4ada6e1ab4735517a02343661f0e7cb37",
       "pre_cp34_upstream_adapter": "de5535d4b256461a8c9be56045407da9dc1b9f08",
-      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "critical-sanctuary-en",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "f626086eadfc320acc9d0ebb4f37adde04e9a69e",
-      "current_upstream_quickstart": "a6b0eb442020b46c317b53b0fb13ac04e6d0a567",
+      "current_upstream_quickstart": "309d648e103e6e8e9d5236cff70fe77b5e742758",
       "reviewed_adapter": "b66e52406f342a32c9d886e0025e5f5e70a891ed",
-      "reviewed_quickstart": "0b3d83ca2130836f597042cb7e475a766e36c486",
+      "reviewed_quickstart": "4920e490d88039fc71d2dcd12bd39af68619c674",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "f626086eadfc320acc9d0ebb4f37adde04e9a69e",
       "source_quickstart": "a6b0eb442020b46c317b53b0fb13ac04e6d0a567",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "fate-of-cthulhu",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "a288783f0f68a83823e62ff6f28a6b70af8ee689",
-      "current_upstream_quickstart": "8a43108f9320763eb9eac1650744f64f69f0935c",
+      "current_upstream_quickstart": "4af1a1edc2e5ed9e9e7fd92d66152c3479f45fcc",
       "reviewed_adapter": "68742b1913c729f081c4ab99849fd0909958344d",
-      "reviewed_quickstart": "46ba1b4c6283f0e617951aacbd09d405e6262d8d",
+      "reviewed_quickstart": "769265c87659d984b8d6109a4b45bb9877c47686",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "a288783f0f68a83823e62ff6f28a6b70af8ee689",
       "source_quickstart": "8a43108f9320763eb9eac1650744f64f69f0935c",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "pathfinder-2e-remaster",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "64eda6d5fb5503287ea2c19fbec95734b9be83c0",
-      "current_upstream_quickstart": "e16f3a320ca833cb4256e1a5c9c22977b5c0f6f9",
+      "current_upstream_quickstart": "93b28870de516d5b2caaaa18b859f9730ae3f104",
       "reviewed_adapter": "7f6a881af74b527ff5578161f65e73fe00ca7387",
-      "reviewed_quickstart": "6264bd091bcdf19520a9571eb9928a67cf45ed8c",
+      "reviewed_quickstart": "4688ef7c57ac080e8f568b605871121aa8d6d1a1",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "64eda6d5fb5503287ea2c19fbec95734b9be83c0",
       "source_quickstart": "e16f3a320ca833cb4256e1a5c9c22977b5c0f6f9",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "cthulhu-confidential",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "891d50e5e06cd7be4feafe3fe284c84222d5de9b",
-      "current_upstream_quickstart": "43fa0c85452bf4796ebab48e972542dcf389d91d",
+      "current_upstream_quickstart": "414ba5c763556ef7d19bee1698acb856a012bb86",
       "reviewed_adapter": "83cce46cfb23cf50afac21feedd146f9be9f8255",
-      "reviewed_quickstart": "057f9ff1dddf538bfb7e959b94b33a483295a9d4",
+      "reviewed_quickstart": "25443a6aa8cefa213005c85c3a581f6738086dc7",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "891d50e5e06cd7be4feafe3fe284c84222d5de9b",
       "source_quickstart": "43fa0c85452bf4796ebab48e972542dcf389d91d",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "broken-compass-2020",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "95f9e2253db685ebcd6610f6f706e1169747f05c",
-      "current_upstream_quickstart": "e39bf24031c5f4af37b71d920bd8886a44fed7c9",
+      "current_upstream_quickstart": "6a29f7a2c0c1687c6992e5ce6525dfdc1846e660",
       "reviewed_adapter": "d8647d9bfcea2644362d79a07c4b9dc4df891e45",
-      "reviewed_quickstart": "b4987cacf9edf693348a0e3b6b8064061be18f12",
+      "reviewed_quickstart": "79cf7ba52128979925e65e8fdff3bb5748f3d7e9",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "95f9e2253db685ebcd6610f6f706e1169747f05c",
       "source_quickstart": "e39bf24031c5f4af37b71d920bd8886a44fed7c9",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "bluebeards-bride",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "dbc79acbca5cd6d80b929064e97b79f2aaad24d9",
-      "current_upstream_quickstart": "1c039a50686ff38371dec4a8de12bda25d6b11d7",
+      "current_upstream_quickstart": "e7136d22cf117f1cd6b2563e02d5d8e958beda82",
       "reviewed_adapter": "09179fb8984f2c1ce5669f59f1796944b51ce444",
-      "reviewed_quickstart": "2382844c4397b622cb9b1c3cb7feb18c4f59abd6",
+      "reviewed_quickstart": "fa6316393c4c86cb802da6c9e56948215ac59f86",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "dbc79acbca5cd6d80b929064e97b79f2aaad24d9",
       "source_quickstart": "1c039a50686ff38371dec4a8de12bda25d6b11d7",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "spire-core",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "67fea5626c27727f173abc53f6064cec06db682b",
-      "current_upstream_quickstart": "d504da4a1967c803d995c733ffd476d222ff8ef4",
+      "current_upstream_quickstart": "c863aa8f372dc8d515a51957182529f511b8e3db",
       "reviewed_adapter": "012f9471102e82620f0f97f2f44095397f6ae006",
-      "reviewed_quickstart": "cb908d0d66fae653450af3dbc1d622447f7a156a",
+      "reviewed_quickstart": "f1a45b68d1ee0cb2b840257f489ee23cf4b68424",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "67fea5626c27727f173abc53f6064cec06db682b",
       "source_quickstart": "d504da4a1967c803d995c733ffd476d222ff8ef4",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "one-ring-2e",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "8d26fd6e5e4d783254ccb21c3a5e65cb8aa7c362",
-      "current_upstream_quickstart": "d8820663f6be5ff397baf4b61ea68059e19d5742",
+      "current_upstream_quickstart": "8503d445102ac65a09d55b42414ccc1a635e3de9",
       "reviewed_adapter": "b27a0bba5c28f48cadbe97dfe8af726cbb38055e",
-      "reviewed_quickstart": "c8988f8886ce644869e60d3e3a055c1fe5782746",
+      "reviewed_quickstart": "6d057aeb94835304471c14fc83f7fbcf600058e5",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "8d26fd6e5e4d783254ccb21c3a5e65cb8aa7c362",
       "source_quickstart": "d8820663f6be5ff397baf4b61ea68059e19d5742",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "dolmenwood",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "58e6788606af58f31b9375ac92a137fe9e6dec08",
-      "current_upstream_quickstart": "27ce037d6a82d406b6c576806dc729c5a6673258",
+      "current_upstream_quickstart": "b0671b31c035476ec551a2e2dd3e439ed67bb4e9",
       "reviewed_adapter": "c2bc2cfcae921d893ab45dafea725395bcf9a372",
-      "reviewed_quickstart": "573d948139dc71db1c36039646834ffea497c330",
+      "reviewed_quickstart": "4ec4931a8c0dd3c2f6fae237036c7f2ea327a35a",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "58e6788606af58f31b9375ac92a137fe9e6dec08",
       "source_quickstart": "27ce037d6a82d406b6c576806dc729c5a6673258",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "end-of-the-world-ffg",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "df2ee1d50036263da5e652791f522afd986b9241",
-      "current_upstream_quickstart": "b89f22cb28d599b8f62808bf954bdae424a81b44",
+      "current_upstream_quickstart": "9d4f284378bea5ddc0acd4ea0f30b8fed936335d",
       "reviewed_adapter": "2767ec1a27815943544a7d41ce60ed22e48f1f2a",
-      "reviewed_quickstart": "03516a0262a072379fd48389c246bf4b8aa21d93",
+      "reviewed_quickstart": "f432b43f8b3b2e9c12ca27a83b849214596f667e",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "70aa360bbd33e436ab3e4c5c6dc28597ee2d7f02",
@@ -967,362 +1019,388 @@
       "review_scope": "English draft localization; independent review pending",
       "pre_cp34_reviewed_adapter": "4da10a5710d7e249d466f09b69e8ad0ffec2c25d",
       "pre_cp34_upstream_adapter": "70aa360bbd33e436ab3e4c5c6dc28597ee2d7f02",
-      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification."
+      "cp34_review_scope": "Targeted original-assistance continuity port and candidate identity only; no independent actual-play, RAW or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "vaesen-2020",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "bbef18fd45d96142ad90f9b01ced50d2b7bd2225",
-      "current_upstream_quickstart": "cc645161fa79ce99b4d1128649655ec2e458255b",
+      "current_upstream_quickstart": "080d07937a4845708037c7693bf96082822f7d8b",
       "reviewed_adapter": "2a5846a0faca5772c730c419220ee0087cf1962c",
-      "reviewed_quickstart": "a549f8ab34a303d5e8704899913019fa265ea932",
+      "reviewed_quickstart": "555642f51d244ad495de5051a8c6291b0c13237b",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "bbef18fd45d96142ad90f9b01ced50d2b7bd2225",
       "source_quickstart": "cc645161fa79ce99b4d1128649655ec2e458255b",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "wilderfeast-qs14",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "cc2f17bd08196846acc144580d2d431cdda7ee7d",
-      "current_upstream_quickstart": "8aa60f1df24d58c29a806f47c041b0b3de48de26",
+      "current_upstream_quickstart": "a58c5380c8970b66befca6a7c402d2d641718baf",
       "reviewed_adapter": "23911c12daf305fbd448c96b0810afaeceebc8cd",
-      "reviewed_quickstart": "e81fb400ab9f6a6abcaac9a499faf72237d9ff1b",
+      "reviewed_quickstart": "348da33c61d1b685e8f089890b95c33fad67fe44",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "cc2f17bd08196846acc144580d2d431cdda7ee7d",
       "source_quickstart": "8aa60f1df24d58c29a806f47c041b0b3de48de26",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "heart-core",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "33cf211d8b15e408a9004c2d6b43ca4ddf88c30f",
-      "current_upstream_quickstart": "89a236919eb596ab85a87b96521dd2a3a9a95822",
+      "current_upstream_quickstart": "e1b22227fe040117879feb288c476d9d7384d7a4",
       "reviewed_adapter": "16a6d9a9e96d26f502778607902796acce9cc58a",
-      "reviewed_quickstart": "fe494f87970e7edd7a3b26f97f69e09183243df9",
+      "reviewed_quickstart": "de55f68c5f40df6f409b66268a27245f8dcade95",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "33cf211d8b15e408a9004c2d6b43ca4ddf88c30f",
       "source_quickstart": "89a236919eb596ab85a87b96521dd2a3a9a95822",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "nobi-nobi-thriller-en",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "a992080cc4c1881870c717fbbaae181adfc12846",
-      "current_upstream_quickstart": "bf80b53af70ccfbbae8858bf150a9b3ded5d6918",
+      "current_upstream_quickstart": "24cfe3918def884c750562bf2618f47d774eb7ba",
       "reviewed_adapter": "5a70ac7d9ccd50300fd982c1e09d0e331fe145c3",
-      "reviewed_quickstart": "e7cd971600737c8ffed99accdb2fa4bcc188e3c6",
+      "reviewed_quickstart": "ec145627f7c774220734b197ea3a8130400e9cb9",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "a992080cc4c1881870c717fbbaae181adfc12846",
       "source_quickstart": "bf80b53af70ccfbbae8858bf150a9b3ded5d6918",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "cowboy-bebop-quickstart",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "3695e68b7bfa3eeee38b9cd543e466ab31d74ef0",
-      "current_upstream_quickstart": "7eb446c17788186c4e31c9cbfceed5364f89a113",
+      "current_upstream_quickstart": "5e8347abccf1e2041629558463196e8de94a3255",
       "reviewed_adapter": "2afbb82fdc60cf1b70d44e858e1f70830c686363",
-      "reviewed_quickstart": "59c989113e9e34aebcbe9482b23459d684c3fdb7",
+      "reviewed_quickstart": "9c932031ded6f7531d2e40b4e130b447fdacdd1a",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "3695e68b7bfa3eeee38b9cd543e466ab31d74ef0",
       "source_quickstart": "7eb446c17788186c4e31c9cbfceed5364f89a113",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "brindlewood-bay-short",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "c2baaabbf0e73d3947ad883a56382ad442bc87db",
-      "current_upstream_quickstart": "defe8a5b2b3af17b3a3f53d409057b2dd5160dff",
+      "current_upstream_quickstart": "4acf33c503a2e9164f473f798387049fe142358a",
       "reviewed_adapter": "a577d7fdd82ca5f694d1fcf54b9ea6e15b5d0cc2",
-      "reviewed_quickstart": "331bea309d6e5b72fe82a789082b6acdf968317a",
+      "reviewed_quickstart": "3f00b54ce16e2851b9b443afc8c5f8321772bc1c",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "c2baaabbf0e73d3947ad883a56382ad442bc87db",
       "source_quickstart": "defe8a5b2b3af17b3a3f53d409057b2dd5160dff",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "lovecraftesque-1e",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "071bca844165f3c737c4efe34270297bd8fe3533",
-      "current_upstream_quickstart": "18e2f3d266bbb8398bd89fa5654e6c44c71c71c4",
+      "current_upstream_quickstart": "deacfa04afde440cf64ac9b1fca8700fbcf71a15",
       "reviewed_adapter": "0bae7b95c41ef20b333771fa12e823b26df076e6",
-      "reviewed_quickstart": "275b27631976ee3950fa3942a515b6ac3e280b93",
+      "reviewed_quickstart": "60bb8c407447a412b9e84f1525189e6f61e47fd8",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "071bca844165f3c737c4efe34270297bd8fe3533",
       "source_quickstart": "18e2f3d266bbb8398bd89fa5654e6c44c71c71c4",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "wanderhome",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "ef0be48be785c90ceb6020a3b04f3ae60f32234a",
-      "current_upstream_quickstart": "32c23c4c9b514eb674c8ebdaa399f197c7efa245",
+      "current_upstream_quickstart": "58b7f1db1a5c225480f89a7ba35b721d9ededdbd",
       "reviewed_adapter": "cfdd9b375a1d660e2c1d00f9cfa81645cbbc77f8",
-      "reviewed_quickstart": "abd9811ee03fccd998cfe417c1ea124e39100721",
+      "reviewed_quickstart": "fb5b85e9cb86272b7f75c39cc3ea16039a655b28",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "ef0be48be785c90ceb6020a3b04f3ae60f32234a",
       "source_quickstart": "32c23c4c9b514eb674c8ebdaa399f197c7efa245",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "household-2e",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "f43ef58bbf82a6df677e3e2f8a594e7edad27398",
-      "current_upstream_quickstart": "88479efe5fa18498c9c46530d2a021bb3a853baf",
+      "current_upstream_quickstart": "e93bceaf0c582fd59ddf615da380af1d3dc20a9b",
       "reviewed_adapter": "6cdc93b5db2f5966254a9bc6297a61d95789cf60",
-      "reviewed_quickstart": "f49185bd7471787a02c5c79db8868bb73b1dda51",
+      "reviewed_quickstart": "e039feda0317feb8586684c382fd917c6f9736b3",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "f43ef58bbf82a6df677e3e2f8a594e7edad27398",
       "source_quickstart": "88479efe5fa18498c9c46530d2a021bb3a853baf",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "wfrp4",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "b1d7af14d277e81c136360660bb1b7c5f21b961e",
-      "current_upstream_quickstart": "bd835b2e3e2b312ecf2626a28755ea612c443b65",
+      "current_upstream_quickstart": "7e79f55c7fcaf764ba91c403aaf8cb1aeba6448d",
       "reviewed_adapter": "787db7fa81a1c01e59e4995850488cb03c9f544c",
-      "reviewed_quickstart": "fd5e2afe15b9ca48d2f0d1c7e211e32e85808b75",
+      "reviewed_quickstart": "025bc9ffc51561f2ddfe17ac18bffb4943995109",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "b1d7af14d277e81c136360660bb1b7c5f21b961e",
       "source_quickstart": "bd835b2e3e2b312ecf2626a28755ea612c443b65",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "dark-heresy2e",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "e2d70c300ef239a32d8248bab65a862bc6817cce",
-      "current_upstream_quickstart": "b68c34084e1dc7030557e9bd60f8346d65b150e8",
+      "current_upstream_quickstart": "87ca4543e7f68acc7b273d6e8febd5c2c74801a1",
       "reviewed_adapter": "fb7c68d4dcce8513a0b6b3b683773ef736e11ad5",
-      "reviewed_quickstart": "2b61d1ea037907b4b195c12477b41c2c6fd07b79",
+      "reviewed_quickstart": "c87ce500a688ecfcbc937b9e4045a47768c9523f",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "e2d70c300ef239a32d8248bab65a862bc6817cce",
       "source_quickstart": "b68c34084e1dc7030557e9bd60f8346d65b150e8",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "wrath-glory-2020",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "1a1642490a12637bfa58d150908603a099697262",
-      "current_upstream_quickstart": "ed7bf4688f66dd80d5a6450f559f3a9658741379",
+      "current_upstream_quickstart": "96a8feb7867ec339e347593c8e4c01b01c88e4fe",
       "reviewed_adapter": "c5ff41beeaf2d3ebabf352d8eac72ad8d1682536",
-      "reviewed_quickstart": "75bacb466a7578302da9d9cf6ce2c9b12c550247",
+      "reviewed_quickstart": "fc438a0f8c854f63ffcd0e5ed6e59eeca1211fb7",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "1a1642490a12637bfa58d150908603a099697262",
       "source_quickstart": "ed7bf4688f66dd80d5a6450f559f3a9658741379",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "imperium-maledictum-2023",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "101323d543350be816139148142b880c1b28eb63",
-      "current_upstream_quickstart": "82ef9380263835d1038adbfe4d92f58457d5d7a1",
+      "current_upstream_quickstart": "85e74d040db7fcffb43552dfad545ec6e89f421c",
       "reviewed_adapter": "7acf298cadfa9e34502a2f0ab0e4d0c75ab7fee8",
-      "reviewed_quickstart": "6c66a43bb3759b75bcd28287b68e6e4dc8f14cb1",
+      "reviewed_quickstart": "e8adf6b49ae26d58991c82069b70fd13df427204",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "101323d543350be816139148142b880c1b28eb63",
       "source_quickstart": "82ef9380263835d1038adbfe4d92f58457d5d7a1",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "shadowdark",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "b43daa9306c755d1447da8549671276191ae3147",
-      "current_upstream_quickstart": "503b33cd2ed6749b37aa04959810e45c1db94372",
+      "current_upstream_quickstart": "3541a630e37e1bf3b191cdda23a06f4c5451ee9d",
       "reviewed_adapter": "c37aa20cb8ecc13d5fc059c2d19e4e2b39f6c0b2",
-      "reviewed_quickstart": "7ef8ea6477ba669188cead19ebf8bafe76fc15ea",
+      "reviewed_quickstart": "97e6f3a1d2eec141af853e81f6b6bfd372c6021e",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "b43daa9306c755d1447da8549671276191ae3147",
       "source_quickstart": "503b33cd2ed6749b37aa04959810e45c1db94372",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "root-rpg",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "0ddd87fc352643dbf9c517b2b0e719f4c3acc02c",
-      "current_upstream_quickstart": "9fc22f85749f307be98f2fb00d1123839f459799",
+      "current_upstream_quickstart": "e4321d625a41d1c461175e25ecad9e52d05ee26a",
       "reviewed_adapter": "c97eed8e98ddcee6de8bb498c61ceed1d196c6f4",
-      "reviewed_quickstart": "0e9e6c28234af451936581d5277a9a0d7272c75f",
+      "reviewed_quickstart": "c29808052e36829ee1ee3664d2f147556c137fc9",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "0ddd87fc352643dbf9c517b2b0e719f4c3acc02c",
       "source_quickstart": "9fc22f85749f307be98f2fb00d1123839f459799",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "non-cedere-al-sonno-2006",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "2aabaa43c4f9655205d8352f7ff91fc403ae1219",
-      "current_upstream_quickstart": "1e8af62d7a40fae46dddffbf088b6d669cbb203b",
+      "current_upstream_quickstart": "b8d2df3537823798af05baed88a73bdc6845454b",
       "reviewed_adapter": "03dae2093cce76cb0f60e43c8cd731c64c025e68",
-      "reviewed_quickstart": "b1b09b28f6b6e3a5be0bd797eb0a814f86209a7d",
+      "reviewed_quickstart": "373bf1f3e1dfc13f90308e81090a350e042a88ba",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "2aabaa43c4f9655205d8352f7ff91fc403ae1219",
       "source_quickstart": "1e8af62d7a40fae46dddffbf088b6d669cbb203b",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "star-wars-ffg",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "a02f0c8f95ed5fdd8b254a47e89fb4cf84c9a1cd",
-      "current_upstream_quickstart": "d6dda0ab192c39faf99c5deba24588c6b5fc4308",
+      "current_upstream_quickstart": "e016ac23efd8d82a823ec59ad1f3d62460c1299d",
       "reviewed_adapter": "bfb3a91492ea72904bd733b6875584ecb3642e12",
-      "reviewed_quickstart": "9e278c60a9a422499aca522d3bc4dd130028cee3",
+      "reviewed_quickstart": "b6ca99a5d9b66286fc5a5ecc7aeb248f52dc8364",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "a02f0c8f95ed5fdd8b254a47e89fb4cf84c9a1cd",
       "source_quickstart": "d6dda0ab192c39faf99c5deba24588c6b5fc4308",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "ronin",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "977189309414a64bcc3453c61cf2a6fa0eb0ccf0",
-      "current_upstream_quickstart": "a5b0d639e91bd01bdf5878a4a57f8c118dcd219e",
+      "current_upstream_quickstart": "79e6d3abede4371b2387ea320217ad5ce8bcf904",
       "reviewed_adapter": "be100d008e3eee12aeb576fcc565e26d60068154",
-      "reviewed_quickstart": "687c8056c08f41585b225e07efaae8e284543113",
+      "reviewed_quickstart": "a3fc84270ecba7ee6728741c050122ec76732025",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "977189309414a64bcc3453c61cf2a6fa0eb0ccf0",
       "source_quickstart": "a5b0d639e91bd01bdf5878a4a57f8c118dcd219e",
       "review_scope": "English draft localization; independent review pending",
-      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification."
+      "cp10_review_scope": "Targeted provenance or source-specific boundary refinement; no independent actual-play or legal certification.",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "vampiri-v5",
       "mode": "assist",
       "upstream_mode": "assist",
-      "current_upstream_adapter": "6eb6418eca0b3d244a0b4237ce59c5222e1882d1",
-      "current_upstream_quickstart": "cd4f48f280108407edb5d87e02d43e0dbd6c673d",
-      "reviewed_adapter": "cd45876fe1e7eb07e05f442ba25403ad69af053c",
-      "reviewed_quickstart": "693f9c48fe7a813744520371cbf201121f41b6f9",
+      "current_upstream_adapter": "383aebb646253752b6b718af8ce473bfc038847f",
+      "current_upstream_quickstart": "4e1ddcb2819825d8850352740466adb7a251b65d",
+      "reviewed_adapter": "51ce27aa7378c912534575ae1eef9ce19604cb66",
+      "reviewed_quickstart": "90cc150e3eebc096f21bd7476ba24b79ba265839",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "6eb6418eca0b3d244a0b4237ce59c5222e1882d1",
       "source_quickstart": "cd4f48f280108407edb5d87e02d43e0dbd6c673d",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "hunter-h5",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "76022333998972464fd829ef481d767875686c3b",
-      "current_upstream_quickstart": "4854c0ec8a7087fd12bb4ff2f23620ff1bc89e67",
+      "current_upstream_quickstart": "04eeb64f4cc796efacf80e3110ccdb30bb1b7993",
       "reviewed_adapter": "de9598f10c8a85569fb2c5fe2ba9e49f3cc19e9a",
-      "reviewed_quickstart": "36880fc12855b77a1a64b8bedeeaae124eb3a6e3",
+      "reviewed_quickstart": "57019be34ff509f60cae4b46f6c3b72340ba666e",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "76022333998972464fd829ef481d767875686c3b",
       "source_quickstart": "4854c0ec8a7087fd12bb4ff2f23620ff1bc89e67",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "werewolf-w5",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "d360ed5ddbef24c39b55fa995a91e2c1abe589a0",
-      "current_upstream_quickstart": "9074a7a7770c81ecd08f3f4ebbbec911fce1a729",
+      "current_upstream_quickstart": "a40c847ca3d9abc0efd3650ce9512d0d352110c0",
       "reviewed_adapter": "40caaded11ba9e4bf94910e475634956c8d2f38b",
-      "reviewed_quickstart": "b57d027544c1bab59fee6a4179e0d19707bdca66",
+      "reviewed_quickstart": "5b778f530a3f73ca71126a72742c3f072aaecfd2",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "d360ed5ddbef24c39b55fa995a91e2c1abe589a0",
       "source_quickstart": "9074a7a7770c81ecd08f3f4ebbbec911fce1a729",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "green-oaks-2022",
       "mode": "assist",
       "upstream_mode": "assist",
-      "current_upstream_adapter": "d071a4708ea8da8c9b904a0ba38ab9947cbf4efe",
-      "current_upstream_quickstart": "9d6a7048d86f93c2aab35bc5727e53bf7775ddf7",
-      "reviewed_adapter": "26c568c1a5bcdaaf1e734afbbbdcc1a0d9598c69",
-      "reviewed_quickstart": "ac7aa31d2508be56b19ce2c8fe7fed257a0ddf23",
+      "current_upstream_adapter": "589cd22af9e4897bb3f2b2bec4a7031c49c2ab60",
+      "current_upstream_quickstart": "7c9c68127ba35a3a26fd0512a75397c420c5de00",
+      "reviewed_adapter": "0af2afd7af345025d17cfdec9ab783e5c237796f",
+      "reviewed_quickstart": "32fe834238b4ce7d72395c004ddcaa2fdcd59a48",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "d071a4708ea8da8c9b904a0ba38ab9947cbf4efe",
       "source_quickstart": "9d6a7048d86f93c2aab35bc5727e53bf7775ddf7",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "fabula-ultima",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "3d177ba7f815c004ff9e2849c18a5f28124515ce",
-      "current_upstream_quickstart": "64b2267fc90bb23472052620d4469629e68f6fd3",
+      "current_upstream_quickstart": "2f529c852fff99f797db14bbcc13c03c96a41555",
       "reviewed_adapter": "1a3345855b889ae7be63616918c72d77bd76e423",
-      "reviewed_quickstart": "fb65e6f024099ab5be777707cc0bb5a6a7c8ffe3",
+      "reviewed_quickstart": "f14d0d27c23c65d68b013443ff754382c8674414",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "3d177ba7f815c004ff9e2849c18a5f28124515ce",
       "source_quickstart": "64b2267fc90bb23472052620d4469629e68f6fd3",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "dragonbane",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "101a7aa151ba5ba1b3963403e4fb925be433145a",
-      "current_upstream_quickstart": "4eac2d8a30d20c4a65f54837eb34bd990cd6cb16",
+      "current_upstream_quickstart": "ebb85fedc1efa851c03e4555d379a0402f0c0ba2",
       "reviewed_adapter": "c3109c66e89ea4f490d9350209b131bcc7abd2d8",
-      "reviewed_quickstart": "a35303d73958c1a194ff5cf5115a8a3ad27baaab",
+      "reviewed_quickstart": "48cd554eddac2cb2d3f834a0749467eeb25aa441",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "101a7aa151ba5ba1b3963403e4fb925be433145a",
       "source_quickstart": "4eac2d8a30d20c4a65f54837eb34bd990cd6cb16",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     },
     {
       "id": "troika",
       "mode": "assist",
       "upstream_mode": "assist",
       "current_upstream_adapter": "d16f9268027fcb5e6e35c22908ffd1af4c414db1",
-      "current_upstream_quickstart": "9eece8735bae28f454a9f161fd2887ee6bd7c463",
+      "current_upstream_quickstart": "c70d479b8fed4770e7ee271212a8100c659d28db",
       "reviewed_adapter": "17b83a791f9575cbf6cd2f7a9be9809c8abaa39c",
-      "reviewed_quickstart": "8d3d153a161af85d5c512b925cbf3946445e2a29",
+      "reviewed_quickstart": "f6587a3a5a6cc8547ed2b2200077af466b6a45fb",
       "actual_play": "not-validated",
       "cp33_review_scope": "Local staging identity and upstream route pin; not independent semantic, legal or actual-play validation.",
       "source_adapter": "d16f9268027fcb5e6e35c22908ffd1af4c414db1",
       "source_quickstart": "9eece8735bae28f454a9f161fd2887ee6bd7c463",
-      "review_scope": "English draft localization; independent review pending"
+      "review_scope": "English draft localization; independent review pending",
+      "cp04_review_scope": "Verified frozen source blob identity; selected operational changes, not exhaustive semantic, legal or actual-play validation."
     }
   ],
   "overlay": {
@@ -1404,6 +1482,6 @@
   "onboarding_inventory_commit": "7f82b562443bccc5a7b5bba5c9c9bcc1911ddd31",
   "onboarding_upstream_commit": "86a3265f408028db1ac1c6e6ea789c49392d6186",
   "pin_scope": "CP34 staged candidate hashes, not reviewed human gameplay.",
-  "current_upstream_commit": "8ed072ce214519282445ee142dae423632ce8727",
+  "current_upstream_commit": "5e6f20e6f9c0dd43920753c89060973e3df1f5e6",
   "current_scope": "77 current candidate pins; CP33 and historical review preserved separately. No independent validation or legal clearance."
 }

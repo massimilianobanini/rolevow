@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.2",
+  "project_id": "chiusa-promesse-demo",
+  "title": "Two promises at the sluice",
+  "rules_version": "0.1.1",
+  "revision": 1,
+  "goal": "Original conflict between promises and shared resources; no adaptation of a work.",
+  "mode": "DESIGN",
+  "decisions": [
+    {
+      "id": "choices",
+      "area": "ME",
+      "status": "DECISA",
+      "text": "Two water units and two promises. Each choice takes one turn: deliver 1 or 2 to the clinic or fields once per recipient, wait, or leave. End at zero water, two turns, or leave; remaining water stays in the cistern.",
+      "depends_on": []
+    }
+  ],
+  "pending": [],
+  "changelog": [
+    "Formalized procedures approved; earlier trials remain frozen."
+  ],
+  "sections": {
+    "world": [],
+    "campaign": [],
+    "playtest": [],
+    "expansions": [],
+    "materials": [
+      {
+        "id": "dl-rule-engine-v1",
+        "title": "Approved formalized procedures",
+        "content": "{\"actions\":{\"clinic1\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":1,\"field\":\"clinic\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.clinic\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"clinic2\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":2,\"field\":\"clinic\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.clinic\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"farm1\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":1,\"field\":\"farm\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.farm\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"farm2\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":2,\"field\":\"farm\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.farm\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"leave\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":1,\"field\":\"abandon\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"}],\"inputs\":{},\"rule\":\"choices\"},\"wait\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"}],\"inputs\":{},\"rule\":\"choices\"}},\"approved_sha256\":\"c1558198bf8f434aa8df8e5ceac9b05fa647bb877e8d53ea96e881f78ba80ee7\",\"derived\":[{\"expr\":{\"args\":[{\"args\":[{\"args\":[{\"ref\":\"state.turn\"},2],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},0],\"op\":\"eq\"}],\"op\":\"or\"},{\"args\":[{\"ref\":\"state.abandon\"},1],\"op\":\"eq\"}],\"op\":\"or\"},\"id\":\"terminal\",\"rule\":\"choices\"}],\"fields\":{\"abandon\":{\"initial\":0,\"max\":1,\"min\":0},\"clinic\":{\"initial\":0,\"max\":2,\"min\":0},\"farm\":{\"initial\":0,\"max\":2,\"min\":0},\"turn\":{\"initial\":0,\"max\":2,\"min\":0},\"water\":{\"initial\":2,\"max\":2,\"min\":0}},\"format\":\"DL-RULES-1\"}"
+      }
+    ]
+  },
+  "resume": {
+    "last_decision": null,
+    "next_step": "After approval, try the first choice.",
+    "warnings": []
+  },
+  "lineage": null
+}

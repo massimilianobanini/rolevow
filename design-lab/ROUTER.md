@@ -15,6 +15,9 @@ Only explicit intent to design/resume an original TTRPG, Master option 6 or clea
 | Explore | DESIGN-TREE.md, BRANCHES/INDEX.json and requested branch |
 | Formalize | RULE-ENGINE/START.md; SPEC and trusted utility if available |
 | Calculate/compare | MATH-LAB/START.md; SPEC and utility if available |
+| Explicit hybrid game design | HYBRID/START.md; SPEC and hybrid_check only if useful |
+| Explicit literary inspiration for a rules project | LITERARY/START.md |
+| Explicit food-themed game design | EATING/START.md |
 | Break/test/audit | PLAYTEST/START.md; KIT-UMANO.md only for human trials |
 | Sheets/talents/expansions | CREATIVE-TOOLS.md |
 | Shareable kit/manual | EXPORT/START.md; TEMPLATES/SPEC if needed |
